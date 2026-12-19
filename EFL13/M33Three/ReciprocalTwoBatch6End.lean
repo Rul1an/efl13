@@ -1,0 +1,131 @@
+module
+public import EFL13.M33Three.ReciprocalStage6
+public import EFL13.M33Three.ReciprocalTwoBatch6B000
+public import EFL13.M33Three.ReciprocalTwoBatch6B003
+public import EFL13.M33Three.ReciprocalTwoBatch6B006
+public import EFL13.M33Three.ReciprocalTwoBatch6B009
+public import EFL13.M33Three.ReciprocalTwoBatch6B012
+public import EFL13.M33Three.ReciprocalTwoBatch6B015
+public import EFL13.M33Three.ReciprocalTwoBatch6B018
+public import EFL13.M33Three.ReciprocalTwoBatch6B021
+public import EFL13.M33Three.ReciprocalTwoBatch6B024
+public import EFL13.M33Three.ReciprocalTwoBatch6B027
+public import EFL13.M33Three.ReciprocalTwoBatch6B030
+public import EFL13.M33Three.ReciprocalTwoBatch6B033
+public import EFL13.M33Three.ReciprocalTwoBatch6B036
+public import EFL13.M33Three.ReciprocalTwoBatch6B039
+public import EFL13.M33Three.ReciprocalTwoBatch6B042
+public import EFL13.M33Three.ReciprocalTwoBatch6B045
+public import EFL13.M33Three.ReciprocalTwoBatch6B048
+public import EFL13.M33Three.ReciprocalTwoBatch6B051
+public import EFL13.M33Three.ReciprocalTwoBatch6B054
+public import EFL13.M33Three.ReciprocalTwoBatch6B057
+public import EFL13.M33Three.ReciprocalTwoBatch6B060
+public import EFL13.M33Three.ReciprocalTwoBatch6B063
+public import EFL13.M33Three.ReciprocalTwoBatch6B066
+public import EFL13.M33Three.ReciprocalTwoBatch6B069
+public import EFL13.M33Three.ReciprocalTwoBatch6B072
+public import EFL13.M33Three.ReciprocalTwoBatch6B075
+public import EFL13.M33Three.ReciprocalTwoBatch6B078
+public import EFL13.M33Three.ReciprocalTwoBatch6B081
+public import EFL13.M33Three.ReciprocalTwoBatch6B084
+public import EFL13.M33Three.ReciprocalTwoBatch6B087
+@[expose] public section
+namespace EFL13M33Three.QuadNine.Walk10
+set_option maxHeartbeats 32000000
+set_option maxRecDepth 32768
+theorem panelTwo6 : Panel lev6 0 3 3 := by
+  intro r h
+  simp only [lev6,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact TwoX6533000.verified
+  · exact TwoX6533001.verified
+  · exact TwoX6533002.verified
+  · exact TwoX6533003.verified
+  · exact TwoX6533004.verified
+  · exact TwoX6533005.verified
+  · exact TwoX6533006.verified
+  · exact TwoX6533007.verified
+  · exact TwoX6533008.verified
+  · exact TwoX6533009.verified
+  · exact TwoX6533010.verified
+  · exact TwoX6533011.verified
+  · exact TwoX6533012.verified
+  · exact TwoX6533013.verified
+  · exact TwoX6533014.verified
+  · exact TwoX6533015.verified
+  · exact TwoX6533016.verified
+  · exact TwoX6533017.verified
+  · exact TwoX6533018.verified
+  · exact TwoX6533019.verified
+  · exact TwoX6533020.verified
+  · exact TwoX6533021.verified
+  · exact TwoX6533022.verified
+  · exact TwoX6533023.verified
+  · exact TwoX6533024.verified
+  · exact TwoX6533025.verified
+  · exact TwoX6533026.verified
+  · exact TwoX6533027.verified
+  · exact TwoX6533028.verified
+  · exact TwoX6533029.verified
+  · exact TwoX6533030.verified
+  · exact TwoX6533031.verified
+  · exact TwoX6533032.verified
+  · exact TwoX6533033.verified
+  · exact TwoX6533034.verified
+  · exact TwoX6533035.verified
+  · exact TwoX6533036.verified
+  · exact TwoX6533037.verified
+  · exact TwoX6533038.verified
+  · exact TwoX6533039.verified
+  · exact TwoX6533040.verified
+  · exact TwoX6533041.verified
+  · exact TwoX6533042.verified
+  · exact TwoX6533043.verified
+  · exact TwoX6533044.verified
+  · exact TwoX6533045.verified
+  · exact TwoX6533046.verified
+  · exact TwoX6533047.verified
+  · exact TwoX6533048.verified
+  · exact TwoX6533049.verified
+  · exact TwoX6533050.verified
+  · exact TwoX6533051.verified
+  · exact TwoX6533052.verified
+  · exact TwoX6533053.verified
+  · exact TwoX6533054.verified
+  · exact TwoX6533055.verified
+  · exact TwoX6533056.verified
+  · exact TwoX6533057.verified
+  · exact TwoX6533058.verified
+  · exact TwoX6533059.verified
+  · exact TwoX6533060.verified
+  · exact TwoX6533061.verified
+  · exact TwoX6533062.verified
+  · exact TwoX6533063.verified
+  · exact TwoX6533064.verified
+  · exact TwoX6533065.verified
+  · exact TwoX6533066.verified
+  · exact TwoX6533067.verified
+  · exact TwoX6533068.verified
+  · exact TwoX6533069.verified
+  · exact TwoX6533070.verified
+  · exact TwoX6533071.verified
+  · exact TwoX6533072.verified
+  · exact TwoX6533073.verified
+  · exact TwoX6533074.verified
+  · exact TwoX6533075.verified
+  · exact TwoX6533076.verified
+  · exact TwoX6533077.verified
+  · exact TwoX6533078.verified
+  · exact TwoX6533079.verified
+  · exact TwoX6533080.verified
+  · exact TwoX6533081.verified
+  · exact TwoX6533082.verified
+  · exact TwoX6533083.verified
+  · exact TwoX6533084.verified
+  · exact TwoX6533085.verified
+  · exact TwoX6533086.verified
+  · exact TwoX6533087.verified
+  · exact TwoX6533088.verified
+  · exact TwoX6533089.verified
+end EFL13M33Three.QuadNine.Walk10

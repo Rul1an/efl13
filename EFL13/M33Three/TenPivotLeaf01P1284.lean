@@ -1,0 +1,24 @@
+module
+public import EFL13.M33Three.TenPivotSmall
+public import EFL13.M33Three.TrianglePacked
+
+@[expose] public section
+namespace EFL13M33Three.TenPivotLeaf01P1284
+open EFL13Geometry EFL13RankSixCatalogue EFL13M33Stars Outside ExtraPalette Triangle Triangle.Packed TenPivot Finset
+set_option maxHeartbeats 0
+set_option maxRecDepth 8192
+def core : List Nat := [7, 193, 770, 1284, 3073, 6146]
+def xs : Array Nat := #[56, 2116, 2180, 2564, 4164, 4228, 4612, 5184, 5248, 5632]
+def base : List Nat := [7, 9, 10, 12, 17, 18, 20, 24, 33, 34, 36, 40, 48, 66, 68, 72, 80, 96, 130, 132, 136, 144, 160, 193, 257, 264, 272, 288, 320, 384, 513, 516, 520, 528, 544, 576, 640, 770, 1026, 1032, 1040, 1056, 1088, 1152, 1284, 1536, 2052, 2056, 2064, 2080, 2112, 2176, 2304, 2560, 3073, 4097, 4100, 4104, 4112, 4128, 4160, 4224, 4352, 4608, 5120, 6146]
+def plans : List Plan := [plan base 10 6267913485461539526163367190360292430785056748247844104070155055525613503018578 879575614668,
+plan base 10 3066692298325859525748040600569926407828935583875975464848092197344671973287008 688227474891,
+plan base 10 2913185218764407344783913418722916987685088354465903768296688520070870975550386 865919064012,
+plan base 10 6724347870560386796965164537737146621428933242085765272161602559263790670744402 805991927196,
+plan base 10 2804152665442605276419783097172187291373809548048501983783486590305779620275122 600720625116,
+plan base 10 3271222963589477403421600022708562411420017223525860721085998559376932366488592 538713668908]
+private theorem rows : (List.range xs.size).all (smallRow xs plans)=true := by decide +kernel
+theorem physical : Sol 4 (insert (line 1284) (decoded [7, 193, 770, 3073, 6146])) (decoded [56, 2116, 2180, 2564, 4164, 4228, 4612, 5184, 5248, 5632]) := by
+  rw [show insert (line 1284) (decoded [7, 193, 770, 3073, 6146])=decoded core by decide +kernel]
+  exact small_solve xs plans (by decide +kernel) (fun a => List.all_eq_true.mp rows _ (List.mem_range.mpr a.isLt))
+theorem fails_without_plan : smallCheck xs [] 0 1 5 7=false := by decide +kernel
+end EFL13M33Three.TenPivotLeaf01P1284

@@ -1,0 +1,26 @@
+module
+public import EFL13.F2Q0.LookupDataBase
+public import EFL13.Outer.Packed
+@[expose] public section
+
+namespace EFLF2Q0
+open EFLOuter
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+
+def lookupShard40000 : LookupShard := ([(2, 56784), (4, 48048), (8, 30576), (16, 60942), (18, 52224), (20, 43520)], packedWords 30 25 0x24f9392293e4e4864f9392093e4e47e4f9391e93e1e1624f8785993e1e1698ed2d1b63b1b1664f8785c63b4b4758ed2d1a93b4b45a4ed2d1763b1b16a4f9391d93e4e4718ed2d1993e4e46e4f9391a93e4e4664f9391893e4e45e4f93916)
+theorem lookupShard40000_ok : lookupShardOK 4 lookupShard40000 = true := by decide +kernel
+
+def lookupShard40001 : LookupShard := ([(24, 26112), (64, 47883), (66, 39168), (72, 13056), (128, 30471), (130, 21760)], packedWords 30 19 0x18ec6c6163b1b18ac46f91f93b1b17a4ec6c60b14eb45e4ec6c6393e4e48f852ed1693e1e1864f8786263e1e1798f87860e14bb47d8ed2d2263b4b4864ed2d1f93b4b4824ed2d1e)
+theorem lookupShard40001_ok : lookupShardOK 4 lookupShard40001 = true := by decide +kernel
+
+def lookupShard40002 : LookupShard := ([(132, 13056), (256, 57582), (258, 49344), (260, 41120), (264, 24672), (320, 40970)], packedWords 30 39 0x18f1b19e63c6c683264db1f63c6c6858f1b1a2939c9c898e72720939c9c858e7271e639c9c7d8f27258938d8d658f2725a939c9c758e72716639c9c5d8f2725963c9c9724e7271b939c9c6a4f63617638d8d6a4f6361c93d8d8758e7271993d8d85a4f6361b93d8d8664f6361a93d8d8618f6362263d8d8864f6362093d8d87e4f6361eb11be4598ed2d2363e1e18f847b917)
+theorem lookupShard40002_ok : lookupShardOK 4 lookupShard40002 = true := by decide +kernel
+
+def lookupShard40003 : LookupShard := ([(322, 32768), (328, 8192), (384, 24582), (386, 16384), (388, 8192), (512, 53469)], packedWords 30 103 0x21d2d2e64b9393961e4e4ec1b39398f1b86d2d4bb1b1ae1de1e25274b4b789de1e2627b1b1b09e4e4ed1bb1b1949d2d2e54b1b1b8c6e4e4eb8778787a1e4e4e436274e9b84db62893d2d2ad2ec6c6a1b1b1b646d2d2e11b4b4b761de1e23d278e19b49e386763d2d2b46cd8dac63d2d2b18f4b4ae276363ac9c7879c1b4b4b689cb4b6039c6785e4e1e1e393d2d28f264db16724ed89dc93b62693e4e4b92cb4b6c93e4e4b64f9392c877878ac6cd8d991b7272864f9392b93e4e4a8d8e58e6c97893a06dc9c9d874e4e8e1ed2d241b3636709c6c6e01b72726a4f4b4a8364b9c924f4b4a793d2d2964f4b4a6274e4e6d2ec6c69274e4e652ce4e5e873939858f272694b9c9ca09d8d8db93e4e4a52c7879e871e1e858f2726663c9c99d8f4b4a493e4e4a24f9392763c9c9946c9c9de93e4e49a4f93925272727849d8d8d993e4e4921de1e1b877878649d8d8da1b3939806c787a0277878689d3939a1b2727809d39398272727886cb4b621b1b1b886dc9c98273939889c787a21b3636889de1e18)
+theorem lookupShard40003_ok : lookupShardOK 4 lookupShard40003 = true := by decide +kernel
+
+def lookupPart400 : List LookupShard := [lookupShard40000, lookupShard40001, lookupShard40002, lookupShard40003]
+theorem lookupPart400_ok : lookupPart400.all (lookupShardOK 4) = true := by
+  simp [lookupPart400, lookupShard40000_ok, lookupShard40001_ok, lookupShard40002_ok, lookupShard40003_ok]
+end EFLF2Q0

@@ -1,0 +1,84 @@
+module
+public import EFL13.M33Three.QuadNineRowListB
+public import EFL13.M33Three.QuadNineRowInkB0
+public import EFL13.M33Three.QuadNineRowInkB1
+public import EFL13.M33Three.QuadNineRowInkB2
+@[expose] public section
+namespace EFL13M33Three.QuadNine.NineRows
+set_option maxHeartbeats 32000000
+set_option maxRecDepth 8192
+theorem allB : ∀ w ∈ listB, Solved 3 w := by
+  intro w h
+  simp only [listB,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  · exact solvedB0
+  · exact solvedB1
+  · exact solvedB2
+  · exact solvedB3
+  · exact solvedB4
+  · exact solvedB5
+  · exact solvedB6
+  · exact solvedB7
+  · exact solvedB8
+  · exact solvedB9
+  · exact solvedB10
+  · exact solvedB11
+  · exact solvedB12
+  · exact solvedB13
+  · exact solvedB14
+  · exact solvedB15
+  · exact solvedB16
+  · exact solvedB17
+  · exact solvedB18
+  · exact solvedB19
+  · exact solvedB20
+  · exact solvedB21
+  · exact solvedB22
+  · exact solvedB23
+  · exact solvedB24
+  · exact solvedB25
+  · exact solvedB26
+  · exact solvedB27
+  · exact solvedB28
+  · exact solvedB29
+  · exact solvedB30
+  · exact solvedB31
+  · exact solvedB32
+  · exact solvedB33
+  · exact solvedB34
+  · exact solvedB35
+  · exact solvedB36
+  · exact solvedB37
+  · exact solvedB38
+  · exact solvedB39
+  · exact solvedB40
+  · exact solvedB41
+  · exact solvedB42
+  · exact solvedB43
+  · exact solvedB44
+  · exact solvedB45
+  · exact solvedB46
+  · exact solvedB47
+  · exact solvedB48
+  · exact solvedB49
+  · exact solvedB50
+  · exact solvedB51
+  · exact solvedB52
+  · exact solvedB53
+  · exact solvedB54
+  · exact solvedB55
+  · exact solvedB56
+  · exact solvedB57
+  · exact solvedB58
+  · exact solvedB59
+  · exact solvedB60
+  · exact solvedB61
+  · exact solvedB62
+  · exact solvedB63
+  · exact solvedB64
+  · exact solvedB65
+  · exact solvedB66
+  · exact solvedB67
+  · exact solvedB68
+  · exact solvedB69
+end EFL13M33Three.QuadNine.NineRows

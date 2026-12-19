@@ -1,0 +1,65 @@
+module
+public import EFL13.M33Three.ReciprocalQuickLong
+public import EFL13.M33Three.ReciprocalTwoBatchLongThreeBankY2Base
+@[expose] public section
+namespace EFL13M33Three.QuadNine.OddThree.LongRows.Joint.ThreeY2.Words
+open Finset LL NineRows
+open OddTwo.Small (colour col)
+open OrbitRows
+open EFLOuter (mask img emb img_mask mask_injective)
+set_option maxHeartbeats 4800000
+set_option maxRecDepth 8192
+set_option Elab.async false
+
+namespace EflAux0266
+def lp3y2p6N (bits : Nat) : Nat → Nat → List Nat
+  | 0, _ => []
+  | n+1, z => (z % (2 ^ bits)) :: lp3y2p6N bits n (z >>> bits)
+
+def lp3y2p6P (a b : Nat) : Nat → Nat → List (Nat × Nat)
+  | 0, _ => []
+  | n+1, z => (z % (2 ^ a), (z >>> a) % (2 ^ b)) :: lp3y2p6P a b n (z >>> (a+b))
+
+def lp3y2p6C : Nat → Nat → List (Fin 13 × Fin 9)
+  | 0, _ => []
+  | n+1, z =>
+    (⟨(z % 16) % 13, Nat.mod_lt _ (by decide)⟩,
+     ⟨((z >>> 4) % 16) % 9, Nat.mod_lt _ (by decide)⟩) :: lp3y2p6C n (z >>> 8)
+
+
+end EflAux0266
+open EflAux0266 (lp3y2p6N lp3y2p6P lp3y2p6C)
+def e49 : Rep := lp3y2p6N 9 25 0x1088240a029042204c04421104602812088301409044180a048180a03
+def d49 : Masks.Data := ⟨lp3y2p6C 16 0x88381867571756261645358424835170,24,8,0x48d000002f00509200294400808b0029440050920006250048d00010270086280021510045120032090090a8004944,lp3y2p6P 32 32 7 0xfddf0000feef0000fd7f0000febf0000fbf70000f7fb0000d5ff0000eaff0000eeff0000ddff00007f7f0000bfbf00003faf00003f5f,lp3y2p6N 32 9 0xc3c000003c0c000033c00000300300000c3000000c030000030c0000003c00000033⟩
+def v49 : Doubles.Fields := lp3y2p6P 9 21 27 0x1ff70800fdfc1003ff90200afe4041c74e90071ff2101c7fa82031f52041f83c6003e359101f87a420763f1041eb0a3006d8d8a01df3e2403fc48881ff3c2107ff10601b6ce14077f284817f8c1107afc8301fde20a07fdd02417fba0607f7b0141b6f803
+theorem proof49 : Sound w49 := Quick.quick_sound (D := d49) (V := v49) (E := e49) (m0 := 3) (n0 := 5) lab tri (by decide +kernel)
+
+def e50 : Rep := lp3y2p6N 9 25 0x1088240a02904220902602210882301409044210c048220c050180a03
+def d50 : Masks.Data := ⟨lp3y2p6C 16 0x58482877371766463525841433134230,24,11,0x90510025a0008548000a26003118000a26008a50003184005058000227008053002528004628003111008846002528009045002a120046a0003111009148000a26,lp3y2p6P 32 32 10 0x3ffdf7003ffefb003ffeff003ffdff003ffb9f003ff76f003fdfff003fefff003eefff003ddfff0035fffd003afffe001febfb002fd7f7001b3ffb00273ff7002fffef001fffdf002fbfff001f7fff,lp3y2p6N 32 9 0x30c30c00300f0c00300cc0000c3003000c0cc0000c00c30003030c0000c03000003030⟩
+def v50 : Doubles.Fields := lp3y2p6P 9 21 27 0x3be70800df4c1001fff0200fef4040c79e90071eea101c3fe820517e2041f056600767e9101f9be4203e7f10417c1a3007f898a01fa7a2403f9f8881de7c21077e18601ff9a1406fc78481fb9c1103ff883017de20a07ff90241eee80606fde0141f7d403
+theorem proof50 : Sound w50 := Quick.quick_sound (D := d50) (V := v50) (E := e50) (m0 := 3) (n0 := 5) lab tri (by decide +kernel)
+
+def e51 : Rep := lp3y2p6N 9 25 0x1088240a029042208c04421104602812084301409044180a048180a03
+def d51 : Masks.Data := ⟨lp3y2p6C 16 0x58381857271776261635256444836150,24,7,0x522200211500315000088d00508a000a1500842a00224500850c0032220085440048890050a2002a50,lp3y2p6P 32 32 9 0x3ff700003ffb00003f7f00003fbf00003ebf00003d7f000035ef00003adf00003bbf0000377f00001feb00002fd700001dff00002eff000017ef00002bdf00002fdf00001fef,lp3y2p6N 32 7 0x3330000030f000000cf000000c0c0000030c000000cc00000003⟩
+def v51 : Doubles.Fields := lp3y2p6P 9 21 27 0x2db70800ffdc1003feb0200eff4041c7c690071fba101c3fa82071ff2041f82e600363f1101f8f24207e361040df0c3007ecd8a01b63e2407fce8881ff342106db18601fbce1407b6284817f4c1107ff48300dff00a07ff902417f7a0607b6f0141b6f803
+theorem proof51 : Sound w51 := Quick.quick_sound (D := d51) (V := v51) (E := e51) (m0 := 3) (n0 := 5) lab tri (by decide +kernel)
+
+def e52 : Rep := lp3y2p6N 9 25 0x10882405208441204c04421104602811084301409044180a048180a03
+def d52 : Masks.Data := ⟨lp3y2p6C 16 0x78685857372786461665256423135221,24,7,0x90c8000a07002891000646009148004a220048a200261400923000490a0048a2001245009098002544,lp3y2p6P 32 32 8 0x3fef00003fdf00003f7f00003fbf00003dbb00003e77000037df00003bef00003bf7000037fb00001ff700002ffb000015ff00002aff00002eff00001dff,lp3y2p6N 32 5 0x330c00000cc000000330000000f000000003⟩
+def v52 : Doubles.Fields := lp3y2p6P 9 21 27 0x3be70800f7ec1003ffd0200bffc041c5de90070fea100c7fc82051d7a041e83e6003e3e9101785c420663e90419f1a3003fc98a01ff3a2407f4f0881fb3e2107bf18601fed21407ef70480ffde1105fd083019fe00a07f798241eff80607dea0141fef403
+theorem proof52 : Sound w52 := Quick.quick_sound (D := d52) (V := v52) (E := e52) (m0 := 3) (n0 := 5) lab tri (by decide +kernel)
+
+def e53 : Rep := lp3y2p6N 9 25 0x1088240a029042209026022104602812088421809044180a048180a03
+def d53 : Masks.Data := ⟨lp3y2p6C 16 0x68582867371766563645255434738271,24,5,0x50a2002a1400892200460c0080d4004628004a21003144008509003092,lp3y2p6P 32 32 5 0x3fb000003f7000003df000003ef000003ef000003df0000037f000003bf000002bf0000017f,lp3y2p6N 32 6 0x3300000030c000000f0000000cc0000003c00000003⟩
+def v53 : Doubles.Fields := lp3y2p6P 9 21 27 0x3ff30800dfec1003f7d0200bbbc041c74e90071fc2101c7f88205177a041f03e6007e1e9101f8fc4207e3e9041ff0a3007b898a017d1a24036cf0881ff342107df18601ffca1406fe30480dbce11036fc83017dd40a07fdd8241eee80606fee8141f7fc03
+theorem proof53 : Sound w53 := Quick.quick_sound (D := d53) (V := v53) (E := e53) (m0 := 3) (n0 := 5) lab tri (by decide +kernel)
+theorem batch6 : Certified part6 := by
+  intro i hi
+  simp only [part6,List.mem_cons,List.not_mem_nil,or_false] at hi
+  rcases hi with rfl | rfl | rfl | rfl | rfl
+  · exact proof49
+  · exact proof50
+  · exact proof51
+  · exact proof52
+  · exact proof53
+end EFL13M33Three.QuadNine.OddThree.LongRows.Joint.ThreeY2.Words

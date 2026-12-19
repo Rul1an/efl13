@@ -1,0 +1,151 @@
+module
+public import EFL13.M33Three.TenQuartet33R06P536.Rows000
+public import EFL13.M33Three.TenQuartet33R06P536.Rows004
+public import EFL13.M33Three.TenQuartet33R06P536.Rows008
+public import EFL13.M33Three.TenQuartet33R06P536.Rows012
+public import EFL13.M33Three.TenQuartet33R06P536.Rows016
+public import EFL13.M33Three.TenQuartet33R06P536.Rows020
+public import EFL13.M33Three.TenQuartet33R06P536.Rows024
+public import EFL13.M33Three.TenQuartet33R06P536.Rows028
+public import EFL13.M33Three.TenQuartet33R06P536.Rows032
+public import EFL13.M33Three.TenQuartet33R06P536.Rows036
+public import EFL13.M33Three.TenQuartet33R06P536.Rows040
+public import EFL13.M33Three.TenQuartet33R06P536.Rows044
+public import EFL13.M33Three.TenQuartet33R06P536.Rows048
+public import EFL13.M33Three.TenQuartet33R06P536.Rows052
+public import EFL13.M33Three.TenQuartet33R06P536.Rows056
+public import EFL13.M33Three.TenQuartet33R06P536.Rows060
+public import EFL13.M33Three.TenQuartet33R06P536.Rows064
+public import EFL13.M33Three.TenQuartet33R06P536.Rows068
+public import EFL13.M33Three.TenQuartet33R06P536.Rows072
+public import EFL13.M33Three.TenQuartet33R06P536.Rows076
+public import EFL13.M33Three.TenQuartet33R06P536.Rows080
+public import EFL13.M33Three.TenQuartet33R06P536.Rows084
+public import EFL13.M33Three.TenQuartet33R06P536.Rows088
+public import EFL13.M33Three.TenQuartet33R06P536.Rows092
+public import EFL13.M33Three.TenQuartet33R06P536.Rows096
+public import EFL13.M33Three.TenQuartet33R06P536.Rows100
+public import EFL13.M33Three.TenQuartet33R06P536.Rows104
+public import EFL13.M33Three.TenQuartet33R06P536.Rows108
+
+@[expose] public section
+namespace EFL13M33Three.TenQuartet33R06P536
+open EFL13Geometry EFL13M33Stars ExtraPalette Triangle Triangle.Packed
+set_option maxHeartbeats 0
+set_option maxRecDepth 8192
+theorem exactRows (i : Fin xs.size) : checkRow xs plans matrix i=true := by
+  change Fin 112 at i
+  fin_cases i
+  · exact row0
+  · exact row1
+  · exact row2
+  · exact row3
+  · exact row4
+  · exact row5
+  · exact row6
+  · exact row7
+  · exact row8
+  · exact row9
+  · exact row10
+  · exact row11
+  · exact row12
+  · exact row13
+  · exact row14
+  · exact row15
+  · exact row16
+  · exact row17
+  · exact row18
+  · exact row19
+  · exact row20
+  · exact row21
+  · exact row22
+  · exact row23
+  · exact row24
+  · exact row25
+  · exact row26
+  · exact row27
+  · exact row28
+  · exact row29
+  · exact row30
+  · exact row31
+  · exact row32
+  · exact row33
+  · exact row34
+  · exact row35
+  · exact row36
+  · exact row37
+  · exact row38
+  · exact row39
+  · exact row40
+  · exact row41
+  · exact row42
+  · exact row43
+  · exact row44
+  · exact row45
+  · exact row46
+  · exact row47
+  · exact row48
+  · exact row49
+  · exact row50
+  · exact row51
+  · exact row52
+  · exact row53
+  · exact row54
+  · exact row55
+  · exact row56
+  · exact row57
+  · exact row58
+  · exact row59
+  · exact row60
+  · exact row61
+  · exact row62
+  · exact row63
+  · exact row64
+  · exact row65
+  · exact row66
+  · exact row67
+  · exact row68
+  · exact row69
+  · exact row70
+  · exact row71
+  · exact row72
+  · exact row73
+  · exact row74
+  · exact row75
+  · exact row76
+  · exact row77
+  · exact row78
+  · exact row79
+  · exact row80
+  · exact row81
+  · exact row82
+  · exact row83
+  · exact row84
+  · exact row85
+  · exact row86
+  · exact row87
+  · exact row88
+  · exact row89
+  · exact row90
+  · exact row91
+  · exact row92
+  · exact row93
+  · exact row94
+  · exact row95
+  · exact row96
+  · exact row97
+  · exact row98
+  · exact row99
+  · exact row100
+  · exact row101
+  · exact row102
+  · exact row103
+  · exact row104
+  · exact row105
+  · exact row106
+  · exact row107
+  · exact row108
+  · exact row109
+  · exact row110
+  · exact row111
+end EFL13M33Three.TenQuartet33R06P536

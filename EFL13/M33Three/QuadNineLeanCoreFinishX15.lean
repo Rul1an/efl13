@@ -1,0 +1,293 @@
+module
+public import EFL13.M33Three.QuadNineLeanCorePalX15B00
+public import EFL13.M33Three.QuadNineLeanCorePalX15B01
+public import EFL13.M33Three.QuadNineLeanCorePalX15B02
+public import EFL13.M33Three.QuadNineLeanCorePalX15B03
+public import EFL13.M33Three.QuadNineLeanCorePalX15B04
+public import EFL13.M33Three.QuadNineLeanCorePalX15B05
+public import EFL13.M33Three.QuadNineLeanCorePalX15B06
+public import EFL13.M33Three.QuadNineLeanCorePalX15B07
+public import EFL13.M33Three.QuadNineLeanCorePalX15B08
+public import EFL13.M33Three.QuadNineLeanCorePalX15B09
+public import EFL13.M33Three.QuadNineLeanCorePalX15B10
+public import EFL13.M33Three.QuadNineLeanCorePalX15B11
+public import EFL13.M33Three.QuadNineLeanCorePalX15B12
+public import EFL13.M33Three.QuadNineLeanCorePalX15B13
+public import EFL13.M33Three.QuadNineLeanCorePalX15B14
+public import EFL13.M33Three.QuadNineLeanCorePalX15B15
+public import EFL13.M33Three.QuadNineLeanCorePalX15B16
+public import EFL13.M33Three.QuadNineLeanCorePalX15B17
+public import EFL13.M33Three.QuadNineLeanCorePalX15B18
+public import EFL13.M33Three.QuadNineLeanCorePalX15B19
+public import EFL13.M33Three.QuadNineLeanCorePalX15B20
+public import EFL13.M33Three.QuadNineLeanCorePalX15B21
+public import EFL13.M33Three.QuadNineLeanCorePalX15B22
+public import EFL13.M33Three.QuadNineLeanCorePalX15B23
+public import EFL13.M33Three.QuadNineLeanCorePalX15B24
+public import EFL13.M33Three.QuadNineLeanCorePalX15B25
+public import EFL13.M33Three.QuadNineLeanCorePalX15B26
+public import EFL13.M33Three.QuadNineLeanCorePalX15B27
+public import EFL13.M33Three.QuadNineLeanCorePalX15B28
+public import EFL13.M33Three.QuadNineLeanCorePalX15B29
+public import EFL13.M33Three.QuadNineLeanCorePalX15B30
+public import EFL13.M33Three.QuadNineLeanCorePalX15B31
+public import EFL13.M33Three.QuadNineLeanCorePalX15B32
+public import EFL13.M33Three.QuadNineLeanCorePalX15B33
+public import EFL13.M33Three.QuadNineLeanCorePalX15B34
+public import EFL13.M33Three.QuadNineLeanCorePalX15B35
+public import EFL13.M33Three.QuadNineLeanCorePalX15B36
+public import EFL13.M33Three.QuadNineLeanCorePalX15B37
+public import EFL13.M33Three.QuadNineLeanCorePalX15B38
+public import EFL13.M33Three.QuadNineLeanCorePalX15B39
+public import EFL13.M33Three.QuadNineLeanCorePalX15B40
+public import EFL13.M33Three.QuadNineLeanCorePalX15B41
+public import EFL13.M33Three.QuadNineLeanCorePalX15B42
+public import EFL13.M33Three.QuadNineLeanCorePalX15B43
+public import EFL13.M33Three.QuadNineLeanCorePalX15B44
+public import EFL13.M33Three.QuadNineLeanCorePalX15B45
+public import EFL13.M33Three.QuadNineLeanCorePalX15B46
+public import EFL13.M33Three.QuadNineLeanCoreBoundX15
+@[expose] public section
+namespace EFL13M33Three.QuadNine.ShortPack.C15
+open Fork7
+set_option maxHeartbeats 8400000
+set_option maxRecDepth 16384
+theorem solved : UniversalShort [70, 176, 200, 259, 280, 292] := by
+  apply universal covered
+  intro B h
+  simp only [words,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact ⟨_,_,ok0⟩
+  · exact ⟨_,_,ok1⟩
+  · exact ⟨_,_,ok2⟩
+  · exact ⟨_,_,ok3⟩
+  · exact ⟨_,_,ok4⟩
+  · exact ⟨_,_,ok5⟩
+  · exact ⟨_,_,ok6⟩
+  · exact ⟨_,_,ok7⟩
+  · exact ⟨_,_,ok8⟩
+  · exact ⟨_,_,ok9⟩
+  · exact ⟨_,_,ok10⟩
+  · exact ⟨_,_,ok11⟩
+  · exact ⟨_,_,ok12⟩
+  · exact ⟨_,_,ok13⟩
+  · exact ⟨_,_,ok14⟩
+  · exact ⟨_,_,ok15⟩
+  · exact ⟨_,_,ok16⟩
+  · exact ⟨_,_,ok17⟩
+  · exact ⟨_,_,ok18⟩
+  · exact ⟨_,_,ok19⟩
+  · exact ⟨_,_,ok20⟩
+  · exact ⟨_,_,ok21⟩
+  · exact ⟨_,_,ok22⟩
+  · exact ⟨_,_,ok23⟩
+  · exact ⟨_,_,ok24⟩
+  · exact ⟨_,_,ok25⟩
+  · exact ⟨_,_,ok26⟩
+  · exact ⟨_,_,ok27⟩
+  · exact ⟨_,_,ok28⟩
+  · exact ⟨_,_,ok29⟩
+  · exact ⟨_,_,ok30⟩
+  · exact ⟨_,_,ok31⟩
+  · exact ⟨_,_,ok32⟩
+  · exact ⟨_,_,ok33⟩
+  · exact ⟨_,_,ok34⟩
+  · exact ⟨_,_,ok35⟩
+  · exact ⟨_,_,ok36⟩
+  · exact ⟨_,_,ok37⟩
+  · exact ⟨_,_,ok38⟩
+  · exact ⟨_,_,ok39⟩
+  · exact ⟨_,_,ok40⟩
+  · exact ⟨_,_,ok41⟩
+  · exact ⟨_,_,ok42⟩
+  · exact ⟨_,_,ok43⟩
+  · exact ⟨_,_,ok44⟩
+  · exact ⟨_,_,ok45⟩
+  · exact ⟨_,_,ok46⟩
+  · exact ⟨_,_,ok47⟩
+  · exact ⟨_,_,ok48⟩
+  · exact ⟨_,_,ok49⟩
+  · exact ⟨_,_,ok50⟩
+  · exact ⟨_,_,ok51⟩
+  · exact ⟨_,_,ok52⟩
+  · exact ⟨_,_,ok53⟩
+  · exact ⟨_,_,ok54⟩
+  · exact ⟨_,_,ok55⟩
+  · exact ⟨_,_,ok56⟩
+  · exact ⟨_,_,ok57⟩
+  · exact ⟨_,_,ok58⟩
+  · exact ⟨_,_,ok59⟩
+  · exact ⟨_,_,ok60⟩
+  · exact ⟨_,_,ok61⟩
+  · exact ⟨_,_,ok62⟩
+  · exact ⟨_,_,ok63⟩
+  · exact ⟨_,_,ok64⟩
+  · exact ⟨_,_,ok65⟩
+  · exact ⟨_,_,ok66⟩
+  · exact ⟨_,_,ok67⟩
+  · exact ⟨_,_,ok68⟩
+  · exact ⟨_,_,ok69⟩
+  · exact ⟨_,_,ok70⟩
+  · exact ⟨_,_,ok71⟩
+  · exact ⟨_,_,ok72⟩
+  · exact ⟨_,_,ok73⟩
+  · exact ⟨_,_,ok74⟩
+  · exact ⟨_,_,ok75⟩
+  · exact ⟨_,_,ok76⟩
+  · exact ⟨_,_,ok77⟩
+  · exact ⟨_,_,ok78⟩
+  · exact ⟨_,_,ok79⟩
+  · exact ⟨_,_,ok80⟩
+  · exact ⟨_,_,ok81⟩
+  · exact ⟨_,_,ok82⟩
+  · exact ⟨_,_,ok83⟩
+  · exact ⟨_,_,ok84⟩
+  · exact ⟨_,_,ok85⟩
+  · exact ⟨_,_,ok86⟩
+  · exact ⟨_,_,ok87⟩
+  · exact ⟨_,_,ok88⟩
+  · exact ⟨_,_,ok89⟩
+  · exact ⟨_,_,ok90⟩
+  · exact ⟨_,_,ok91⟩
+  · exact ⟨_,_,ok92⟩
+  · exact ⟨_,_,ok93⟩
+  · exact ⟨_,_,ok94⟩
+  · exact ⟨_,_,ok95⟩
+  · exact ⟨_,_,ok96⟩
+  · exact ⟨_,_,ok97⟩
+  · exact ⟨_,_,ok98⟩
+  · exact ⟨_,_,ok99⟩
+  · exact ⟨_,_,ok100⟩
+  · exact ⟨_,_,ok101⟩
+  · exact ⟨_,_,ok102⟩
+  · exact ⟨_,_,ok103⟩
+  · exact ⟨_,_,ok104⟩
+  · exact ⟨_,_,ok105⟩
+  · exact ⟨_,_,ok106⟩
+  · exact ⟨_,_,ok107⟩
+  · exact ⟨_,_,ok108⟩
+  · exact ⟨_,_,ok109⟩
+  · exact ⟨_,_,ok110⟩
+  · exact ⟨_,_,ok111⟩
+  · exact ⟨_,_,ok112⟩
+  · exact ⟨_,_,ok113⟩
+  · exact ⟨_,_,ok114⟩
+  · exact ⟨_,_,ok115⟩
+  · exact ⟨_,_,ok116⟩
+  · exact ⟨_,_,ok117⟩
+  · exact ⟨_,_,ok118⟩
+  · exact ⟨_,_,ok119⟩
+  · exact ⟨_,_,ok120⟩
+  · exact ⟨_,_,ok121⟩
+  · exact ⟨_,_,ok122⟩
+  · exact ⟨_,_,ok123⟩
+  · exact ⟨_,_,ok124⟩
+  · exact ⟨_,_,ok125⟩
+  · exact ⟨_,_,ok126⟩
+  · exact ⟨_,_,ok127⟩
+  · exact ⟨_,_,ok128⟩
+  · exact ⟨_,_,ok129⟩
+  · exact ⟨_,_,ok130⟩
+  · exact ⟨_,_,ok131⟩
+  · exact ⟨_,_,ok132⟩
+  · exact ⟨_,_,ok133⟩
+  · exact ⟨_,_,ok134⟩
+  · exact ⟨_,_,ok135⟩
+  · exact ⟨_,_,ok136⟩
+  · exact ⟨_,_,ok137⟩
+  · exact ⟨_,_,ok138⟩
+  · exact ⟨_,_,ok139⟩
+  · exact ⟨_,_,ok140⟩
+  · exact ⟨_,_,ok141⟩
+  · exact ⟨_,_,ok142⟩
+  · exact ⟨_,_,ok143⟩
+  · exact ⟨_,_,ok144⟩
+  · exact ⟨_,_,ok145⟩
+  · exact ⟨_,_,ok146⟩
+  · exact ⟨_,_,ok147⟩
+  · exact ⟨_,_,ok148⟩
+  · exact ⟨_,_,ok149⟩
+  · exact ⟨_,_,ok150⟩
+  · exact ⟨_,_,ok151⟩
+  · exact ⟨_,_,ok152⟩
+  · exact ⟨_,_,ok153⟩
+  · exact ⟨_,_,ok154⟩
+  · exact ⟨_,_,ok155⟩
+  · exact ⟨_,_,ok156⟩
+  · exact ⟨_,_,ok157⟩
+  · exact ⟨_,_,ok158⟩
+  · exact ⟨_,_,ok159⟩
+  · exact ⟨_,_,ok160⟩
+  · exact ⟨_,_,ok161⟩
+  · exact ⟨_,_,ok162⟩
+  · exact ⟨_,_,ok163⟩
+  · exact ⟨_,_,ok164⟩
+  · exact ⟨_,_,ok165⟩
+  · exact ⟨_,_,ok166⟩
+  · exact ⟨_,_,ok167⟩
+  · exact ⟨_,_,ok168⟩
+  · exact ⟨_,_,ok169⟩
+  · exact ⟨_,_,ok170⟩
+  · exact ⟨_,_,ok171⟩
+  · exact ⟨_,_,ok172⟩
+  · exact ⟨_,_,ok173⟩
+  · exact ⟨_,_,ok174⟩
+  · exact ⟨_,_,ok175⟩
+  · exact ⟨_,_,ok176⟩
+  · exact ⟨_,_,ok177⟩
+  · exact ⟨_,_,ok178⟩
+  · exact ⟨_,_,ok179⟩
+  · exact ⟨_,_,ok180⟩
+  · exact ⟨_,_,ok181⟩
+  · exact ⟨_,_,ok182⟩
+  · exact ⟨_,_,ok183⟩
+  · exact ⟨_,_,ok184⟩
+  · exact ⟨_,_,ok185⟩
+  · exact ⟨_,_,ok186⟩
+  · exact ⟨_,_,ok187⟩
+  · exact ⟨_,_,ok188⟩
+  · exact ⟨_,_,ok189⟩
+  · exact ⟨_,_,ok190⟩
+  · exact ⟨_,_,ok191⟩
+  · exact ⟨_,_,ok192⟩
+  · exact ⟨_,_,ok193⟩
+  · exact ⟨_,_,ok194⟩
+  · exact ⟨_,_,ok195⟩
+  · exact ⟨_,_,ok196⟩
+  · exact ⟨_,_,ok197⟩
+  · exact ⟨_,_,ok198⟩
+  · exact ⟨_,_,ok199⟩
+  · exact ⟨_,_,ok200⟩
+  · exact ⟨_,_,ok201⟩
+  · exact ⟨_,_,ok202⟩
+  · exact ⟨_,_,ok203⟩
+  · exact ⟨_,_,ok204⟩
+  · exact ⟨_,_,ok205⟩
+  · exact ⟨_,_,ok206⟩
+  · exact ⟨_,_,ok207⟩
+  · exact ⟨_,_,ok208⟩
+  · exact ⟨_,_,ok209⟩
+  · exact ⟨_,_,ok210⟩
+  · exact ⟨_,_,ok211⟩
+  · exact ⟨_,_,ok212⟩
+  · exact ⟨_,_,ok213⟩
+  · exact ⟨_,_,ok214⟩
+  · exact ⟨_,_,ok215⟩
+  · exact ⟨_,_,ok216⟩
+  · exact ⟨_,_,ok217⟩
+  · exact ⟨_,_,ok218⟩
+  · exact ⟨_,_,ok219⟩
+  · exact ⟨_,_,ok220⟩
+  · exact ⟨_,_,ok221⟩
+  · exact ⟨_,_,ok222⟩
+  · exact ⟨_,_,ok223⟩
+  · exact ⟨_,_,ok224⟩
+  · exact ⟨_,_,ok225⟩
+  · exact ⟨_,_,ok226⟩
+  · exact ⟨_,_,ok227⟩
+  · exact ⟨_,_,ok228⟩
+  · exact ⟨_,_,ok229⟩
+  · exact ⟨_,_,ok230⟩
+  · exact ⟨_,_,ok231⟩
+  · exact ⟨_,_,ok232⟩
+end EFL13M33Three.QuadNine.ShortPack.C15

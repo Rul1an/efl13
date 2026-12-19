@@ -1,0 +1,72 @@
+module
+public import EFL13.M33Three.TenLinkedSplit
+public import EFL13.M33Three.ExtraPaletteOne
+
+@[expose] public section
+namespace EFL13M33Three.LinkedStar
+open EFL13Geometry EFL13Completion EFL13RankSixCatalogue EFL13M33Stars Outside ExtraPalette Finset
+
+def OneSol (core : List Nat) := ∀ t ∈ potential core, ∀ {P : Family}, Linear P →
+  (∀ L ∈ P, 2≤L.card) → decoded core ⊆ P → (∀ L ∈ P, 3≤L.card → L ∈ decoded core ∪ {line t}) → Colorable P
+
+private theorem low_cover : decoded TenTwo.lowMasks =
+    ((univ : Line).powersetCard 3).filter (fun L => (0 : Fin 13) ∉ L ∧ 1 ∉ L) := by decide +kernel
+
+/-- At degrees five and five there is exactly one exterior triple, and its mask passes the table test. -/
+theorem one_physical {Q : Family} (lin : Linear Q) (t : count Q 3 = 10)
+    (sz : ∀ L ∈ Q, 2≤L.card) (cap : ∀ L ∈ Q, L.card≤3)
+    {a b : Fin 13} (h : OrderedHubs Q a b) (da : degree Q a=5) (db : degree Q b=5)
+    (core : List Nat) (paint : OneSol core) (σ : Equiv.Perm (Fin 13)) (sa : σ a=0) (sb : σ b=1)
+    (pin : permFamily σ (fan Q a ∪ fan Q b)=decoded core) : Colorable Q := by
+  classical
+  let F := fan Q a ∪ fan Q b
+  let D := tri Q \ F
+  obtain ⟨_,_,_,_,_,_,_,_,_,num,away⟩ := linked_split lin t h
+  change D.card + degree Q a + degree Q b=11 at num
+  obtain ⟨L,eqL⟩ := card_eq_one.mp (show D.card=1 by omega)
+  have ld : L ∈ D := eqL ▸ mem_singleton_self _
+  obtain ⟨lt,notOld⟩ := mem_sdiff.mp ld
+  obtain ⟨lq,three⟩ := mem_filter.mp lt
+  have none := away L ld
+  let M := L.map σ.toEmbedding
+  have low : M ∈ decoded TenTwo.lowMasks := by
+    rw [low_cover]
+    refine mem_filter.mpr ⟨mem_powersetCard.mpr ⟨subset_univ _,by simpa [M] using three⟩,?_,?_⟩
+    · rw [← sa]; exact fun v => none.1 ((mem_map' σ.toEmbedding).mp v)
+    · rw [← sb]; exact fun v => none.2 ((mem_map' σ.toEmbedding).mp v)
+  obtain ⟨u,hu,eu⟩ := mem_image.mp low
+  have inc : F ⊆ Q := union_subset
+    ((filter_subset _ _).trans (filter_subset _ _)) ((filter_subset _ _).trans (filter_subset _ _))
+  have candidate : u ∈ potential core := by
+    apply List.mem_filter.mpr
+    refine ⟨List.mem_toFinset.mp hu,List.all_eq_true.mpr (fun k hk => decide_eq_true ?_)⟩
+    have old : line k ∈ decoded core := mem_image_of_mem _ (List.mem_toFinset.mpr hk)
+    rw [← pin] at old
+    obtain ⟨A,ha,eq⟩ := mem_image.mp old
+    rw [eu,← eq]
+    change (L.map σ.toEmbedding ∩ A.map σ.toEmbedding).card≤1
+    rw [← map_inter,card_map]
+    exact lin _ lq _ (inc ha) (fun e => notOld (e ▸ ha))
+  apply colorable_of_permFamily σ
+  apply paint u candidate
+  · intro A ha B hb ne
+    obtain ⟨X,hx,rfl⟩ := mem_image.mp ha
+    obtain ⟨Y,hy,rfl⟩ := mem_image.mp hb
+    rw [← map_inter,card_map]
+    exact lin _ hx _ hy (fun e => ne (e ▸ rfl))
+  · intro A ha
+    obtain ⟨X,hx,rfl⟩ := mem_image.mp ha
+    simpa using sz X hx
+  · rw [← pin]
+    exact image_subset_image inc
+  · intro A ha big
+    obtain ⟨X,hx,rfl⟩ := mem_image.mp ha
+    rw [card_map] at big
+    have triX : X ∈ tri Q := mem_filter.mpr ⟨hx,Nat.le_antisymm (cap _ hx) big⟩
+    by_cases inF : X ∈ F
+    · exact mem_union_left _ (pin ▸ mem_image_of_mem _ inF)
+    · have inD : X ∈ D := mem_sdiff.mpr ⟨triX,inF⟩
+      rw [eqL] at inD
+      rw [mem_singleton.mp inD]
+      exact mem_union_right _ (mem_singleton.mpr eu.symm)
+end EFL13M33Three.LinkedStar

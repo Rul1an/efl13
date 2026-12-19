@@ -1,0 +1,12 @@
+module
+import all Mathlib.Data.List.Sort
+public import EFL13.M33Three.TenTwoGrowth.Data
+public import EFL13.M33Three.TenTwoTerminal
+
+@[expose] public section
+namespace EFL13M33Three.TenTwoGrowth
+open EFL13M33Three.TenTwo
+set_option maxHeartbeats 0
+set_option maxRecDepth 8192
+theorem okEnd5_3P1 : terminal s5_3_1 2 = true := by decide +kernel
+end EFL13M33Three.TenTwoGrowth

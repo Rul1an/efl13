@@ -1,0 +1,19 @@
+module
+public meta import CrossMasks
+public import EFL13.M33Three.LeafCrossGrid
+public import EFL13.M33Three.Cross44Case40
+public import EFL13.M33Three.CrossData40
+public import EFL13.M33Three.LeafCrossQuick
+@[expose] public section
+namespace EFL13M33Three.Cross.Grid.Shape40
+set_option maxHeartbeats 0
+set_option maxRecDepth 8192
+crossTints 40 372 323 0 67
+def base : List Nat := [1027, 1036, 49, 448, 5, 9, 65, 129, 257, 513, 6, 10, 18, 34, 66, 130, 258, 514, 20, 36, 68, 132, 260, 516, 24, 40, 72, 136, 264, 520, 80, 144, 272, 528, 1040, 96, 160, 288, 544, 1056, 576, 1088, 640, 1152, 768, 1280, 1536]
+def edges : List Nat := [5, 9, 65, 129, 257, 513, 6, 10, 18, 34, 66, 130, 258, 514, 20, 36, 68, 132, 260, 516, 24, 40, 72, 136, 264, 520, 80, 144, 272, 528, 96, 160, 288, 544, 576, 640, 768]
+def palette (e : Nat) : Tint := (if e < 520 then (if e < 96 then (if e < 36 then (if e < 18 then (if e < 9 then (if e < 6 then c4 else c10) else (if e < 10 then c5 else c11)) else (if e < 24 then (if e < 20 then c12 else c18) else (if e < 34 then c24 else c13))) else (if e < 66 then (if e < 49 then (if e < 40 then c19 else c25) else (if e < 65 then c2 else c6)) else (if e < 72 then (if e < 68 then c14 else c20) else (if e < 80 then c26 else c30)))) else (if e < 258 then (if e < 136 then (if e < 130 then (if e < 129 then c35 else c7) else (if e < 132 then c15 else c21)) else (if e < 160 then (if e < 144 then c27 else c31) else (if e < 257 then c36 else c8))) else (if e < 288 then (if e < 264 then (if e < 260 then c16 else c22) else (if e < 272 then c28 else c32)) else (if e < 513 then (if e < 448 then c37 else c3) else (if e < 514 then c9 else (if e < 516 then c17 else c23)))))) else (if e < 2056 then (if e < 1040 then (if e < 640 then (if e < 544 then (if e < 528 then c29 else c33) else (if e < 576 then c38 else c40)) else (if e < 1027 then (if e < 768 then c42 else c44) else (if e < 1036 then c0 else c1))) else (if e < 1280 then (if e < 1088 then (if e < 1056 then c34 else c39) else (if e < 1152 then c41 else c43)) else (if e < 2049 then (if e < 1536 then c45 else c46) else (if e < 2050 then c47 else (if e < 2052 then c48 else c49))))) else (if e < 4098 then (if e < 2176 then (if e < 2080 then (if e < 2064 then c50 else c51) else (if e < 2112 then c52 else c53)) else (if e < 2560 then (if e < 2304 then c54 else c55) else (if e < 4097 then c56 else c57))) else (if e < 4128 then (if e < 4104 then (if e < 4100 then c58 else c59) else (if e < 4112 then c60 else c61)) else (if e < 4224 then (if e < 4160 then c62 else c63) else (if e < 4352 then c64 else (if e < 4608 then c65 else c66)))))))
+theorem spots : (views palette base).all (pointTest 323) := by decide +kernel
+theorem agree : (trays palette edges).map (Sides.mask 323) = Cross44Case40.masks.flatten := Quick.tags_quick (by decide +kernel)
+theorem valid : Valid base edges :=
+  verify palette Cross44Case40.hit agree spots
+end EFL13M33Three.Cross.Grid.Shape40

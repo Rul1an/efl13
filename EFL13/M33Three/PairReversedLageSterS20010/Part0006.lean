@@ -1,0 +1,14 @@
+module
+public meta import PairDecoder
+public import EFL13.M33Three.PairLiteral
+public import EFL13.M33Three.PairInlineBits
+public import EFL13.M33Three.PairReversedLageSterS20010.Part0004
+public import EFL13.M33Three.PairReversedLageSterS20010.Part0005
+@[expose] public section
+namespace EFLPairReversedLageSterS20010
+open EFLPairDerivation EFLWordCover EFLPaintedLeaf EFLMaskTable
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+pairBlock 1152
+  0 20436898616156181717496164957114739196096 0x150004bcab98765432108023fe400008ff500880825e5d4c38109b2a40114e28110104bcba987201365480229c48220209797530e4206ca900453888440412f2ea61d950c086008a7104880825e5d4c3b2a1900c0114e20400453880800e1e20190
+end EFLPairReversedLageSterS20010

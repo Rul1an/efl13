@@ -1,0 +1,74 @@
+module
+public import EFL13.M33Three.ReciprocalTwoBatchMixGridX5000
+public import EFL13.M33Three.ReciprocalTwoBatchMixGridX5001
+public import EFL13.M33Three.ReciprocalTwoBatchMixGridX5002
+public import EFL13.M33Three.ReciprocalTwoBatchMixGridX5003
+public import EFL13.M33Three.ReciprocalTwoBatchMixGridX5004
+public import EFL13.M33Three.ReciprocalTwoBatchMixGridX5005
+public import EFL13.M33Three.ReciprocalTwoBatchMixGridX5006
+public import EFL13.M33Three.ReciprocalTwoBatchMixGridX5007
+public import EFL13.M33Three.ReciprocalTwoBatchMixGridX5008
+public import EFL13.M33Three.ReciprocalTwoBatchMixGridX5009
+public import EFL13.M33Three.ReciprocalTwoBatchMixGridX5010
+public import EFL13.M33Three.ReciprocalTwoBatchMixGridX5011
+public import EFL13.M33Three.ReciprocalTwoBatchMixGridX5012
+public import EFL13.M33Three.ReciprocalTwoBatchMixGridX5013
+public import EFL13.M33Three.ReciprocalTwoBatchMixGridX5014
+public import EFL13.M33Three.ReciprocalTwoBatchMixGridX5015
+public import EFL13.M33Three.ReciprocalTwoBatchMixGridX5016
+public import EFL13.M33Three.ReciprocalTwoBatchMixGridX5017
+public import EFL13.M33Three.ReciprocalTwoBatchMixGridX5018
+public import EFL13.M33Three.ReciprocalTwoBatchMixGridX5019
+public import EFL13.M33Three.ReciprocalTwoBatchMixGridX5020
+public import EFL13.M33Three.ReciprocalTwoBatchMixGridX5021
+public import EFL13.M33Three.ReciprocalTwoBatchMixGridX5022
+public import EFL13.M33Three.ReciprocalTwoBatchMixGridX5023
+public import EFL13.M33Three.ReciprocalTwoBatchMixGridX5024
+public import EFL13.M33Three.ReciprocalTwoBatchMixGridX5025
+public import EFL13.M33Three.ReciprocalTwoBatchMixGridX5026
+public import EFL13.M33Three.ReciprocalTwoBatchMixGridX5027
+public import EFL13.M33Three.ReciprocalTwoBatchMixGridX5028
+public import EFL13.M33Three.ReciprocalTwoBatchMixGridX5029
+public import EFL13.M33Three.ReciprocalTwoBatchMixGridX5030
+public import EFL13.M33Three.ReciprocalTwoBatchMixGridX5031
+@[expose] public section
+namespace EFL13M33Three.QuadNine.Walk10
+set_option maxHeartbeats 9600000
+set_option maxRecDepth 12288
+theorem tab332L5 : Panel332 lev5 := by
+  intro r h
+  simp only [lev5,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact MixGridX5000.proved
+  · exact MixGridX5001.proved
+  · exact MixGridX5002.proved
+  · exact MixGridX5003.proved
+  · exact MixGridX5004.proved
+  · exact MixGridX5005.proved
+  · exact MixGridX5006.proved
+  · exact MixGridX5007.proved
+  · exact MixGridX5008.proved
+  · exact MixGridX5009.proved
+  · exact MixGridX5010.proved
+  · exact MixGridX5011.proved
+  · exact MixGridX5012.proved
+  · exact MixGridX5013.proved
+  · exact MixGridX5014.proved
+  · exact MixGridX5015.proved
+  · exact MixGridX5016.proved
+  · exact MixGridX5017.proved
+  · exact MixGridX5018.proved
+  · exact MixGridX5019.proved
+  · exact MixGridX5020.proved
+  · exact MixGridX5021.proved
+  · exact MixGridX5022.proved
+  · exact MixGridX5023.proved
+  · exact MixGridX5024.proved
+  · exact MixGridX5025.proved
+  · exact MixGridX5026.proved
+  · exact MixGridX5027.proved
+  · exact MixGridX5028.proved
+  · exact MixGridX5029.proved
+  · exact MixGridX5030.proved
+  · exact MixGridX5031.proved
+end EFL13M33Three.QuadNine.Walk10

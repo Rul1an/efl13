@@ -1,0 +1,158 @@
+module
+public import EFL13.K8Third.T132_264
+public import EFL13.K8Fourth.P132_264G00
+public import EFL13.K8Fourth.P132_264G01
+public import EFL13.K8Fourth.P132_264G02
+public import EFL13.K8Fourth.P132_264G03
+public import EFL13.K8Fourth.P132_264G04
+public import EFL13.K8Fourth.P132_264G05
+public import EFL13.K8Fourth.P132_264G06
+public import EFL13.K8Fourth.P132_264G07
+public import EFL13.K8Fourth.P132_264G08
+public import EFL13.K8Fourth.P132_264G09
+public import EFL13.K8Fourth.P132_264G10
+public import EFL13.K8Fourth.P132_264G11
+public import EFL13.K8Fourth.P132_264G12
+public import EFL13.K8Fourth.P132_264G13
+public import EFL13.K8Fourth.P132_264G14
+public import EFL13.K8Fourth.P132_264G15
+public import EFL13.K8Fourth.P132_264G16
+public import EFL13.K8Fourth.P132_264G17
+public import EFL13.K8Fourth.P132_264G18
+public import EFL13.K8Fourth.P132_264G19
+public import EFL13.K8Fourth.P132_264G20
+public import EFL13.K8Fourth.P132_264G21
+public import EFL13.K8Fourth.P132_264G22
+public import EFL13.K8Fourth.P132_264G23
+public import EFL13.K8Fourth.P132_264G24
+public import EFL13.K8Fourth.P132_264G25
+public import EFL13.K8Fourth.P132_264G26
+public import EFL13.K8Fourth.P132_264G27
+public import EFL13.K8Fourth.P132_264G28
+public import EFL13.K8Fourth.P132_264G29
+public import EFL13.K8Fourth.P132_264G30
+public import EFL13.K8Fourth.P132_264G31
+public import EFL13.K8Fourth.P132_264G32
+@[expose] public section
+namespace EFLK8Fourth.P132_264
+set_option maxRecDepth 16000
+set_option maxHeartbeats 3000000
+theorem coversThird (t : Nat) (h : t ∈ EFLK8Third.T132_264.children) : Complete 132 264 t := by
+  simp only [EFLK8Third.T132_264.children,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact N514.complete
+  · exact N528.complete
+  · exact N1026.complete
+  · exact N1056.complete
+  · exact N8193.complete
+  · exact N8208.complete
+  · exact N8704.complete
+  · exact N8720.complete
+  · exact N9216.complete
+  · exact N9248.complete
+  · exact N16385.complete
+  · exact N16400.complete
+  · exact N17408.complete
+  · exact N17440.complete
+  · exact N32769.complete
+  · exact N32800.complete
+  · exact N33280.complete
+  · exact N33312.complete
+  · exact N34816.complete
+  · exact N34880.complete
+  · exact N262145.complete
+  · exact N262146.complete
+  · exact N262160.complete
+  · exact N263168.complete
+  · exact N263170.complete
+  · exact N263200.complete
+  · exact N294912.complete
+  · exact N294913.complete
+  · exact N294944.complete
+  · exact N296960.complete
+  · exact N297024.complete
+  · exact N524289.complete
+  · exact N524290.complete
+  · exact N524320.complete
+  · exact N524800.complete
+  · exact N524802.complete
+  · exact N524832.complete
+  · exact N526336.complete
+  · exact N526338.complete
+  · exact N526400.complete
+  · exact N540672.complete
+  · exact N540673.complete
+  · exact N540704.complete
+  · exact N542720.complete
+  · exact N542784.complete
+  · exact N589824.complete
+  · exact N589825.complete
+  · exact N589888.complete
+  · exact N590336.complete
+  · exact N590400.complete
+  · exact N593920.complete
+  · exact N4194305.complete
+  · exact N4194306.complete
+  · exact N4194336.complete
+  · exact N4196352.complete
+  · exact N4196354.complete
+  · exact N4196416.complete
+  · exact N4202496.complete
+  · exact N4202497.complete
+  · exact N4202528.complete
+  · exact N4204544.complete
+  · exact N4204608.complete
+  · exact N4259840.complete
+  · exact N4259841.complete
+  · exact N4259904.complete
+  · exact N4263936.complete
+  · exact N5242880.complete
+  · exact N5242881.complete
+  · exact N5242882.complete
+  · exact N5242944.complete
+  · exact N5246976.complete
+  · exact N5246978.complete
+  · exact N5373952.complete
+  · exact N5373953.complete
+  · exact N33554433.complete
+  · exact N33554434.complete
+  · exact N33554496.complete
+  · exact N33554944.complete
+  · exact N33554946.complete
+  · exact N33555008.complete
+  · exact N33558528.complete
+  · exact N33558530.complete
+  · exact N33562624.complete
+  · exact N33562625.complete
+  · exact N33562688.complete
+  · exact N33563136.complete
+  · exact N33563200.complete
+  · exact N33566720.complete
+  · exact N33570816.complete
+  · exact N33570817.complete
+  · exact N33570880.complete
+  · exact N33574912.complete
+  · exact N33685504.complete
+  · exact N33685505.complete
+  · exact N33686016.complete
+  · exact N33816576.complete
+  · exact N33816577.complete
+  · exact N33816578.complete
+  · exact N33816640.complete
+  · exact N33820672.complete
+  · exact N33820674.complete
+  · exact N33947648.complete
+  · exact N33947649.complete
+  · exact N35651584.complete
+  · exact N35651585.complete
+  · exact N35651586.complete
+  · exact N35652096.complete
+  · exact N35652098.complete
+  · exact N35667968.complete
+  · exact N35667969.complete
+  · exact N50331648.complete
+  · exact N50331649.complete
+  · exact N50331650.complete
+  · exact N50339840.complete
+  · exact N50339841.complete
+end EFLK8Fourth.P132_264

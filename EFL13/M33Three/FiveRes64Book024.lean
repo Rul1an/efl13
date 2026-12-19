@@ -1,0 +1,52 @@
+module
+public meta import EFL13.M33Three.FiveBookDecoder
+public import EFL13.M33Three.FiveRes64Book023
+
+@[expose] public section
+namespace EFL13M33Three.Vacancy.R64
+open EFLOuter8 Res
+set_option maxRecDepth 8192
+set_option maxHeartbeats 1800000
+variable {P : Block → Block → Prop} (h : Instance P)
+include h
+fiveBook 3 1507 0x4b54cc233321d47007
+fiveBook 3 1508 0x4aeccc233222a67007
+fiveBook 3 1509 0x3aecd0233222a67007
+fiveBook 3 1510 0x4b5478239a22567007
+fiveBook 3 1511 0x4ad4b8239a22567007
+fiveBook 3 1512 0x4b54cc22f222567007
+fiveBook 3 1513 0x3b54d022f222567007
+fiveBook 3 1514 0x3b547823a222567007
+fiveBook 3 1515 0x3ad4d4233222c67007
+fiveBook 3 1516 0x3ad4b823a222567007
+fiveBook 3 1517 0x3ae29823ac22a67007
+fiveBook 3 1519 0x5d9d7022b422a66007
+fiveBook 3 1520 0x3cf5b022ac23266007
+fiveBook 3 1521 0x5cb570239c22a66007
+fiveBook 3 1522 0x5c9dd022f422a66007
+fiveBook 3 1524 0x3cf5d0235421566007
+fiveBook 3 1525 0x5c9dd022d422e66007
+fiveBook 3 1526 0x3cb5b022d423566007
+fiveBook 3 1527 0x3cb570235423566007
+fiveBook 3 1528 0x5cd5d0235c21666007
+fiveBook 3 1529 0x3d95b022ec21666007
+fiveBook 3 1530 0x3d9570237421566007
+fiveBook 3 1531 0x3cd5d0237421566007
+fiveBook 3 1532 0x3cd5b023ac21666007
+fiveBook 3 1533 0x5d9570229c22e66007
+fiveBook 3 1534 0x3cd5d022ac22e66007
+fiveBook 3 1535 0x250e5ce22b322847007
+fiveBook 3 1536 0x1c11dd622b322847007
+fiveBook 3 1537 0x230e5d622b322847007
+fiveBook 3 1538 0x1d0a5ce233322847007
+fiveBook 3 1539 0x1c09dd6237322047007
+fiveBook 3 1540 0x1c11dba23aa21067007
+fiveBook 3 1541 0x230e5ba23aa21067007
+fiveBook 3 1542 0x1d0a5ba239a22067007
+fiveBook 3 1543 0x1d0a5ce237222067007
+fiveBook 3 1544 0x2c09dd622f222067007
+fiveBook 3 1545 0x2c09d7a23aa22067007
+fiveBook 3 1546 0x1c09dba23aa22067007
+fiveBook 3 1547 0x1c09dd6233222867007
+fiveBook 3 1548 0x2b0a5d622f222067007
+end EFL13M33Three.Vacancy.R64

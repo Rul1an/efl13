@@ -1,0 +1,179 @@
+module
+public import EFL13.M33Three.ReciprocalStage6
+public import EFL13.M33Three.ReciprocalEmpty5
+public import EFL13.M33Three.ReciprocalPoolDoneX6553002
+public import EFL13.M33Three.ReciprocalPoolDoneX6553004
+public import EFL13.M33Three.ReciprocalPoolDoneX6553005
+public import EFL13.M33Three.ReciprocalPoolDoneX6553006
+public import EFL13.M33Three.ReciprocalPoolDoneX6553007
+public import EFL13.M33Three.ReciprocalPoolDoneX6553008
+public import EFL13.M33Three.ReciprocalPoolDoneX6553010
+public import EFL13.M33Three.ReciprocalPoolDoneX6553011
+public import EFL13.M33Three.ReciprocalPoolDoneX6553012
+public import EFL13.M33Three.ReciprocalPoolDoneX6553013
+public import EFL13.M33Three.ReciprocalPoolDoneX6553015
+public import EFL13.M33Three.ReciprocalPoolDoneX6553016
+public import EFL13.M33Three.ReciprocalPoolDoneX6553017
+public import EFL13.M33Three.ReciprocalPoolDoneX6553018
+public import EFL13.M33Three.ReciprocalPoolDoneX6553019
+public import EFL13.M33Three.ReciprocalPoolDoneX6553020
+public import EFL13.M33Three.ReciprocalPoolDoneX6553022
+public import EFL13.M33Three.ReciprocalPoolDoneX6553023
+public import EFL13.M33Three.ReciprocalPoolDoneX6553024
+public import EFL13.M33Three.ReciprocalPoolDoneX6553025
+public import EFL13.M33Three.ReciprocalPoolDoneX6553027
+public import EFL13.M33Three.ReciprocalPoolDoneX6553028
+public import EFL13.M33Three.ReciprocalPoolDoneX6553029
+public import EFL13.M33Three.ReciprocalPoolDoneX6553031
+public import EFL13.M33Three.ReciprocalPoolDoneX6553032
+public import EFL13.M33Three.ReciprocalPoolDoneX6553033
+public import EFL13.M33Three.ReciprocalPoolDoneX6553034
+public import EFL13.M33Three.ReciprocalPoolDoneX6553036
+public import EFL13.M33Three.ReciprocalPoolDoneX6553037
+public import EFL13.M33Three.ReciprocalPoolDoneX6553038
+public import EFL13.M33Three.ReciprocalPoolDoneX6553039
+public import EFL13.M33Three.ReciprocalPoolDoneX6553040
+public import EFL13.M33Three.ReciprocalPoolDoneX6553041
+public import EFL13.M33Three.ReciprocalPoolDoneX6553042
+public import EFL13.M33Three.ReciprocalPoolDoneX6553043
+public import EFL13.M33Three.ReciprocalPoolDoneX6553044
+public import EFL13.M33Three.ReciprocalPoolDoneX6553045
+public import EFL13.M33Three.ReciprocalPoolDoneX6553046
+public import EFL13.M33Three.ReciprocalPoolDoneX6553047
+public import EFL13.M33Three.ReciprocalPoolDoneX6553049
+public import EFL13.M33Three.ReciprocalPoolDoneX6553050
+public import EFL13.M33Three.ReciprocalPoolDoneX6553051
+public import EFL13.M33Three.ReciprocalPoolDoneX6553052
+public import EFL13.M33Three.ReciprocalPoolDoneX6553053
+public import EFL13.M33Three.ReciprocalPoolDoneX6553054
+public import EFL13.M33Three.ReciprocalPoolDoneX6553055
+public import EFL13.M33Three.ReciprocalPoolDoneX6553056
+public import EFL13.M33Three.ReciprocalPoolDoneX6553057
+public import EFL13.M33Three.ReciprocalPoolDoneX6553058
+public import EFL13.M33Three.ReciprocalPoolDoneX6553059
+public import EFL13.M33Three.ReciprocalPoolDoneX6553060
+public import EFL13.M33Three.ReciprocalPoolDoneX6553061
+public import EFL13.M33Three.ReciprocalPoolDoneX6553062
+public import EFL13.M33Three.ReciprocalPoolDoneX6553063
+public import EFL13.M33Three.ReciprocalPoolDoneX6553064
+public import EFL13.M33Three.ReciprocalPoolDoneX6553065
+public import EFL13.M33Three.ReciprocalPoolDoneX6553068
+public import EFL13.M33Three.ReciprocalPoolDoneX6553069
+public import EFL13.M33Three.ReciprocalPoolDoneX6553070
+public import EFL13.M33Three.ReciprocalPoolDoneX6553071
+public import EFL13.M33Three.ReciprocalPoolDoneX6553072
+public import EFL13.M33Three.ReciprocalPoolDoneX6553073
+public import EFL13.M33Three.ReciprocalPoolDoneX6553074
+public import EFL13.M33Three.ReciprocalPoolDoneX6553075
+public import EFL13.M33Three.ReciprocalPoolDoneX6553076
+public import EFL13.M33Three.ReciprocalPoolDoneX6553077
+public import EFL13.M33Three.ReciprocalPoolDoneX6553078
+public import EFL13.M33Three.ReciprocalPoolDoneX6553079
+public import EFL13.M33Three.ReciprocalPoolDoneX6553080
+public import EFL13.M33Three.ReciprocalPoolDoneX6553082
+public import EFL13.M33Three.ReciprocalPoolDoneX6553083
+public import EFL13.M33Three.ReciprocalPoolDoneX6553084
+public import EFL13.M33Three.ReciprocalPoolDoneX6553085
+public import EFL13.M33Three.ReciprocalPoolDoneX6553086
+public import EFL13.M33Three.ReciprocalPoolDoneX6553087
+public import EFL13.M33Three.ReciprocalPoolDoneX6553088
+public import EFL13.M33Three.ReciprocalPoolDoneX6553089
+@[expose] public section
+namespace EFL13M33Three.QuadNine.Walk10
+set_option maxHeartbeats 9600000
+set_option maxRecDepth 8192
+theorem panel553 : Panel lev6 5 5 3 := by
+  intro r h
+  simp only [lev6,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact Forbid.Size5.e6553000
+  · exact Forbid.Size5.e6553001
+  · exact X6553002.verified
+  · exact Forbid.Size5.e6553003
+  · exact X6553004.verified
+  · exact X6553005.verified
+  · exact X6553006.verified
+  · exact X6553007.verified
+  · exact X6553008.verified
+  · exact Forbid.Size5.e6553009
+  · exact X6553010.verified
+  · exact X6553011.verified
+  · exact X6553012.verified
+  · exact X6553013.verified
+  · exact Forbid.Size5.e6553014
+  · exact X6553015.verified
+  · exact X6553016.verified
+  · exact X6553017.verified
+  · exact X6553018.verified
+  · exact X6553019.verified
+  · exact X6553020.verified
+  · exact Forbid.Size5.e6553021
+  · exact X6553022.verified
+  · exact X6553023.verified
+  · exact X6553024.verified
+  · exact X6553025.verified
+  · exact Forbid.Size5.e6553026
+  · exact X6553027.verified
+  · exact X6553028.verified
+  · exact X6553029.verified
+  · exact Forbid.Size5.e6553030
+  · exact X6553031.verified
+  · exact X6553032.verified
+  · exact X6553033.verified
+  · exact X6553034.verified
+  · exact Forbid.Size5.e6553035
+  · exact X6553036.verified
+  · exact X6553037.verified
+  · exact X6553038.verified
+  · exact X6553039.verified
+  · exact X6553040.verified
+  · exact X6553041.verified
+  · exact X6553042.verified
+  · exact X6553043.verified
+  · exact X6553044.verified
+  · exact X6553045.verified
+  · exact X6553046.verified
+  · exact X6553047.verified
+  · exact Forbid.Size5.e6553048
+  · exact X6553049.verified
+  · exact X6553050.verified
+  · exact X6553051.verified
+  · exact X6553052.verified
+  · exact X6553053.verified
+  · exact X6553054.verified
+  · exact X6553055.verified
+  · exact X6553056.verified
+  · exact X6553057.verified
+  · exact X6553058.verified
+  · exact X6553059.verified
+  · exact X6553060.verified
+  · exact X6553061.verified
+  · exact X6553062.verified
+  · exact X6553063.verified
+  · exact X6553064.verified
+  · exact X6553065.verified
+  · exact Forbid.Size5.e6553066
+  · exact Forbid.Size5.e6553067
+  · exact X6553068.verified
+  · exact X6553069.verified
+  · exact X6553070.verified
+  · exact X6553071.verified
+  · exact X6553072.verified
+  · exact X6553073.verified
+  · exact X6553074.verified
+  · exact X6553075.verified
+  · exact X6553076.verified
+  · exact X6553077.verified
+  · exact X6553078.verified
+  · exact X6553079.verified
+  · exact X6553080.verified
+  · exact Forbid.Size5.e6553081
+  · exact X6553082.verified
+  · exact X6553083.verified
+  · exact X6553084.verified
+  · exact X6553085.verified
+  · exact X6553086.verified
+  · exact X6553087.verified
+  · exact X6553088.verified
+  · exact X6553089.verified
+end EFL13M33Three.QuadNine.Walk10

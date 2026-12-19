@@ -1,0 +1,191 @@
+module
+public import EFL13.M33Three.ReciprocalTwoBatchSlimEnd
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442000
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442001
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442002
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442003
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442004
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442005
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442006
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442007
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442008
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442009
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442010
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442011
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442012
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442013
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442014
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442015
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442016
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442017
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442018
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442019
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442020
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442021
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442022
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442023
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442024
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442025
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442026
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442027
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442028
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442029
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442030
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442031
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442032
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442033
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442034
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442035
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442036
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442037
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442038
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442039
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442040
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442041
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442042
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442043
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442044
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442045
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442046
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442047
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442048
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442049
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442050
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442051
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442052
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442053
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442054
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442055
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442056
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442057
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442058
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442059
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442060
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442061
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442062
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442063
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442064
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442065
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442066
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442067
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442068
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442069
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442070
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442071
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442072
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442073
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442074
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442075
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442076
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442077
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442078
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442079
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442080
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442081
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442082
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442083
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442084
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442085
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442086
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442087
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442088
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX6442089
+@[expose] public section
+namespace EFL13M33Three.QuadNine.Walk10
+set_option maxHeartbeats 9600000
+set_option maxRecDepth 12288
+theorem layerSlim6442 : SlimPanel lev6 4 4 := by
+  intro r h
+  simp only [lev6,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact SlimX6442000.solved
+  · exact SlimX6442001.solved
+  · exact SlimX6442002.solved
+  · exact SlimX6442003.solved
+  · exact SlimX6442004.solved
+  · exact SlimX6442005.solved
+  · exact SlimX6442006.solved
+  · exact SlimX6442007.solved
+  · exact SlimX6442008.solved
+  · exact SlimX6442009.solved
+  · exact SlimX6442010.solved
+  · exact SlimX6442011.solved
+  · exact SlimX6442012.solved
+  · exact SlimX6442013.solved
+  · exact SlimX6442014.solved
+  · exact SlimX6442015.solved
+  · exact SlimX6442016.solved
+  · exact SlimX6442017.solved
+  · exact SlimX6442018.solved
+  · exact SlimX6442019.solved
+  · exact SlimX6442020.solved
+  · exact SlimX6442021.solved
+  · exact SlimX6442022.solved
+  · exact SlimX6442023.solved
+  · exact SlimX6442024.solved
+  · exact SlimX6442025.solved
+  · exact SlimX6442026.solved
+  · exact SlimX6442027.solved
+  · exact SlimX6442028.solved
+  · exact SlimX6442029.solved
+  · exact SlimX6442030.solved
+  · exact SlimX6442031.solved
+  · exact SlimX6442032.solved
+  · exact SlimX6442033.solved
+  · exact SlimX6442034.solved
+  · exact SlimX6442035.solved
+  · exact SlimX6442036.solved
+  · exact SlimX6442037.solved
+  · exact SlimX6442038.solved
+  · exact SlimX6442039.solved
+  · exact SlimX6442040.solved
+  · exact SlimX6442041.solved
+  · exact SlimX6442042.solved
+  · exact SlimX6442043.solved
+  · exact SlimX6442044.solved
+  · exact SlimX6442045.solved
+  · exact SlimX6442046.solved
+  · exact SlimX6442047.solved
+  · exact SlimX6442048.solved
+  · exact SlimX6442049.solved
+  · exact SlimX6442050.solved
+  · exact SlimX6442051.solved
+  · exact SlimX6442052.solved
+  · exact SlimX6442053.solved
+  · exact SlimX6442054.solved
+  · exact SlimX6442055.solved
+  · exact SlimX6442056.solved
+  · exact SlimX6442057.solved
+  · exact SlimX6442058.solved
+  · exact SlimX6442059.solved
+  · exact SlimX6442060.solved
+  · exact SlimX6442061.solved
+  · exact SlimX6442062.solved
+  · exact SlimX6442063.solved
+  · exact SlimX6442064.solved
+  · exact SlimX6442065.solved
+  · exact SlimX6442066.solved
+  · exact SlimX6442067.solved
+  · exact SlimX6442068.solved
+  · exact SlimX6442069.solved
+  · exact SlimX6442070.solved
+  · exact SlimX6442071.solved
+  · exact SlimX6442072.solved
+  · exact SlimX6442073.solved
+  · exact SlimX6442074.solved
+  · exact SlimX6442075.solved
+  · exact SlimX6442076.solved
+  · exact SlimX6442077.solved
+  · exact SlimX6442078.solved
+  · exact SlimX6442079.solved
+  · exact SlimX6442080.solved
+  · exact SlimX6442081.solved
+  · exact SlimX6442082.solved
+  · exact SlimX6442083.solved
+  · exact SlimX6442084.solved
+  · exact SlimX6442085.solved
+  · exact SlimX6442086.solved
+  · exact SlimX6442087.solved
+  · exact SlimX6442088.solved
+  · exact SlimX6442089.solved
+end EFL13M33Three.QuadNine.Walk10

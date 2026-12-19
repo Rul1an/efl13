@@ -1,0 +1,24 @@
+module
+public import EFL13.Outer.Small
+public import EFL13.Outer.Lanes
+public import EFL13.Outer.O59_51_7_1_0_0.D7_191
+public import EFL13.Outer.O59_51_7_1_0_0.T8
+@[expose] public section
+namespace EFLOuter.O59_51_7_1_0_0
+
+theorem k7_191_0 : D7_191_0.all (EFLTable.fastParent T8 3) = true := EFLTable.Lanes.lanes (by decide +kernel)
+
+theorem k7_191_1 : D7_191_1.all (EFLTable.fastParent T8 3) = true := EFLTable.Lanes.lanes (by decide +kernel)
+
+theorem k7_191_2 : D7_191_2.all (EFLTable.fastParent T8 3) = true := EFLTable.Lanes.lanes (by decide +kernel)
+
+theorem k7_191_3 : D7_191_3.all (EFLTable.fastParent T8 3) = true := EFLTable.Lanes.lanes (by decide +kernel)
+
+theorem k7_191_4 : D7_191_4.all (EFLTable.fastParent T8 3) = true := EFLTable.Lanes.lanes (by decide +kernel)
+
+theorem k7_191_5 : D7_191_5.all (EFLTable.fastParent T8 3) = true := EFLTable.Lanes.lanes (by decide +kernel)
+
+theorem k7_191 : D7_191.all (EFLTable.fastParent T8 3) = true := by
+  simp only [D7_191, EFLTable.Tab.all, k7_191_0, k7_191_1, k7_191_2, k7_191_3, k7_191_4, k7_191_5, Bool.and_self]
+
+end EFLOuter.O59_51_7_1_0_0

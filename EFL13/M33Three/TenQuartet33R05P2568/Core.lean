@@ -1,0 +1,14 @@
+module
+public meta import EFL13.M33Three.TenDecoder
+public import EFL13.M33Three.QuartetStream
+
+@[expose] public section
+namespace EFL13M33Three.TenQuartet33R05P2568
+open EFL13Geometry EFL13M33Stars ExtraPalette Triangle Triangle.Packed
+set_option maxHeartbeats 0
+set_option maxRecDepth 8192
+def core := [7, 769, 1538, 2568, 3073, 6146]
+def xs : Array Nat := #[4108, 4116, 4132, 4164, 4228, 1284, 2308, 4356, 4612, 5124, 4360, 5128, 4368, 4624, 5136, 4384, 4640, 5152, 4416, 4672, 5184, 4480, 4736, 5248, 5376]
+theorem coverage : decoded xs.toList=decoded [1284, 2308, 4108, 4116, 4132, 4164, 4228, 4356, 4360, 4368, 4384, 4416, 4480, 4612, 4624, 4640, 4672, 4736, 5124, 5128, 5136, 5152, 5184, 5248, 5376] := by decide +kernel
+tenGrid 0 0x1500a404a0230144092045028412208905042421110a0444228092048822410a09084822409202900c 0xdd6dd7ddbd999add67d7dddbd 0x34dd78b7bdd9978dddd54dd9d 0x8dd0ddddcd655add6dc9ddcdd 0xa0cd3ddd3ddddd3d4dd7ddc9d 0xd0c84dd7dd698d5dadd5dd7cd 0xdddd664cbd77dabdd8c7ddcdd 0xd4d2ddbdd5d9dadd8da5dd2db 0xcbbbcdc7adcdcd7cdcbbbcdcd 0x466dd85cdd9dd8dd3dc59dcbd 0xd1d53d0d13dd0a1dddd5d2d1a 0xddd83ddcc44d5a39dd75d4ddd 0xdddccddbbb8ddaacd88bdcbcd 0xdaddd867d86ddbbd6db740ddd 0xdddbdd607ddddaddddc7bdcd4 0xdd4dd8dcd5d5d8b1ddcd41cdd 0xbd8ddd6dbd90da4dddd78d0da 0xcc6c6adbbccd7ccc8ccccdbc6 0xd0d8d7ddd391d8ad6ddd01cdd 0xd9d0c2ddd76cddd8ddcdd29dd 0x6ddba8dd18dd98dd6ddadddcd 0xa1c3a9dcdd61cdd8dd17dd4d0 0xcc3cd5dcc4cbcccccbdbcdccc 0xadddd5b7dd3dadaddc790ddc 0xd4d8ddbdd5a9dd3cddad4d6db 0xc7c61cddcd6c9dd46dd7ccccc 0x8dd807dd509dd7ddd7ddddddb 0xdddd34dcadbd06ddd7cad0c9d 0xcddbccc5cccccccbccccdcc1c 0xdddddd2cbd95dd557dccddd9b 0x9dbd4dddd369dd586dd594ddd 0xd1cd9ddcd5d1da1d8dc7d18dd 0xabbba6ddd2dddcd5d8b4d2ddd 0xadd2ddd1db97d33d8d37962dd 0xd002d66dd1ddddd5ddcdd2ddb 0xadcdd6ddd549d3d8ddd7d6c84 0xaa4d6ddcd5dd3dd88dd446ddd 0xbc5ccdccd7c9cddadc4cbcccd 0x30ddadddb5951dd577cd0dcd1 0xd4dda6db50a95d35dd77d0d9d 0xd943d66cbdd7dabdd877bdddd 0x9ddda96cdddbd33d8d7d9dbdd 0x9dd6dacddcddc4dcdddcd9dbd 0xdd5d69ddd5d09dd5d4d74dbd3 0xddcdaddcd697add8ddc44ddda 0xd4443d69d5dddd35dd474dddb 0x4ddd96dccdd7dbb9ddbd49cdd 0x84dd3ddc7ddd5d3a3dc5bdcbd 0xd1cddd1db9d15addd875d6bd1 0xd55da9bcbdbd0dddd83d9d44d 0x4a40a66dc555d3ddddddd4ddb 0xd1446d1cdd9dddbd38c68dc1d 0xd10dd99addad1dd887c4d1c5d 0xd4ddddbd0dddd7ddddddddd9d 0xddddd3dddddd0ddddd7dbdddd 0xdd0ddddcdddd3dddddddddddb 0xdddcdaddddddd2ddddddddbdd 0xdd0dadddd1dddddddddddddcd 0xdddddddddddd20dddd0d1dddd
+end EFL13M33Three.TenQuartet33R05P2568

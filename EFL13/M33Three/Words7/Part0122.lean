@@ -1,0 +1,13 @@
+module
+public meta import FastWords
+public import EFL13.M33Three.PairLiteral
+public import EFL13.M33Three.WordTableTwoQuad99
+
+@[expose] public section
+open EFLPaintedLeaf
+set_option maxHeartbeats 9600000
+set_option maxRecDepth 16384
+
+namespace EFLWords7
+cw 12040 0x4109408128206022802e009002800f802381038 0x1e44f123f1fe30651a670ace8c2171649035e4bd28c0c6d25c69df16ebe4be3df17acbdc1763016333c29744ff1a761b0c2f13b4ebd79768788568654
+end EFLWords7

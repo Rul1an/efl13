@@ -1,0 +1,640 @@
+module
+public import EFL13.Outer.SmallBridge
+public import EFL13.Outer.O59_51_7_1_0_0.T0
+public import EFL13.Outer.O59_51_7_1_0_0.T1
+public import EFL13.Outer.O59_51_7_1_0_0.T2
+public import EFL13.Outer.O59_51_7_1_0_0.T3
+public import EFL13.Outer.O59_51_7_1_0_0.T4
+public import EFL13.Outer.O59_51_7_1_0_0.T5
+public import EFL13.Outer.O59_51_7_1_0_0.T6
+public import EFL13.Outer.O59_51_7_1_0_0.T7
+public import EFL13.Outer.O59_51_7_1_0_0.T8
+public import EFL13.Outer.O59_51_7_1_0_0.K0_0
+public import EFL13.Outer.O59_51_7_1_0_0.K1_0
+public import EFL13.Outer.O59_51_7_1_0_0.K2_0
+public import EFL13.Outer.O59_51_7_1_0_0.K3_0
+public import EFL13.Outer.O59_51_7_1_0_0.K4_0
+public import EFL13.Outer.O59_51_7_1_0_0.K4_1
+public import EFL13.Outer.O59_51_7_1_0_0.K5_0
+public import EFL13.Outer.O59_51_7_1_0_0.K5_1
+public import EFL13.Outer.O59_51_7_1_0_0.K5_2
+public import EFL13.Outer.O59_51_7_1_0_0.K5_3
+public import EFL13.Outer.O59_51_7_1_0_0.K5_4
+public import EFL13.Outer.O59_51_7_1_0_0.K5_5
+public import EFL13.Outer.O59_51_7_1_0_0.K5_6
+public import EFL13.Outer.O59_51_7_1_0_0.K5_7
+public import EFL13.Outer.O59_51_7_1_0_0.K6_0
+public import EFL13.Outer.O59_51_7_1_0_0.K6_1
+public import EFL13.Outer.O59_51_7_1_0_0.K6_2
+public import EFL13.Outer.O59_51_7_1_0_0.K6_3
+public import EFL13.Outer.O59_51_7_1_0_0.K6_4
+public import EFL13.Outer.O59_51_7_1_0_0.K6_5
+public import EFL13.Outer.O59_51_7_1_0_0.K6_6
+public import EFL13.Outer.O59_51_7_1_0_0.K6_7
+public import EFL13.Outer.O59_51_7_1_0_0.K6_8
+public import EFL13.Outer.O59_51_7_1_0_0.K6_9
+public import EFL13.Outer.O59_51_7_1_0_0.K6_10
+public import EFL13.Outer.O59_51_7_1_0_0.K6_11
+public import EFL13.Outer.O59_51_7_1_0_0.K6_12
+public import EFL13.Outer.O59_51_7_1_0_0.K6_13
+public import EFL13.Outer.O59_51_7_1_0_0.K6_14
+public import EFL13.Outer.O59_51_7_1_0_0.K6_15
+public import EFL13.Outer.O59_51_7_1_0_0.K6_16
+public import EFL13.Outer.O59_51_7_1_0_0.K6_17
+public import EFL13.Outer.O59_51_7_1_0_0.K6_18
+public import EFL13.Outer.O59_51_7_1_0_0.K6_19
+public import EFL13.Outer.O59_51_7_1_0_0.K6_20
+public import EFL13.Outer.O59_51_7_1_0_0.K6_21
+public import EFL13.Outer.O59_51_7_1_0_0.K6_22
+public import EFL13.Outer.O59_51_7_1_0_0.K6_23
+public import EFL13.Outer.O59_51_7_1_0_0.K6_24
+public import EFL13.Outer.O59_51_7_1_0_0.K6_25
+public import EFL13.Outer.O59_51_7_1_0_0.K6_26
+public import EFL13.Outer.O59_51_7_1_0_0.K6_27
+public import EFL13.Outer.O59_51_7_1_0_0.K6_28
+public import EFL13.Outer.O59_51_7_1_0_0.K6_29
+public import EFL13.Outer.O59_51_7_1_0_0.K6_30
+public import EFL13.Outer.O59_51_7_1_0_0.K6_31
+public import EFL13.Outer.O59_51_7_1_0_0.K7_0
+public import EFL13.Outer.O59_51_7_1_0_0.K7_1
+public import EFL13.Outer.O59_51_7_1_0_0.K7_2
+public import EFL13.Outer.O59_51_7_1_0_0.K7_3
+public import EFL13.Outer.O59_51_7_1_0_0.K7_4
+public import EFL13.Outer.O59_51_7_1_0_0.K7_5
+public import EFL13.Outer.O59_51_7_1_0_0.K7_6
+public import EFL13.Outer.O59_51_7_1_0_0.K7_7
+public import EFL13.Outer.O59_51_7_1_0_0.K7_8
+public import EFL13.Outer.O59_51_7_1_0_0.K7_9
+public import EFL13.Outer.O59_51_7_1_0_0.K7_10
+public import EFL13.Outer.O59_51_7_1_0_0.K7_11
+public import EFL13.Outer.O59_51_7_1_0_0.K7_12
+public import EFL13.Outer.O59_51_7_1_0_0.K7_13
+public import EFL13.Outer.O59_51_7_1_0_0.K7_14
+public import EFL13.Outer.O59_51_7_1_0_0.K7_15
+public import EFL13.Outer.O59_51_7_1_0_0.K7_16
+public import EFL13.Outer.O59_51_7_1_0_0.K7_17
+public import EFL13.Outer.O59_51_7_1_0_0.K7_18
+public import EFL13.Outer.O59_51_7_1_0_0.K7_19
+public import EFL13.Outer.O59_51_7_1_0_0.K7_20
+public import EFL13.Outer.O59_51_7_1_0_0.K7_21
+public import EFL13.Outer.O59_51_7_1_0_0.K7_22
+public import EFL13.Outer.O59_51_7_1_0_0.K7_23
+public import EFL13.Outer.O59_51_7_1_0_0.K7_24
+public import EFL13.Outer.O59_51_7_1_0_0.K7_25
+public import EFL13.Outer.O59_51_7_1_0_0.K7_26
+public import EFL13.Outer.O59_51_7_1_0_0.K7_27
+public import EFL13.Outer.O59_51_7_1_0_0.K7_28
+public import EFL13.Outer.O59_51_7_1_0_0.K7_29
+public import EFL13.Outer.O59_51_7_1_0_0.K7_30
+public import EFL13.Outer.O59_51_7_1_0_0.K7_31
+public import EFL13.Outer.O59_51_7_1_0_0.K7_32
+public import EFL13.Outer.O59_51_7_1_0_0.K7_33
+public import EFL13.Outer.O59_51_7_1_0_0.K7_34
+public import EFL13.Outer.O59_51_7_1_0_0.K7_35
+public import EFL13.Outer.O59_51_7_1_0_0.K7_36
+public import EFL13.Outer.O59_51_7_1_0_0.K7_37
+public import EFL13.Outer.O59_51_7_1_0_0.K7_38
+public import EFL13.Outer.O59_51_7_1_0_0.K7_39
+public import EFL13.Outer.O59_51_7_1_0_0.K7_40
+public import EFL13.Outer.O59_51_7_1_0_0.K7_41
+public import EFL13.Outer.O59_51_7_1_0_0.K7_42
+public import EFL13.Outer.O59_51_7_1_0_0.K7_43
+public import EFL13.Outer.O59_51_7_1_0_0.K7_44
+public import EFL13.Outer.O59_51_7_1_0_0.K7_45
+public import EFL13.Outer.O59_51_7_1_0_0.K7_46
+public import EFL13.Outer.O59_51_7_1_0_0.K7_47
+public import EFL13.Outer.O59_51_7_1_0_0.K7_48
+public import EFL13.Outer.O59_51_7_1_0_0.K7_49
+public import EFL13.Outer.O59_51_7_1_0_0.K7_50
+public import EFL13.Outer.O59_51_7_1_0_0.K7_51
+public import EFL13.Outer.O59_51_7_1_0_0.K7_52
+public import EFL13.Outer.O59_51_7_1_0_0.K7_53
+public import EFL13.Outer.O59_51_7_1_0_0.K7_54
+public import EFL13.Outer.O59_51_7_1_0_0.K7_55
+public import EFL13.Outer.O59_51_7_1_0_0.K7_56
+public import EFL13.Outer.O59_51_7_1_0_0.K7_57
+public import EFL13.Outer.O59_51_7_1_0_0.K7_58
+public import EFL13.Outer.O59_51_7_1_0_0.K7_59
+public import EFL13.Outer.O59_51_7_1_0_0.K7_60
+public import EFL13.Outer.O59_51_7_1_0_0.K7_61
+public import EFL13.Outer.O59_51_7_1_0_0.K7_62
+public import EFL13.Outer.O59_51_7_1_0_0.K7_63
+public import EFL13.Outer.O59_51_7_1_0_0.K7_64
+public import EFL13.Outer.O59_51_7_1_0_0.K7_65
+public import EFL13.Outer.O59_51_7_1_0_0.K7_66
+public import EFL13.Outer.O59_51_7_1_0_0.K7_67
+public import EFL13.Outer.O59_51_7_1_0_0.K7_68
+public import EFL13.Outer.O59_51_7_1_0_0.K7_69
+public import EFL13.Outer.O59_51_7_1_0_0.K7_70
+public import EFL13.Outer.O59_51_7_1_0_0.K7_71
+public import EFL13.Outer.O59_51_7_1_0_0.K7_72
+public import EFL13.Outer.O59_51_7_1_0_0.K7_73
+public import EFL13.Outer.O59_51_7_1_0_0.K7_74
+public import EFL13.Outer.O59_51_7_1_0_0.K7_75
+public import EFL13.Outer.O59_51_7_1_0_0.K7_76
+public import EFL13.Outer.O59_51_7_1_0_0.K7_77
+public import EFL13.Outer.O59_51_7_1_0_0.K7_78
+public import EFL13.Outer.O59_51_7_1_0_0.K7_79
+public import EFL13.Outer.O59_51_7_1_0_0.K7_80
+public import EFL13.Outer.O59_51_7_1_0_0.K7_81
+public import EFL13.Outer.O59_51_7_1_0_0.K7_82
+public import EFL13.Outer.O59_51_7_1_0_0.K7_83
+public import EFL13.Outer.O59_51_7_1_0_0.K7_84
+public import EFL13.Outer.O59_51_7_1_0_0.K7_85
+public import EFL13.Outer.O59_51_7_1_0_0.K7_86
+public import EFL13.Outer.O59_51_7_1_0_0.K7_87
+public import EFL13.Outer.O59_51_7_1_0_0.K7_88
+public import EFL13.Outer.O59_51_7_1_0_0.K7_89
+public import EFL13.Outer.O59_51_7_1_0_0.K7_90
+public import EFL13.Outer.O59_51_7_1_0_0.K7_91
+public import EFL13.Outer.O59_51_7_1_0_0.K7_92
+public import EFL13.Outer.O59_51_7_1_0_0.K7_93
+public import EFL13.Outer.O59_51_7_1_0_0.K7_94
+public import EFL13.Outer.O59_51_7_1_0_0.K7_95
+public import EFL13.Outer.O59_51_7_1_0_0.K7_96
+public import EFL13.Outer.O59_51_7_1_0_0.K7_97
+public import EFL13.Outer.O59_51_7_1_0_0.K7_98
+public import EFL13.Outer.O59_51_7_1_0_0.K7_99
+public import EFL13.Outer.O59_51_7_1_0_0.K7_100
+public import EFL13.Outer.O59_51_7_1_0_0.K7_101
+public import EFL13.Outer.O59_51_7_1_0_0.K7_102
+public import EFL13.Outer.O59_51_7_1_0_0.K7_103
+public import EFL13.Outer.O59_51_7_1_0_0.K7_104
+public import EFL13.Outer.O59_51_7_1_0_0.K7_105
+public import EFL13.Outer.O59_51_7_1_0_0.K7_106
+public import EFL13.Outer.O59_51_7_1_0_0.K7_107
+public import EFL13.Outer.O59_51_7_1_0_0.K7_108
+public import EFL13.Outer.O59_51_7_1_0_0.K7_109
+public import EFL13.Outer.O59_51_7_1_0_0.K7_110
+public import EFL13.Outer.O59_51_7_1_0_0.K7_111
+public import EFL13.Outer.O59_51_7_1_0_0.K7_112
+public import EFL13.Outer.O59_51_7_1_0_0.K7_113
+public import EFL13.Outer.O59_51_7_1_0_0.K7_114
+public import EFL13.Outer.O59_51_7_1_0_0.K7_115
+public import EFL13.Outer.O59_51_7_1_0_0.K7_116
+public import EFL13.Outer.O59_51_7_1_0_0.K7_117
+public import EFL13.Outer.O59_51_7_1_0_0.K7_118
+public import EFL13.Outer.O59_51_7_1_0_0.K7_119
+public import EFL13.Outer.O59_51_7_1_0_0.K7_120
+public import EFL13.Outer.O59_51_7_1_0_0.K7_121
+public import EFL13.Outer.O59_51_7_1_0_0.K7_122
+public import EFL13.Outer.O59_51_7_1_0_0.K7_123
+public import EFL13.Outer.O59_51_7_1_0_0.K7_124
+public import EFL13.Outer.O59_51_7_1_0_0.K7_125
+public import EFL13.Outer.O59_51_7_1_0_0.K7_126
+public import EFL13.Outer.O59_51_7_1_0_0.K7_127
+public import EFL13.Outer.O59_51_7_1_0_0.K7_128
+public import EFL13.Outer.O59_51_7_1_0_0.K7_129
+public import EFL13.Outer.O59_51_7_1_0_0.K7_130
+public import EFL13.Outer.O59_51_7_1_0_0.K7_131
+public import EFL13.Outer.O59_51_7_1_0_0.K7_132
+public import EFL13.Outer.O59_51_7_1_0_0.K7_133
+public import EFL13.Outer.O59_51_7_1_0_0.K7_134
+public import EFL13.Outer.O59_51_7_1_0_0.K7_135
+public import EFL13.Outer.O59_51_7_1_0_0.K7_136
+public import EFL13.Outer.O59_51_7_1_0_0.K7_137
+public import EFL13.Outer.O59_51_7_1_0_0.K7_138
+public import EFL13.Outer.O59_51_7_1_0_0.K7_139
+public import EFL13.Outer.O59_51_7_1_0_0.K7_140
+public import EFL13.Outer.O59_51_7_1_0_0.K7_141
+public import EFL13.Outer.O59_51_7_1_0_0.K7_142
+public import EFL13.Outer.O59_51_7_1_0_0.K7_143
+public import EFL13.Outer.O59_51_7_1_0_0.K7_144
+public import EFL13.Outer.O59_51_7_1_0_0.K7_145
+public import EFL13.Outer.O59_51_7_1_0_0.K7_146
+public import EFL13.Outer.O59_51_7_1_0_0.K7_147
+public import EFL13.Outer.O59_51_7_1_0_0.K7_148
+public import EFL13.Outer.O59_51_7_1_0_0.K7_149
+public import EFL13.Outer.O59_51_7_1_0_0.K7_150
+public import EFL13.Outer.O59_51_7_1_0_0.K7_151
+public import EFL13.Outer.O59_51_7_1_0_0.K7_152
+public import EFL13.Outer.O59_51_7_1_0_0.K7_153
+public import EFL13.Outer.O59_51_7_1_0_0.K7_154
+public import EFL13.Outer.O59_51_7_1_0_0.K7_155
+public import EFL13.Outer.O59_51_7_1_0_0.K7_156
+public import EFL13.Outer.O59_51_7_1_0_0.K7_157
+public import EFL13.Outer.O59_51_7_1_0_0.K7_158
+public import EFL13.Outer.O59_51_7_1_0_0.K7_159
+public import EFL13.Outer.O59_51_7_1_0_0.K7_160
+public import EFL13.Outer.O59_51_7_1_0_0.K7_161
+public import EFL13.Outer.O59_51_7_1_0_0.K7_162
+public import EFL13.Outer.O59_51_7_1_0_0.K7_163
+public import EFL13.Outer.O59_51_7_1_0_0.K7_164
+public import EFL13.Outer.O59_51_7_1_0_0.K7_165
+public import EFL13.Outer.O59_51_7_1_0_0.K7_166
+public import EFL13.Outer.O59_51_7_1_0_0.K7_167
+public import EFL13.Outer.O59_51_7_1_0_0.K7_168
+public import EFL13.Outer.O59_51_7_1_0_0.K7_169
+public import EFL13.Outer.O59_51_7_1_0_0.K7_170
+public import EFL13.Outer.O59_51_7_1_0_0.K7_171
+public import EFL13.Outer.O59_51_7_1_0_0.K7_172
+public import EFL13.Outer.O59_51_7_1_0_0.K7_173
+public import EFL13.Outer.O59_51_7_1_0_0.K7_174
+public import EFL13.Outer.O59_51_7_1_0_0.K7_175
+public import EFL13.Outer.O59_51_7_1_0_0.K7_176
+public import EFL13.Outer.O59_51_7_1_0_0.K7_177
+public import EFL13.Outer.O59_51_7_1_0_0.K7_178
+public import EFL13.Outer.O59_51_7_1_0_0.K7_179
+public import EFL13.Outer.O59_51_7_1_0_0.K7_180
+public import EFL13.Outer.O59_51_7_1_0_0.K7_181
+public import EFL13.Outer.O59_51_7_1_0_0.K7_182
+public import EFL13.Outer.O59_51_7_1_0_0.K7_183
+public import EFL13.Outer.O59_51_7_1_0_0.K7_184
+public import EFL13.Outer.O59_51_7_1_0_0.K7_185
+public import EFL13.Outer.O59_51_7_1_0_0.K7_186
+public import EFL13.Outer.O59_51_7_1_0_0.K7_187
+public import EFL13.Outer.O59_51_7_1_0_0.K7_188
+public import EFL13.Outer.O59_51_7_1_0_0.K7_189
+public import EFL13.Outer.O59_51_7_1_0_0.K7_190
+public import EFL13.Outer.O59_51_7_1_0_0.K7_191
+public import EFL13.Outer.O59_51_7_1_0_0.K7_192
+public import EFL13.Outer.O59_51_7_1_0_0.K7_193
+public import EFL13.Outer.O59_51_7_1_0_0.K7_194
+public import EFL13.Outer.O59_51_7_1_0_0.K7_195
+public import EFL13.Outer.O59_51_7_1_0_0.K7_196
+public import EFL13.Outer.O59_51_7_1_0_0.K7_197
+public import EFL13.Outer.O59_51_7_1_0_0.K7_198
+public import EFL13.Outer.O59_51_7_1_0_0.K7_199
+public import EFL13.Outer.O59_51_7_1_0_0.K7_200
+public import EFL13.Outer.O59_51_7_1_0_0.K7_201
+public import EFL13.Outer.O59_51_7_1_0_0.K7_202
+public import EFL13.Outer.O59_51_7_1_0_0.K7_203
+public import EFL13.Outer.O59_51_7_1_0_0.K7_204
+public import EFL13.Outer.O59_51_7_1_0_0.K7_205
+public import EFL13.Outer.O59_51_7_1_0_0.K7_206
+public import EFL13.Outer.O59_51_7_1_0_0.K7_207
+public import EFL13.Outer.O59_51_7_1_0_0.K7_208
+public import EFL13.Outer.O59_51_7_1_0_0.K7_209
+public import EFL13.Outer.O59_51_7_1_0_0.K7_210
+public import EFL13.Outer.O59_51_7_1_0_0.K7_211
+public import EFL13.Outer.O59_51_7_1_0_0.K7_212
+public import EFL13.Outer.O59_51_7_1_0_0.K7_213
+public import EFL13.Outer.O59_51_7_1_0_0.K7_214
+public import EFL13.Outer.O59_51_7_1_0_0.K7_215
+public import EFL13.Outer.O59_51_7_1_0_0.K7_216
+public import EFL13.Outer.O59_51_7_1_0_0.K7_217
+public import EFL13.Outer.O59_51_7_1_0_0.K7_218
+public import EFL13.Outer.O59_51_7_1_0_0.K7_219
+public import EFL13.Outer.O59_51_7_1_0_0.K7_220
+public import EFL13.Outer.O59_51_7_1_0_0.K7_221
+public import EFL13.Outer.O59_51_7_1_0_0.K7_222
+public import EFL13.Outer.O59_51_7_1_0_0.K7_223
+public import EFL13.Outer.O59_51_7_1_0_0.K7_224
+public import EFL13.Outer.O59_51_7_1_0_0.K7_225
+public import EFL13.Outer.O59_51_7_1_0_0.K7_226
+public import EFL13.Outer.O59_51_7_1_0_0.K7_227
+public import EFL13.Outer.O59_51_7_1_0_0.K7_228
+public import EFL13.Outer.O59_51_7_1_0_0.K7_229
+public import EFL13.Outer.O59_51_7_1_0_0.K7_230
+public import EFL13.Outer.O59_51_7_1_0_0.K7_231
+public import EFL13.Outer.O59_51_7_1_0_0.K7_232
+public import EFL13.Outer.O59_51_7_1_0_0.K7_233
+public import EFL13.Outer.O59_51_7_1_0_0.K7_234
+public import EFL13.Outer.O59_51_7_1_0_0.K7_235
+public import EFL13.Outer.O59_51_7_1_0_0.K7_236
+public import EFL13.Outer.O59_51_7_1_0_0.K7_237
+public import EFL13.Outer.O59_51_7_1_0_0.K7_238
+public import EFL13.Outer.O59_51_7_1_0_0.K7_239
+public import EFL13.Outer.O59_51_7_1_0_0.K7_240
+public import EFL13.Outer.O59_51_7_1_0_0.K7_241
+public import EFL13.Outer.O59_51_7_1_0_0.K7_242
+public import EFL13.Outer.O59_51_7_1_0_0.K7_243
+public import EFL13.Outer.O59_51_7_1_0_0.K7_244
+public import EFL13.Outer.O59_51_7_1_0_0.K7_245
+public import EFL13.Outer.O59_51_7_1_0_0.K7_246
+public import EFL13.Outer.O59_51_7_1_0_0.K7_247
+public import EFL13.Outer.O59_51_7_1_0_0.K7_248
+public import EFL13.Outer.O59_51_7_1_0_0.K7_249
+public import EFL13.Outer.O59_51_7_1_0_0.K7_250
+public import EFL13.Outer.O59_51_7_1_0_0.K7_251
+public import EFL13.Outer.O59_51_7_1_0_0.K7_252
+public import EFL13.Outer.O59_51_7_1_0_0.K7_253
+public import EFL13.Outer.O59_51_7_1_0_0.K7_254
+public import EFL13.Outer.O59_51_7_1_0_0.K7_255
+public import EFL13.Outer.O59_51_7_1_0_0.K8_0
+public import EFL13.Outer.O59_51_7_1_0_0.K8_1
+public import EFL13.Outer.O59_51_7_1_0_0.K8_2
+public import EFL13.Outer.O59_51_7_1_0_0.K8_3
+public import EFL13.Outer.O59_51_7_1_0_0.K8_4
+public import EFL13.Outer.O59_51_7_1_0_0.K8_5
+public import EFL13.Outer.O59_51_7_1_0_0.K8_6
+public import EFL13.Outer.O59_51_7_1_0_0.K8_7
+public import EFL13.Outer.O59_51_7_1_0_0.K8_8
+public import EFL13.Outer.O59_51_7_1_0_0.K8_9
+public import EFL13.Outer.O59_51_7_1_0_0.K8_10
+public import EFL13.Outer.O59_51_7_1_0_0.K8_11
+public import EFL13.Outer.O59_51_7_1_0_0.K8_12
+public import EFL13.Outer.O59_51_7_1_0_0.K8_13
+public import EFL13.Outer.O59_51_7_1_0_0.K8_14
+public import EFL13.Outer.O59_51_7_1_0_0.K8_15
+public import EFL13.Outer.O59_51_7_1_0_0.K8_16
+public import EFL13.Outer.O59_51_7_1_0_0.K8_17
+public import EFL13.Outer.O59_51_7_1_0_0.K8_18
+public import EFL13.Outer.O59_51_7_1_0_0.K8_19
+public import EFL13.Outer.O59_51_7_1_0_0.K8_20
+public import EFL13.Outer.O59_51_7_1_0_0.K8_21
+public import EFL13.Outer.O59_51_7_1_0_0.K8_22
+public import EFL13.Outer.O59_51_7_1_0_0.K8_23
+public import EFL13.Outer.O59_51_7_1_0_0.K8_24
+public import EFL13.Outer.O59_51_7_1_0_0.K8_25
+public import EFL13.Outer.O59_51_7_1_0_0.K8_26
+public import EFL13.Outer.O59_51_7_1_0_0.K8_27
+public import EFL13.Outer.O59_51_7_1_0_0.K8_28
+public import EFL13.Outer.O59_51_7_1_0_0.K8_29
+public import EFL13.Outer.O59_51_7_1_0_0.K8_30
+public import EFL13.Outer.O59_51_7_1_0_0.K8_31
+public import EFL13.Outer.O59_51_7_1_0_0.K8_32
+public import EFL13.Outer.O59_51_7_1_0_0.K8_33
+public import EFL13.Outer.O59_51_7_1_0_0.K8_34
+public import EFL13.Outer.O59_51_7_1_0_0.K8_35
+public import EFL13.Outer.O59_51_7_1_0_0.K8_36
+public import EFL13.Outer.O59_51_7_1_0_0.K8_37
+public import EFL13.Outer.O59_51_7_1_0_0.K8_38
+public import EFL13.Outer.O59_51_7_1_0_0.K8_39
+public import EFL13.Outer.O59_51_7_1_0_0.K8_40
+public import EFL13.Outer.O59_51_7_1_0_0.K8_41
+public import EFL13.Outer.O59_51_7_1_0_0.K8_42
+public import EFL13.Outer.O59_51_7_1_0_0.K8_43
+public import EFL13.Outer.O59_51_7_1_0_0.K8_44
+public import EFL13.Outer.O59_51_7_1_0_0.K8_45
+public import EFL13.Outer.O59_51_7_1_0_0.K8_46
+public import EFL13.Outer.O59_51_7_1_0_0.K8_47
+public import EFL13.Outer.O59_51_7_1_0_0.K8_48
+public import EFL13.Outer.O59_51_7_1_0_0.K8_49
+public import EFL13.Outer.O59_51_7_1_0_0.K8_50
+public import EFL13.Outer.O59_51_7_1_0_0.K8_51
+public import EFL13.Outer.O59_51_7_1_0_0.K8_52
+public import EFL13.Outer.O59_51_7_1_0_0.K8_53
+public import EFL13.Outer.O59_51_7_1_0_0.K8_54
+public import EFL13.Outer.O59_51_7_1_0_0.K8_55
+public import EFL13.Outer.O59_51_7_1_0_0.K8_56
+public import EFL13.Outer.O59_51_7_1_0_0.K8_57
+public import EFL13.Outer.O59_51_7_1_0_0.K8_58
+public import EFL13.Outer.O59_51_7_1_0_0.K8_59
+public import EFL13.Outer.O59_51_7_1_0_0.K8_60
+public import EFL13.Outer.O59_51_7_1_0_0.K8_61
+public import EFL13.Outer.O59_51_7_1_0_0.K8_62
+public import EFL13.Outer.O59_51_7_1_0_0.K8_63
+public import EFL13.Outer.O59_51_7_1_0_0.K8_64
+public import EFL13.Outer.O59_51_7_1_0_0.K8_65
+public import EFL13.Outer.O59_51_7_1_0_0.K8_66
+public import EFL13.Outer.O59_51_7_1_0_0.K8_67
+public import EFL13.Outer.O59_51_7_1_0_0.K8_68
+public import EFL13.Outer.O59_51_7_1_0_0.K8_69
+public import EFL13.Outer.O59_51_7_1_0_0.K8_70
+public import EFL13.Outer.O59_51_7_1_0_0.K8_71
+public import EFL13.Outer.O59_51_7_1_0_0.K8_72
+public import EFL13.Outer.O59_51_7_1_0_0.K8_73
+public import EFL13.Outer.O59_51_7_1_0_0.K8_74
+public import EFL13.Outer.O59_51_7_1_0_0.K8_75
+public import EFL13.Outer.O59_51_7_1_0_0.K8_76
+public import EFL13.Outer.O59_51_7_1_0_0.K8_77
+public import EFL13.Outer.O59_51_7_1_0_0.K8_78
+public import EFL13.Outer.O59_51_7_1_0_0.K8_79
+public import EFL13.Outer.O59_51_7_1_0_0.K8_80
+public import EFL13.Outer.O59_51_7_1_0_0.K8_81
+public import EFL13.Outer.O59_51_7_1_0_0.K8_82
+public import EFL13.Outer.O59_51_7_1_0_0.K8_83
+public import EFL13.Outer.O59_51_7_1_0_0.K8_84
+public import EFL13.Outer.O59_51_7_1_0_0.K8_85
+public import EFL13.Outer.O59_51_7_1_0_0.K8_86
+public import EFL13.Outer.O59_51_7_1_0_0.K8_87
+public import EFL13.Outer.O59_51_7_1_0_0.K8_88
+public import EFL13.Outer.O59_51_7_1_0_0.K8_89
+public import EFL13.Outer.O59_51_7_1_0_0.K8_90
+public import EFL13.Outer.O59_51_7_1_0_0.K8_91
+public import EFL13.Outer.O59_51_7_1_0_0.K8_92
+public import EFL13.Outer.O59_51_7_1_0_0.K8_93
+public import EFL13.Outer.O59_51_7_1_0_0.K8_94
+public import EFL13.Outer.O59_51_7_1_0_0.K8_95
+public import EFL13.Outer.O59_51_7_1_0_0.K8_96
+public import EFL13.Outer.O59_51_7_1_0_0.K8_97
+public import EFL13.Outer.O59_51_7_1_0_0.K8_98
+public import EFL13.Outer.O59_51_7_1_0_0.K8_99
+public import EFL13.Outer.O59_51_7_1_0_0.K8_100
+public import EFL13.Outer.O59_51_7_1_0_0.K8_101
+public import EFL13.Outer.O59_51_7_1_0_0.K8_102
+public import EFL13.Outer.O59_51_7_1_0_0.K8_103
+public import EFL13.Outer.O59_51_7_1_0_0.K8_104
+public import EFL13.Outer.O59_51_7_1_0_0.K8_105
+public import EFL13.Outer.O59_51_7_1_0_0.K8_106
+public import EFL13.Outer.O59_51_7_1_0_0.K8_107
+public import EFL13.Outer.O59_51_7_1_0_0.K8_108
+public import EFL13.Outer.O59_51_7_1_0_0.K8_109
+public import EFL13.Outer.O59_51_7_1_0_0.K8_110
+public import EFL13.Outer.O59_51_7_1_0_0.K8_111
+public import EFL13.Outer.O59_51_7_1_0_0.K8_112
+public import EFL13.Outer.O59_51_7_1_0_0.K8_113
+public import EFL13.Outer.O59_51_7_1_0_0.K8_114
+public import EFL13.Outer.O59_51_7_1_0_0.K8_115
+public import EFL13.Outer.O59_51_7_1_0_0.K8_116
+public import EFL13.Outer.O59_51_7_1_0_0.K8_117
+public import EFL13.Outer.O59_51_7_1_0_0.K8_118
+public import EFL13.Outer.O59_51_7_1_0_0.K8_119
+public import EFL13.Outer.O59_51_7_1_0_0.K8_120
+public import EFL13.Outer.O59_51_7_1_0_0.K8_121
+public import EFL13.Outer.O59_51_7_1_0_0.K8_122
+public import EFL13.Outer.O59_51_7_1_0_0.K8_123
+public import EFL13.Outer.O59_51_7_1_0_0.K8_124
+public import EFL13.Outer.O59_51_7_1_0_0.K8_125
+public import EFL13.Outer.O59_51_7_1_0_0.K8_126
+public import EFL13.Outer.O59_51_7_1_0_0.K8_127
+public import EFL13.Outer.O59_51_7_1_0_0.K8_128
+public import EFL13.Outer.O59_51_7_1_0_0.K8_129
+public import EFL13.Outer.O59_51_7_1_0_0.K8_130
+public import EFL13.Outer.O59_51_7_1_0_0.K8_131
+public import EFL13.Outer.O59_51_7_1_0_0.K8_132
+public import EFL13.Outer.O59_51_7_1_0_0.K8_133
+public import EFL13.Outer.O59_51_7_1_0_0.K8_134
+public import EFL13.Outer.O59_51_7_1_0_0.K8_135
+public import EFL13.Outer.O59_51_7_1_0_0.K8_136
+public import EFL13.Outer.O59_51_7_1_0_0.K8_137
+public import EFL13.Outer.O59_51_7_1_0_0.K8_138
+public import EFL13.Outer.O59_51_7_1_0_0.K8_139
+public import EFL13.Outer.O59_51_7_1_0_0.K8_140
+public import EFL13.Outer.O59_51_7_1_0_0.K8_141
+public import EFL13.Outer.O59_51_7_1_0_0.K8_142
+public import EFL13.Outer.O59_51_7_1_0_0.K8_143
+public import EFL13.Outer.O59_51_7_1_0_0.K8_144
+public import EFL13.Outer.O59_51_7_1_0_0.K8_145
+public import EFL13.Outer.O59_51_7_1_0_0.K8_146
+public import EFL13.Outer.O59_51_7_1_0_0.K8_147
+public import EFL13.Outer.O59_51_7_1_0_0.K8_148
+public import EFL13.Outer.O59_51_7_1_0_0.K8_149
+public import EFL13.Outer.O59_51_7_1_0_0.K8_150
+public import EFL13.Outer.O59_51_7_1_0_0.K8_151
+public import EFL13.Outer.O59_51_7_1_0_0.K8_152
+public import EFL13.Outer.O59_51_7_1_0_0.K8_153
+public import EFL13.Outer.O59_51_7_1_0_0.K8_154
+public import EFL13.Outer.O59_51_7_1_0_0.K8_155
+public import EFL13.Outer.O59_51_7_1_0_0.K8_156
+public import EFL13.Outer.O59_51_7_1_0_0.K8_157
+public import EFL13.Outer.O59_51_7_1_0_0.K8_158
+public import EFL13.Outer.O59_51_7_1_0_0.K8_159
+public import EFL13.Outer.O59_51_7_1_0_0.K8_160
+public import EFL13.Outer.O59_51_7_1_0_0.K8_161
+public import EFL13.Outer.O59_51_7_1_0_0.K8_162
+public import EFL13.Outer.O59_51_7_1_0_0.K8_163
+public import EFL13.Outer.O59_51_7_1_0_0.K8_164
+public import EFL13.Outer.O59_51_7_1_0_0.K8_165
+public import EFL13.Outer.O59_51_7_1_0_0.K8_166
+public import EFL13.Outer.O59_51_7_1_0_0.K8_167
+public import EFL13.Outer.O59_51_7_1_0_0.K8_168
+public import EFL13.Outer.O59_51_7_1_0_0.K8_169
+public import EFL13.Outer.O59_51_7_1_0_0.K8_170
+public import EFL13.Outer.O59_51_7_1_0_0.K8_171
+public import EFL13.Outer.O59_51_7_1_0_0.K8_172
+public import EFL13.Outer.O59_51_7_1_0_0.K8_173
+public import EFL13.Outer.O59_51_7_1_0_0.K8_174
+public import EFL13.Outer.O59_51_7_1_0_0.K8_175
+public import EFL13.Outer.O59_51_7_1_0_0.K8_176
+public import EFL13.Outer.O59_51_7_1_0_0.K8_177
+public import EFL13.Outer.O59_51_7_1_0_0.K8_178
+public import EFL13.Outer.O59_51_7_1_0_0.K8_179
+public import EFL13.Outer.O59_51_7_1_0_0.K8_180
+public import EFL13.Outer.O59_51_7_1_0_0.K8_181
+public import EFL13.Outer.O59_51_7_1_0_0.K8_182
+public import EFL13.Outer.O59_51_7_1_0_0.K8_183
+public import EFL13.Outer.O59_51_7_1_0_0.K8_184
+public import EFL13.Outer.O59_51_7_1_0_0.K8_185
+public import EFL13.Outer.O59_51_7_1_0_0.K8_186
+public import EFL13.Outer.O59_51_7_1_0_0.K8_187
+public import EFL13.Outer.O59_51_7_1_0_0.K8_188
+public import EFL13.Outer.O59_51_7_1_0_0.K8_189
+public import EFL13.Outer.O59_51_7_1_0_0.K8_190
+public import EFL13.Outer.O59_51_7_1_0_0.K8_191
+public import EFL13.Outer.O59_51_7_1_0_0.K8_192
+public import EFL13.Outer.O59_51_7_1_0_0.K8_193
+public import EFL13.Outer.O59_51_7_1_0_0.K8_194
+public import EFL13.Outer.O59_51_7_1_0_0.K8_195
+public import EFL13.Outer.O59_51_7_1_0_0.K8_196
+public import EFL13.Outer.O59_51_7_1_0_0.K8_197
+public import EFL13.Outer.O59_51_7_1_0_0.K8_198
+public import EFL13.Outer.O59_51_7_1_0_0.K8_199
+public import EFL13.Outer.O59_51_7_1_0_0.K8_200
+public import EFL13.Outer.O59_51_7_1_0_0.K8_201
+public import EFL13.Outer.O59_51_7_1_0_0.K8_202
+public import EFL13.Outer.O59_51_7_1_0_0.K8_203
+public import EFL13.Outer.O59_51_7_1_0_0.K8_204
+public import EFL13.Outer.O59_51_7_1_0_0.K8_205
+public import EFL13.Outer.O59_51_7_1_0_0.K8_206
+public import EFL13.Outer.O59_51_7_1_0_0.K8_207
+public import EFL13.Outer.O59_51_7_1_0_0.K8_208
+public import EFL13.Outer.O59_51_7_1_0_0.K8_209
+public import EFL13.Outer.O59_51_7_1_0_0.K8_210
+public import EFL13.Outer.O59_51_7_1_0_0.K8_211
+public import EFL13.Outer.O59_51_7_1_0_0.K8_212
+public import EFL13.Outer.O59_51_7_1_0_0.K8_213
+public import EFL13.Outer.O59_51_7_1_0_0.K8_214
+public import EFL13.Outer.O59_51_7_1_0_0.K8_215
+public import EFL13.Outer.O59_51_7_1_0_0.K8_216
+public import EFL13.Outer.O59_51_7_1_0_0.K8_217
+public import EFL13.Outer.O59_51_7_1_0_0.K8_218
+public import EFL13.Outer.O59_51_7_1_0_0.K8_219
+public import EFL13.Outer.O59_51_7_1_0_0.K8_220
+public import EFL13.Outer.O59_51_7_1_0_0.K8_221
+public import EFL13.Outer.O59_51_7_1_0_0.K8_222
+public import EFL13.Outer.O59_51_7_1_0_0.K8_223
+public import EFL13.Outer.O59_51_7_1_0_0.K8_224
+public import EFL13.Outer.O59_51_7_1_0_0.K8_225
+public import EFL13.Outer.O59_51_7_1_0_0.K8_226
+public import EFL13.Outer.O59_51_7_1_0_0.K8_227
+public import EFL13.Outer.O59_51_7_1_0_0.K8_228
+public import EFL13.Outer.O59_51_7_1_0_0.K8_229
+public import EFL13.Outer.O59_51_7_1_0_0.K8_230
+public import EFL13.Outer.O59_51_7_1_0_0.K8_231
+public import EFL13.Outer.O59_51_7_1_0_0.K8_232
+public import EFL13.Outer.O59_51_7_1_0_0.K8_233
+public import EFL13.Outer.O59_51_7_1_0_0.K8_234
+public import EFL13.Outer.O59_51_7_1_0_0.K8_235
+public import EFL13.Outer.O59_51_7_1_0_0.K8_236
+public import EFL13.Outer.O59_51_7_1_0_0.K8_237
+public import EFL13.Outer.O59_51_7_1_0_0.K8_238
+public import EFL13.Outer.O59_51_7_1_0_0.K8_239
+public import EFL13.Outer.O59_51_7_1_0_0.K8_240
+public import EFL13.Outer.O59_51_7_1_0_0.K8_241
+public import EFL13.Outer.O59_51_7_1_0_0.K8_242
+public import EFL13.Outer.O59_51_7_1_0_0.K8_243
+public import EFL13.Outer.O59_51_7_1_0_0.K8_244
+public import EFL13.Outer.O59_51_7_1_0_0.K8_245
+public import EFL13.Outer.O59_51_7_1_0_0.K8_246
+public import EFL13.Outer.O59_51_7_1_0_0.K8_247
+public import EFL13.Outer.O59_51_7_1_0_0.K8_248
+public import EFL13.Outer.O59_51_7_1_0_0.K8_249
+public import EFL13.Outer.O59_51_7_1_0_0.K8_250
+public import EFL13.Outer.O59_51_7_1_0_0.K8_251
+public import EFL13.Outer.O59_51_7_1_0_0.K8_252
+public import EFL13.Outer.O59_51_7_1_0_0.K8_253
+public import EFL13.Outer.O59_51_7_1_0_0.K8_254
+public import EFL13.Outer.O59_51_7_1_0_0.K8_255
+@[expose] public section
+namespace EFLOuter.O59_51_7_1_0_0
+
+open EFL13Geometry
+
+def lens : List ℕ := [4, 3, 3, 3, 3, 3, 3, 3]
+def T : ℕ → EFLTable.Tab
+  | 0 => T0
+  | 1 => T1
+  | 2 => T2
+  | 3 => T3
+  | 4 => T4
+  | 5 => T5
+  | 6 => T6
+  | 7 => T7
+  | _ => T8
+theorem level0 : T0.all (EFLTable.fastParent T1 4) = true := by
+  simp only [T0, k0_0]
+theorem level1 : T1.all (EFLTable.fastParent T2 3) = true := by
+  simp only [T1, k1_0]
+theorem level2 : T2.all (EFLTable.fastParent T3 3) = true := by
+  simp only [T2, k2_0]
+theorem level3 : T3.all (EFLTable.fastParent T4 3) = true := by
+  simp only [T3, k3_0]
+theorem level4 : T4.all (EFLTable.fastParent T5 3) = true := by
+  simp only [T4, EFLTable.Tab.all, k4_0, k4_1, Bool.and_self]
+theorem level5 : T5.all (EFLTable.fastParent T6 3) = true := by
+  simp only [T5, EFLTable.Tab.all, k5_0, k5_1, k5_2, k5_3, k5_4, k5_5, k5_6, k5_7, Bool.and_self]
+theorem level6 : T6.all (EFLTable.fastParent T7 3) = true := by
+  simp only [T6, EFLTable.Tab.all, k6_0, k6_1, k6_2, k6_3, k6_4, k6_5, k6_6, k6_7, k6_8, k6_9, k6_10, k6_11, k6_12, k6_13, k6_14, k6_15, k6_16, k6_17, k6_18, k6_19, k6_20, k6_21, k6_22, k6_23, k6_24, k6_25, k6_26, k6_27, k6_28, k6_29, k6_30, k6_31, Bool.and_self]
+theorem level7 : T7.all (EFLTable.fastParent T8 3) = true := by
+  simp only [T7, EFLTable.Tab.all, k7_0, k7_1, k7_2, k7_3, k7_4, k7_5, k7_6, k7_7, k7_8, k7_9, k7_10, k7_11, k7_12, k7_13, k7_14, k7_15, k7_16, k7_17, k7_18, k7_19, k7_20, k7_21, k7_22, k7_23, k7_24, k7_25, k7_26, k7_27, k7_28, k7_29, k7_30, k7_31, k7_32, k7_33, k7_34, k7_35, k7_36, k7_37, k7_38, k7_39, k7_40, k7_41, k7_42, k7_43, k7_44, k7_45, k7_46, k7_47, k7_48, k7_49, k7_50, k7_51, k7_52, k7_53, k7_54, k7_55, k7_56, k7_57, k7_58, k7_59, k7_60, k7_61, k7_62, k7_63, k7_64, k7_65, k7_66, k7_67, k7_68, k7_69, k7_70, k7_71, k7_72, k7_73, k7_74, k7_75, k7_76, k7_77, k7_78, k7_79, k7_80, k7_81, k7_82, k7_83, k7_84, k7_85, k7_86, k7_87, k7_88, k7_89, k7_90, k7_91, k7_92, k7_93, k7_94, k7_95, k7_96, k7_97, k7_98, k7_99, k7_100, k7_101, k7_102, k7_103, k7_104, k7_105, k7_106, k7_107, k7_108, k7_109, k7_110, k7_111, k7_112, k7_113, k7_114, k7_115, k7_116, k7_117, k7_118, k7_119, k7_120, k7_121, k7_122, k7_123, k7_124, k7_125, k7_126, k7_127, k7_128, k7_129, k7_130, k7_131, k7_132, k7_133, k7_134, k7_135, k7_136, k7_137, k7_138, k7_139, k7_140, k7_141, k7_142, k7_143, k7_144, k7_145, k7_146, k7_147, k7_148, k7_149, k7_150, k7_151, k7_152, k7_153, k7_154, k7_155, k7_156, k7_157, k7_158, k7_159, k7_160, k7_161, k7_162, k7_163, k7_164, k7_165, k7_166, k7_167, k7_168, k7_169, k7_170, k7_171, k7_172, k7_173, k7_174, k7_175, k7_176, k7_177, k7_178, k7_179, k7_180, k7_181, k7_182, k7_183, k7_184, k7_185, k7_186, k7_187, k7_188, k7_189, k7_190, k7_191, k7_192, k7_193, k7_194, k7_195, k7_196, k7_197, k7_198, k7_199, k7_200, k7_201, k7_202, k7_203, k7_204, k7_205, k7_206, k7_207, k7_208, k7_209, k7_210, k7_211, k7_212, k7_213, k7_214, k7_215, k7_216, k7_217, k7_218, k7_219, k7_220, k7_221, k7_222, k7_223, k7_224, k7_225, k7_226, k7_227, k7_228, k7_229, k7_230, k7_231, k7_232, k7_233, k7_234, k7_235, k7_236, k7_237, k7_238, k7_239, k7_240, k7_241, k7_242, k7_243, k7_244, k7_245, k7_246, k7_247, k7_248, k7_249, k7_250, k7_251, k7_252, k7_253, k7_254, k7_255, Bool.and_self]
+theorem level8 : T8.all EFLTable.quickFinal = true := by
+  simp only [T8, EFLTable.Tab.all, k8_0, k8_1, k8_2, k8_3, k8_4, k8_5, k8_6, k8_7, k8_8, k8_9, k8_10, k8_11, k8_12, k8_13, k8_14, k8_15, k8_16, k8_17, k8_18, k8_19, k8_20, k8_21, k8_22, k8_23, k8_24, k8_25, k8_26, k8_27, k8_28, k8_29, k8_30, k8_31, k8_32, k8_33, k8_34, k8_35, k8_36, k8_37, k8_38, k8_39, k8_40, k8_41, k8_42, k8_43, k8_44, k8_45, k8_46, k8_47, k8_48, k8_49, k8_50, k8_51, k8_52, k8_53, k8_54, k8_55, k8_56, k8_57, k8_58, k8_59, k8_60, k8_61, k8_62, k8_63, k8_64, k8_65, k8_66, k8_67, k8_68, k8_69, k8_70, k8_71, k8_72, k8_73, k8_74, k8_75, k8_76, k8_77, k8_78, k8_79, k8_80, k8_81, k8_82, k8_83, k8_84, k8_85, k8_86, k8_87, k8_88, k8_89, k8_90, k8_91, k8_92, k8_93, k8_94, k8_95, k8_96, k8_97, k8_98, k8_99, k8_100, k8_101, k8_102, k8_103, k8_104, k8_105, k8_106, k8_107, k8_108, k8_109, k8_110, k8_111, k8_112, k8_113, k8_114, k8_115, k8_116, k8_117, k8_118, k8_119, k8_120, k8_121, k8_122, k8_123, k8_124, k8_125, k8_126, k8_127, k8_128, k8_129, k8_130, k8_131, k8_132, k8_133, k8_134, k8_135, k8_136, k8_137, k8_138, k8_139, k8_140, k8_141, k8_142, k8_143, k8_144, k8_145, k8_146, k8_147, k8_148, k8_149, k8_150, k8_151, k8_152, k8_153, k8_154, k8_155, k8_156, k8_157, k8_158, k8_159, k8_160, k8_161, k8_162, k8_163, k8_164, k8_165, k8_166, k8_167, k8_168, k8_169, k8_170, k8_171, k8_172, k8_173, k8_174, k8_175, k8_176, k8_177, k8_178, k8_179, k8_180, k8_181, k8_182, k8_183, k8_184, k8_185, k8_186, k8_187, k8_188, k8_189, k8_190, k8_191, k8_192, k8_193, k8_194, k8_195, k8_196, k8_197, k8_198, k8_199, k8_200, k8_201, k8_202, k8_203, k8_204, k8_205, k8_206, k8_207, k8_208, k8_209, k8_210, k8_211, k8_212, k8_213, k8_214, k8_215, k8_216, k8_217, k8_218, k8_219, k8_220, k8_221, k8_222, k8_223, k8_224, k8_225, k8_226, k8_227, k8_228, k8_229, k8_230, k8_231, k8_232, k8_233, k8_234, k8_235, k8_236, k8_237, k8_238, k8_239, k8_240, k8_241, k8_242, k8_243, k8_244, k8_245, k8_246, k8_247, k8_248, k8_249, k8_250, k8_251, k8_252, k8_253, k8_254, k8_255, Bool.and_self]
+theorem levels : ∀ i (h : i < lens.length), (T i).all (EFLTable.fastParent (T (i + 1)) lens[i]) = true := by
+  intro i h
+  change i < 8 at h
+  rcases (by omega : i = 0 ∨ i = 1 ∨ i = 2 ∨ i = 3 ∨ i = 4 ∨ i = 5 ∨ i = 6 ∨ i = 7) with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact level0
+  · exact level1
+  · exact level2
+  · exact level3
+  · exact level4
+  · exact level5
+  · exact level6
+  · exact level7
+
+end EFLOuter.O59_51_7_1_0_0
+
+namespace EFLOuter
+open EFL13Geometry
+
+/-- Every linear family of lines of at least two points on thirteen points with the long-line
+profile (a3,a4,a5,a6) = (7,1,0,0) and no longer line is thirteen-colourable. -/
+theorem color_59_51_7_1 (Q : Finset (Finset (Fin 13))) (size : ∀ L ∈ Q, 2 ≤ L.card)
+    (linear : Linear Q) (h3 : count Q 3 = 7) (h4 : count Q 4 = 1) (h5 : count Q 5 = 0)
+    (h6 : count Q 6 = 0) (cap : ∀ L ∈ Q, L.card ≤ 6) : EFL13Completion.Colorable Q :=
+  colour_of_small_catalogue O59_51_7_1_0_0.lens O59_51_7_1_0_0.T (by decide) rfl O59_51_7_1_0_0.levels O59_51_7_1_0_0.level8 Q size linear
+    (counts_of cap (h3.trans (by decide)) (h4.trans (by decide)) (h5.trans (by decide))
+      (h6.trans (by decide)) (by decide))
+
+/-- The same statement in the form of the `outer` hypothesis: complete, with 59 lines. -/
+theorem color_59_51_7_1_complete (Q : Finset (Finset (Fin 13))) (size : ∀ L ∈ Q, 2 ≤ L.card)
+    (linear : Linear Q) (_cover : Covers Q) (_h2 : count Q 2 = 51) (h3 : count Q 3 = 7)
+    (h4 : count Q 4 = 1) (h5 : count Q 5 = 0) (h6 : count Q 6 = 0)
+    (cap : ∀ L ∈ Q, L.card ≤ 6) : EFL13Completion.Colorable Q :=
+  color_59_51_7_1 Q size linear h3 h4 h5 h6 cap
+
+#check @color_59_51_7_1
+#check @color_59_51_7_1_complete
+end EFLOuter

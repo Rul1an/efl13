@@ -1,0 +1,51 @@
+module
+public import EFL13.M30Two.Rows
+@[expose] public section
+namespace EFLM30Two.R11
+open EFLM30Two.Rows
+open EFLM36Census (pair_graph)
+set_option maxHeartbeats 0
+set_option maxRecDepth 32000
+private def w0 : Witness := ⟨simple [(0,1),(0,5),(0,6),(1,2),(1,3),(2,3),(2,4),(3,4),(4,5)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w1 : Witness := ⟨simple [(0,1),(0,2),(0,6),(1,3),(1,5),(2,3),(2,4),(3,4),(4,5)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w2 : Witness := ⟨simple [(0,1),(0,2),(0,6),(1,3),(1,4),(2,3),(2,5),(3,4),(4,5)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w3 : Witness := ⟨simple [(0,1),(0,2),(0,6),(1,3),(1,4),(2,3),(2,4),(3,5),(4,5)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w4 : Witness := ⟨simple [(0,1),(0,2),(0,6),(1,2),(1,3),(2,4),(3,4),(3,5),(4,5)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w5 : Witness := ⟨simple [(0,1),(0,2),(0,5),(1,3),(1,6),(2,3),(2,4),(3,4),(4,5)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w6 : Witness := ⟨simple [(0,1),(0,2),(0,5),(1,3),(1,5),(2,3),(2,4),(3,4),(4,6)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w7 : Witness := ⟨simple [(0,1),(0,2),(0,5),(1,3),(1,4),(2,3),(2,6),(3,4),(4,5)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w8 : Witness := ⟨simple [(0,1),(0,2),(0,5),(1,3),(1,4),(2,3),(2,5),(3,4),(4,6)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w9 : Witness := ⟨simple [(0,1),(0,2),(0,5),(1,3),(1,4),(2,3),(2,4),(3,6),(4,5)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w10 : Witness := ⟨simple [(0,1),(0,2),(0,5),(1,3),(1,4),(2,3),(2,4),(3,5),(4,6)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w11 : Witness := ⟨simple [(0,1),(0,2),(0,5),(1,3),(1,4),(2,3),(2,4),(3,4),(5,6)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w12 : Witness := ⟨simple [(0,1),(0,2),(0,5),(1,2),(1,3),(2,4),(3,4),(3,6),(4,5)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w13 : Witness := ⟨simple [(0,1),(0,2),(0,5),(1,2),(1,3),(2,4),(3,4),(3,5),(4,6)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w14 : Witness := ⟨simple [(0,1),(0,2),(0,5),(1,2),(1,3),(2,3),(3,4),(4,5),(4,6)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w15 : Witness := ⟨simple [(0,1),(0,2),(0,3),(1,5),(1,6),(2,3),(2,4),(3,4),(4,5)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w16 : Witness := ⟨simple [(0,1),(0,2),(0,3),(1,4),(1,6),(2,4),(2,5),(3,4),(3,5)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w17 : Witness := ⟨simple [(0,1),(0,2),(0,3),(1,4),(1,6),(2,3),(2,5),(3,4),(4,5)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w18 : Witness := ⟨simple [(0,1),(0,2),(0,3),(1,4),(1,6),(2,3),(2,4),(3,5),(4,5)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w19 : Witness := ⟨simple [(0,1),(0,2),(0,3),(1,4),(1,5),(2,4),(2,6),(3,4),(3,5)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w20 : Witness := ⟨simple [(0,1),(0,2),(0,3),(1,4),(1,5),(2,4),(2,5),(3,4),(3,6)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w21 : Witness := ⟨simple [(0,1),(0,2),(0,3),(1,4),(1,5),(2,3),(2,6),(3,4),(4,5)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w22 : Witness := ⟨simple [(0,1),(0,2),(0,3),(1,4),(1,5),(2,3),(2,5),(3,4),(4,6)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w23 : Witness := ⟨simple [(0,1),(0,2),(0,3),(1,4),(1,5),(2,3),(2,4),(3,6),(4,5)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w24 : Witness := ⟨simple [(0,1),(0,2),(0,3),(1,4),(1,5),(2,3),(2,4),(3,5),(4,6)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w25 : Witness := ⟨simple [(0,1),(0,2),(0,3),(1,4),(1,5),(2,3),(2,4),(3,4),(5,6)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w26 : Witness := ⟨simple [(0,1),(0,2),(0,3),(1,2),(1,6),(2,4),(3,4),(3,5),(4,5)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w27 : Witness := ⟨simple [(0,1),(0,2),(0,3),(1,2),(1,5),(2,4),(3,4),(3,6),(4,5)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w28 : Witness := ⟨simple [(0,1),(0,2),(0,3),(1,2),(1,5),(2,4),(3,4),(3,5),(4,6)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w29 : Witness := ⟨simple [(0,1),(0,2),(0,3),(1,2),(1,5),(2,3),(3,4),(4,5),(4,6)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w30 : Witness := ⟨simple [(0,1),(0,2),(0,3),(1,2),(1,4),(2,6),(3,4),(3,5),(4,5)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w31 : Witness := ⟨simple [(0,1),(0,2),(0,3),(1,2),(1,4),(2,5),(3,4),(3,6),(4,5)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w32 : Witness := ⟨simple [(0,1),(0,2),(0,3),(1,2),(1,4),(2,5),(3,4),(3,5),(4,6)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w33 : Witness := ⟨simple [(0,1),(0,2),(0,3),(1,2),(1,4),(2,4),(3,5),(3,6),(4,5)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w34 : Witness := ⟨simple [(0,1),(0,2),(0,3),(1,2),(1,4),(2,4),(3,4),(3,5),(5,6)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w35 : Witness := ⟨simple [(0,1),(0,2),(0,3),(1,2),(1,4),(2,3),(3,5),(4,5),(4,6)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w36 : Witness := ⟨simple [(0,1),(0,2),(0,3),(1,2),(1,4),(2,3),(3,4),(4,5),(5,6)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w37 : Witness := ⟨simple [(0,1),(0,2),(0,3),(1,2),(1,3),(2,5),(3,4),(4,5),(4,6)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w38 : Witness := ⟨simple [(0,1),(0,2),(0,3),(1,2),(1,3),(2,4),(3,5),(4,5),(4,6)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def w39 : Witness := ⟨simple [(0,1),(0,2),(0,3),(1,2),(1,3),(2,4),(3,4),(4,5),(5,6)] (by decide +kernel) (by decide +kernel),List.finRange 13⟩
+private def ws : List Witness := [w0,w1,w2,w3,w4,w5,w6,w7,w8,w9,w10,w11,w12,w13,w14,w15,w16,w17,w18,w19,w20,w21,w22,w23,w24,w25,w26,w27,w28,w29,w30,w31,w32,w33,w34,w35,w36,w37,w38,w39]
+theorem covers : Root [3, 3, 3, 3, 3, 2, 1, 0, 0, 0, 0, 0, 0] := fromTable _ ws (by decide +kernel) (by decide +kernel)
+end EFLM30Two.R11

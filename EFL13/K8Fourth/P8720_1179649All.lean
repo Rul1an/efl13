@@ -1,0 +1,93 @@
+module
+public import EFL13.K8Third.T8720_1179649
+public import EFL13.K8Fourth.P8720_1179649G00
+public import EFL13.K8Fourth.P8720_1179649G01
+public import EFL13.K8Fourth.P8720_1179649G02
+public import EFL13.K8Fourth.P8720_1179649G03
+public import EFL13.K8Fourth.P8720_1179649G04
+public import EFL13.K8Fourth.P8720_1179649G05
+public import EFL13.K8Fourth.P8720_1179649G06
+public import EFL13.K8Fourth.P8720_1179649G07
+public import EFL13.K8Fourth.P8720_1179649G08
+public import EFL13.K8Fourth.P8720_1179649G09
+public import EFL13.K8Fourth.P8720_1179649G10
+public import EFL13.K8Fourth.P8720_1179649G11
+@[expose] public section
+namespace EFLK8Fourth.P8720_1179649
+set_option maxRecDepth 16000
+set_option maxHeartbeats 3000000
+theorem coversThird (t : Nat) (h : t ∈ EFLK8Third.T8720_1179649.children) : Complete 8720 1179649 t := by
+  simp only [EFLK8Third.T8720_1179649.children,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact N16672.complete
+  · exact N16704.complete
+  · exact N17412.complete
+  · exact N17440.complete
+  · exact N17472.complete
+  · exact N18436.complete
+  · exact N18496.complete
+  · exact N20484.complete
+  · exact N20512.complete
+  · exact N65800.complete
+  · exact N65856.complete
+  · exact N66568.complete
+  · exact N66624.complete
+  · exact N294944.complete
+  · exact N294976.complete
+  · exact N297024.complete
+  · exact N299040.complete
+  · exact N327744.complete
+  · exact N328704.complete
+  · exact N328768.complete
+  · exact N331776.complete
+  · exact N2162696.complete
+  · exact N2163720.complete
+  · exact N4194436.complete
+  · exact N4194464.complete
+  · exact N4194496.complete
+  · exact N4196416.complete
+  · exact N4259844.complete
+  · exact N4259904.complete
+  · exact N4260160.complete
+  · exact N6356992.complete
+  · exact N8388740.complete
+  · exact N8388800.complete
+  · exact N8388866.complete
+  · exact N8388928.complete
+  · exact N8389634.complete
+  · exact N8389636.complete
+  · exact N8389696.complete
+  · exact N8392706.complete
+  · exact N8392708.complete
+  · exact N8421380.complete
+  · exact N8421440.complete
+  · exact N8421632.complete
+  · exact N8421696.complete
+  · exact N8425472.complete
+  · exact N8425476.complete
+  · exact N8912898.complete
+  · exact N8912960.complete
+  · exact N8913024.complete
+  · exact N8913088.complete
+  · exact N8916992.complete
+  · exact N8916994.complete
+  · exact N10485762.complete
+  · exact N10485888.complete
+  · exact N10486784.complete
+  · exact N10486786.complete
+  · exact N10518528.complete
+  · exact N50331650.complete
+  · exact N50331652.complete
+  · exact N50331780.complete
+  · exact N50331906.complete
+  · exact N134217860.complete
+  · exact N134217864.complete
+  · exact N134218760.complete
+  · exact N134234116.complete
+  · exact N134234368.complete
+  · exact N134235136.complete
+  · exact N134235140.complete
+  · exact N134512640.complete
+  · exact N138412034.complete
+  · exact N138412164.complete
+end EFLK8Fourth.P8720_1179649

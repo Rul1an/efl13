@@ -1,0 +1,75 @@
+module
+public import EFL13.M33Three.ReciprocalTwoBatchSlimEnd
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX5442000
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX5442001
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX5442002
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX5442003
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX5442004
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX5442005
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX5442006
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX5442007
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX5442008
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX5442009
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX5442010
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX5442011
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX5442012
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX5442013
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX5442014
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX5442015
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX5442016
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX5442017
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX5442018
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX5442019
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX5442020
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX5442021
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX5442022
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX5442023
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX5442024
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX5442025
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX5442026
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX5442027
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX5442028
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX5442029
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX5442030
+public import EFL13.M33Three.ReciprocalTwoBatchSlimX5442031
+@[expose] public section
+namespace EFL13M33Three.QuadNine.Walk10
+set_option maxHeartbeats 9600000
+set_option maxRecDepth 12288
+theorem layerSlim5442 : SlimPanel lev5 5 4 := by
+  intro r h
+  simp only [lev5,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact SlimX5442000.solved
+  · exact SlimX5442001.solved
+  · exact SlimX5442002.solved
+  · exact SlimX5442003.solved
+  · exact SlimX5442004.solved
+  · exact SlimX5442005.solved
+  · exact SlimX5442006.solved
+  · exact SlimX5442007.solved
+  · exact SlimX5442008.solved
+  · exact SlimX5442009.solved
+  · exact SlimX5442010.solved
+  · exact SlimX5442011.solved
+  · exact SlimX5442012.solved
+  · exact SlimX5442013.solved
+  · exact SlimX5442014.solved
+  · exact SlimX5442015.solved
+  · exact SlimX5442016.solved
+  · exact SlimX5442017.solved
+  · exact SlimX5442018.solved
+  · exact SlimX5442019.solved
+  · exact SlimX5442020.solved
+  · exact SlimX5442021.solved
+  · exact SlimX5442022.solved
+  · exact SlimX5442023.solved
+  · exact SlimX5442024.solved
+  · exact SlimX5442025.solved
+  · exact SlimX5442026.solved
+  · exact SlimX5442027.solved
+  · exact SlimX5442028.solved
+  · exact SlimX5442029.solved
+  · exact SlimX5442030.solved
+  · exact SlimX5442031.solved
+end EFL13M33Three.QuadNine.Walk10

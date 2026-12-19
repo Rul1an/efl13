@@ -1,0 +1,75 @@
+module
+public import EFL13.M33Three.ReciprocalTwoBatchWide17
+public import EFL13.M33Three.ReciprocalTwoBatchWideX5443000
+public import EFL13.M33Three.ReciprocalTwoBatchWideX5443001
+public import EFL13.M33Three.ReciprocalTwoBatchWideX5443002
+public import EFL13.M33Three.ReciprocalTwoBatchWideX5443003
+public import EFL13.M33Three.ReciprocalTwoBatchWideX5443004
+public import EFL13.M33Three.ReciprocalTwoBatchWideX5443005
+public import EFL13.M33Three.ReciprocalTwoBatchWideX5443006
+public import EFL13.M33Three.ReciprocalTwoBatchWideX5443007
+public import EFL13.M33Three.ReciprocalTwoBatchWideX5443008
+public import EFL13.M33Three.ReciprocalTwoBatchWideX5443009
+public import EFL13.M33Three.ReciprocalTwoBatchWideX5443010
+public import EFL13.M33Three.ReciprocalTwoBatchWideX5443011
+public import EFL13.M33Three.ReciprocalTwoBatchWideX5443012
+public import EFL13.M33Three.ReciprocalTwoBatchWideX5443013
+public import EFL13.M33Three.ReciprocalTwoBatchWideX5443014
+public import EFL13.M33Three.ReciprocalTwoBatchWideX5443015
+public import EFL13.M33Three.ReciprocalTwoBatchWideX5443016
+public import EFL13.M33Three.ReciprocalTwoBatchWideX5443017
+public import EFL13.M33Three.ReciprocalTwoBatchWideX5443018
+public import EFL13.M33Three.ReciprocalTwoBatchWideX5443019
+public import EFL13.M33Three.ReciprocalTwoBatchWideX5443020
+public import EFL13.M33Three.ReciprocalTwoBatchWideX5443021
+public import EFL13.M33Three.ReciprocalTwoBatchWideX5443022
+public import EFL13.M33Three.ReciprocalTwoBatchWideX5443023
+public import EFL13.M33Three.ReciprocalTwoBatchWideX5443024
+public import EFL13.M33Three.ReciprocalTwoBatchWideX5443025
+public import EFL13.M33Three.ReciprocalTwoBatchWideX5443026
+public import EFL13.M33Three.ReciprocalTwoBatchWideX5443027
+public import EFL13.M33Three.ReciprocalTwoBatchWideX5443028
+public import EFL13.M33Three.ReciprocalTwoBatchWideX5443029
+public import EFL13.M33Three.ReciprocalTwoBatchWideX5443030
+public import EFL13.M33Three.ReciprocalTwoBatchWideX5443031
+@[expose] public section
+namespace EFL13M33Three.QuadNine.Walk10
+set_option maxHeartbeats 9600000
+set_option maxRecDepth 12288
+theorem layerWide5443 : SepPanel lev5 4 4 3 := by
+  intro r h
+  simp only [lev5,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact WideX5443000.solved
+  · exact WideX5443001.solved
+  · exact WideX5443002.solved
+  · exact WideX5443003.solved
+  · exact WideX5443004.solved
+  · exact WideX5443005.solved
+  · exact WideX5443006.solved
+  · exact WideX5443007.solved
+  · exact WideX5443008.solved
+  · exact WideX5443009.solved
+  · exact WideX5443010.solved
+  · exact WideX5443011.solved
+  · exact WideX5443012.solved
+  · exact WideX5443013.solved
+  · exact WideX5443014.solved
+  · exact WideX5443015.solved
+  · exact WideX5443016.solved
+  · exact WideX5443017.solved
+  · exact WideX5443018.solved
+  · exact WideX5443019.solved
+  · exact WideX5443020.solved
+  · exact WideX5443021.solved
+  · exact WideX5443022.solved
+  · exact WideX5443023.solved
+  · exact WideX5443024.solved
+  · exact WideX5443025.solved
+  · exact WideX5443026.solved
+  · exact WideX5443027.solved
+  · exact WideX5443028.solved
+  · exact WideX5443029.solved
+  · exact WideX5443030.solved
+  · exact WideX5443031.solved
+end EFL13M33Three.QuadNine.Walk10

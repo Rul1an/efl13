@@ -1,0 +1,28 @@
+module
+public meta import RecBits
+public import EFL13.M33Three.ReciprocalTwoBatchLongBankY2Load
+public import EFL13.M33Three.ReciprocalTwoBatchLongDiagonal
+@[expose] public section
+namespace EFL13M33Three.QuadNine.OddThree.LongRows.Joint.BankY2.Saved
+set_option autoImplicit false
+set_option maxHeartbeats 12000000
+set_option maxRecDepth 8192
+set_option Elab.async false
+set_option exponentiation.threshold 320000
+namespace EflAux0090
+def da := (recBits% 16 0x1d8a4d7b8d6ccd5e0d4f4d408d31cd230d144d058cf6cce80cd94cca8cbbccad0c9e4c8f8c80cc720c634c548c45cc370c284c198c0acbfc0bed4bde8bcfcbc10bb24ba38b94cb860b774b688b59cb4b0b3c4b2d8b1ecb100b014af28ae3cad50ac64ab78aa8ca9a0a8b4a7c8a6dca5f0a504a418a32ca240a154a0689f7c9e909da49cb89bcc9ae099f49908981c973096449558946c9380929491a890bc8fd08ee48df88d0c8c208b348a48895c88708784869885ac84c083d482e881fc811080247f387e4c7d607c747b887a9c79b078c477d876ec760075147428733c7250716470786f8c6ea06db46cc86bdc6af06a046918682c674066546568647c639062a461b860cc5fe05ef45e085d1c5c305b445a58596c5880579456a855bc54d053e452f8520c512050344f484e5c4d704c844b984aac49c048d447e846fc461045244438434c4260417440883f9c3eb03dc43cd83bec3b003a143928383c375036643578348c33a032b431c830dc2ff02f042e182d2c2c402b542a68297c289027a426b825cc24e023f42308221c213020441f581e6c1d801c941ba81abc19d018e417f8170c162015341448135c1270118410980fac0ec00dd40ce80bfc0b100a240938084c076006740588049c03b002c401d800ec0000)
+def db := (recBits% 16 0x1d98fd8a2d7b5d6c8d5dbd4eed401d314d227d13ad04dcf60ce73cd86cc99cbaccabfc9d2c8e5c7f8c70bc61ec531c444c357c26ac17dc090bfa3beb6bdc9bcdcbbefbb02ba15b928b83bb74eb661b574b487b39ab2adb1c0b0d3afe6aef9ae0cad1fac32ab45aa58a96ba87ea791a6a4a5b7a4caa3dda2f0a203a116a0299f3c9e4f9d629c759b889a9b99ae98c197d496e795fa950d9420933392469159906c8f7f8e928da58cb88bcb8ade89f189048817872a863d8550846383768289819c80af7fc27ed57de87cfb7c0e7b217a347947785a776d7680759374a673b972cc71df70f270056f186e2b6d3e6c516b646a77698a689d67b066c365d664e963fc630f6222613560485f5b5e6e5d815c945ba75aba59cd58e057f357065619552c543f535252655178508b4f9e4eb14dc44cd74bea4afd4a10492348364749465c456f4482439542a841bb40ce3fe13ef43e073d1a3c2d3b403a5339663879378c369f35b234c533d832eb31fe311130242f372e4a2d5d2c702b832a9629a928bc27cf26e225f52508241b232e2241215420671f7a1e8d1da01cb31bc61ad919ec18ff181217251638154b145e13711284119710aa0fbd0ed00de30cf60c090b1c0a2f094208550768067b058e04a103b402c701da00ed0000)
+def dc := (recBits% 16 0x1da7c)
+end EflAux0090
+open EflAux0090 (da db dc)
+private theorem first : Diagonal.ones 236 236 = da := by decide +kernel
+private theorem second : Diagonal.ones 237 236 = db := by decide +kernel
+private theorem third : 2^(237*236) = dc := by decide +kernel
+def store (k : ℕ) := Diagonal.plane (Rain.bits k) 104 119 236 da db dc
+theorem exactPlane (k : ℕ) :
+    store k = tail 104 237 (Rain.b k) (Rain.s k) :=
+  Diagonal.plane_eq (Rain.bits k) 104 119 236 (by decide) first second third
+theorem stored : PairCache.Valid inp store 0 765 := fun k _ _ _ => exactPlane k
+theorem correct (k : ℕ) (_h : Rain.live k = true) :
+    store k = tail 104 237 (Rain.b k) (Rain.s k) := exactPlane k
+end EFL13M33Three.QuadNine.OddThree.LongRows.Joint.BankY2.Saved

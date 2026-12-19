@@ -1,0 +1,975 @@
+module
+public import EFL13.M33Three.ReciprocalQuickOdd
+public import EFL13.M33Three.ReciprocalTwoBatchOddFourShortSetY2G2
+public import EFL13.M33Three.ReciprocalTwoBatchOddFourWindows
+public import EFL13.M33Three.ReciprocalTwoBatchOddFourShortSetY2G6
+public import EFL13.M33Three.ReciprocalTwoBatchOddQuickTables
+@[expose] public section
+set_option Elab.async false
+
+namespace EFL13M33Three.QuadNine.OddFour.Tables.Y2
+open Finset LL NineRows OddThree.OrbitRows
+set_option maxHeartbeats 9600000
+set_option maxRecDepth 16384
+
+theorem fact3_221_225 : Memo.valid (kit.bits 3) 221 (win data3 221 4) = true := 
+  quick_valid qset qplek rows3 qrij3 (by decide +kernel)
+theorem fact3_225_234 : Memo.valid (kit.bits 3) 225 (win data3 225 9) = true := 
+  quick_valid qset qplek rows3 qrij3 (by decide +kernel)
+theorem fact3_234_241 : Memo.valid (kit.bits 3) 234 (win data3 234 7) = true := 
+  quick_valid qset qplek rows3 qrij3 (by decide +kernel)
+theorem fact3_241_247 : Memo.valid (kit.bits 3) 241 (win data3 241 6) = true := 
+  quick_valid qset qplek rows3 qrij3 (by decide +kernel)
+theorem fact3_247_253 : Memo.valid (kit.bits 3) 247 (win data3 247 6) = true := 
+  quick_valid qset qplek rows3 qrij3 (by decide +kernel)
+theorem fact3_253_258 : Memo.valid (kit.bits 3) 253 (win data3 253 5) = true := 
+  quick_valid qset qplek rows3 qrij3 (by decide +kernel)
+theorem fact3_258_263 : Memo.valid (kit.bits 3) 258 (win data3 258 5) = true := 
+  quick_valid qset qplek rows3 qrij3 (by decide +kernel)
+theorem fact3_263_269 : Memo.valid (kit.bits 3) 263 (win data3 263 6) = true := 
+  quick_valid qset qplek rows3 qrij3 (by decide +kernel)
+
+end EFL13M33Three.QuadNine.OddFour.Tables.Y2
+
+namespace EFL13M33Three.QuadNine.OddFour.Tables.Y2
+open Finset LL NineRows OddThree.OrbitRows
+set_option maxHeartbeats 9600000
+set_option maxRecDepth 16384
+
+theorem fact3_269_275 : Memo.valid (kit.bits 3) 269 (win data3 269 6) = true := 
+  quick_valid qset qplek rows3 qrij3 (by decide +kernel)
+theorem fact3_275_281 : Memo.valid (kit.bits 3) 275 (win data3 275 6) = true := 
+  quick_valid qset qplek rows3 qrij3 (by decide +kernel)
+theorem fact3_281_296 : Memo.valid (kit.bits 3) 281 (win data3 281 15) = true := 
+  quick_valid qset qplek rows3 qrij3 (by decide +kernel)
+theorem fact3_296_309 : Memo.valid (kit.bits 3) 296 (win data3 296 13) = true := 
+  quick_valid qset qplek rows3 qrij3 (by decide +kernel)
+theorem fact3_309_338 : Memo.valid (kit.bits 3) 309 (win data3 309 29) = true := 
+  quick_valid qset qplek rows3 qrij3 (by decide +kernel)
+theorem fact3_338_344 : Memo.valid (kit.bits 3) 338 (win data3 338 6) = true := 
+  quick_valid qset qplek rows3 qrij3 (by decide +kernel)
+theorem fact3_344_350 : Memo.valid (kit.bits 3) 344 (win data3 344 6) = true := 
+  quick_valid qset qplek rows3 qrij3 (by decide +kernel)
+theorem fact3_350_354 : Memo.valid (kit.bits 3) 350 (win data3 350 4) = true := 
+  quick_valid qset qplek rows3 qrij3 (by decide +kernel)
+
+end EFL13M33Three.QuadNine.OddFour.Tables.Y2
+
+namespace EFL13M33Three.QuadNine.OddFour.Tables.Y2
+open Finset LL NineRows OddThree.OrbitRows
+set_option maxHeartbeats 9600000
+set_option maxRecDepth 16384
+
+theorem fact3_354_364 : Memo.valid (kit.bits 3) 354 (win data3 354 10) = true := 
+  quick_valid qset qplek rows3 qrij3 (by decide +kernel)
+theorem fact3_364_368 : Memo.valid (kit.bits 3) 364 (win data3 364 4) = true := 
+  quick_valid qset qplek rows3 qrij3 (by decide +kernel)
+theorem fact3_368_377 : Memo.valid (kit.bits 3) 368 (win data3 368 9) = true := 
+  quick_valid qset qplek rows3 qrij3 (by decide +kernel)
+theorem fact3_377_383 : Memo.valid (kit.bits 3) 377 (win data3 377 6) = true := 
+  quick_valid qset qplek rows3 qrij3 (by decide +kernel)
+theorem fact3_383_406 : Memo.valid (kit.bits 3) 383 (win data3 383 23) = true := 
+  quick_valid qset qplek rows3 qrij3 (by decide +kernel)
+theorem fact3_406_431 : Memo.valid (kit.bits 3) 406 (win data3 406 25) = true := 
+  quick_valid qset qplek rows3 qrij3 (by decide +kernel)
+theorem fact3_431_528 : Memo.valid (kit.bits 3) 431 (win data3 431 97) = true := 
+  quick_valid qset qplek rows3 qrij3 (by decide +kernel)
+theorem fact3_528_554 : Memo.valid (kit.bits 3) 528 (win data3 528 26) = true := 
+  quick_valid qset qplek rows3 qrij3 (by decide +kernel)
+
+end EFL13M33Three.QuadNine.OddFour.Tables.Y2
+
+namespace EFL13M33Three.QuadNine.OddFour.Tables.Y2
+open Finset LL NineRows OddThree.OrbitRows
+set_option maxHeartbeats 9600000
+set_option maxRecDepth 16384
+
+theorem fact3_554_605 : Memo.valid (kit.bits 3) 554 (win data3 554 51) = true := 
+  quick_valid qset qplek rows3 qrij3 (by decide +kernel)
+theorem fact3_605_673 : Memo.valid (kit.bits 3) 605 (win data3 605 68) = true := 
+  quick_valid qset qplek rows3 qrij3 (by decide +kernel)
+theorem fact3_673_723 : Memo.valid (kit.bits 3) 673 (win data3 673 50) = true := 
+  quick_valid qset qplek rows3 qrij3 (by decide +kernel)
+theorem fact3_723_729 : Memo.valid (kit.bits 3) 723 (win data3 723 6) = true := 
+  quick_valid qset qplek rows3 qrij3 (by decide +kernel)
+
+end EFL13M33Three.QuadNine.OddFour.Tables.Y2
+
+namespace EFL13M33Three.QuadNine.OddFour.Tables.Y2
+open Finset LL NineRows OddThree.OrbitRows
+set_option maxHeartbeats 9600000
+set_option maxRecDepth 16384
+
+theorem fact3Length : data3.length = 729 := by decide +kernel
+theorem fact3Join_0_7 : Memo.valid (kit.bits 3) 0 (win data3 0 7) = true :=
+  splitFact (i:=0) (n:=3) (m:=4) fact3_0_3 fact3_3_7 (by rw [fact3Length]; decide)
+theorem fact3Join_10_16 : Memo.valid (kit.bits 3) 10 (win data3 10 6) = true :=
+  splitFact (i:=10) (n:=3) (m:=3) fact3_10_13 fact3_13_16 (by rw [fact3Length]; decide)
+theorem fact3Join_7_16 : Memo.valid (kit.bits 3) 7 (win data3 7 9) = true :=
+  splitFact (i:=7) (n:=3) (m:=6) fact3_7_10 fact3Join_10_16 (by rw [fact3Length]; decide)
+theorem fact3Join_0_16 : Memo.valid (kit.bits 3) 0 (win data3 0 16) = true :=
+  splitFact (i:=0) (n:=7) (m:=9) fact3Join_0_7 fact3Join_7_16 (by rw [fact3Length]; decide)
+theorem fact3Join_16_23 : Memo.valid (kit.bits 3) 16 (win data3 16 7) = true :=
+  splitFact (i:=16) (n:=4) (m:=3) fact3_16_20 fact3_20_23 (by rw [fact3Length]; decide)
+theorem fact3Join_26_32 : Memo.valid (kit.bits 3) 26 (win data3 26 6) = true :=
+  splitFact (i:=26) (n:=3) (m:=3) fact3_26_29 fact3_29_32 (by rw [fact3Length]; decide)
+theorem fact3Join_23_32 : Memo.valid (kit.bits 3) 23 (win data3 23 9) = true :=
+  splitFact (i:=23) (n:=3) (m:=6) fact3_23_26 fact3Join_26_32 (by rw [fact3Length]; decide)
+theorem fact3Join_16_32 : Memo.valid (kit.bits 3) 16 (win data3 16 16) = true :=
+  splitFact (i:=16) (n:=7) (m:=9) fact3Join_16_23 fact3Join_23_32 (by rw [fact3Length]; decide)
+theorem fact3Join_0_32 : Memo.valid (kit.bits 3) 0 (win data3 0 32) = true :=
+  splitFact (i:=0) (n:=16) (m:=16) fact3Join_0_16 fact3Join_16_32 (by rw [fact3Length]; decide)
+theorem fact3Join_32_39 : Memo.valid (kit.bits 3) 32 (win data3 32 7) = true :=
+  splitFact (i:=32) (n:=4) (m:=3) fact3_32_36 fact3_36_39 (by rw [fact3Length]; decide)
+theorem fact3Join_42_48 : Memo.valid (kit.bits 3) 42 (win data3 42 6) = true :=
+  splitFact (i:=42) (n:=3) (m:=3) fact3_42_45 fact3_45_48 (by rw [fact3Length]; decide)
+theorem fact3Join_39_48 : Memo.valid (kit.bits 3) 39 (win data3 39 9) = true :=
+  splitFact (i:=39) (n:=3) (m:=6) fact3_39_42 fact3Join_42_48 (by rw [fact3Length]; decide)
+theorem fact3Join_32_48 : Memo.valid (kit.bits 3) 32 (win data3 32 16) = true :=
+  splitFact (i:=32) (n:=7) (m:=9) fact3Join_32_39 fact3Join_39_48 (by rw [fact3Length]; decide)
+theorem fact3Join_51_57 : Memo.valid (kit.bits 3) 51 (win data3 51 6) = true :=
+  splitFact (i:=51) (n:=3) (m:=3) fact3_51_54 fact3_54_57 (by rw [fact3Length]; decide)
+theorem fact3Join_48_57 : Memo.valid (kit.bits 3) 48 (win data3 48 9) = true :=
+  splitFact (i:=48) (n:=3) (m:=6) fact3_48_51 fact3Join_51_57 (by rw [fact3Length]; decide)
+theorem fact3Join_61_68 : Memo.valid (kit.bits 3) 61 (win data3 61 7) = true :=
+  splitFact (i:=61) (n:=4) (m:=3) fact3_61_65 fact3_65_68 (by rw [fact3Length]; decide)
+theorem fact3Join_57_68 : Memo.valid (kit.bits 3) 57 (win data3 57 11) = true :=
+  splitFact (i:=57) (n:=4) (m:=7) fact3_57_61 fact3Join_61_68 (by rw [fact3Length]; decide)
+theorem fact3Join_48_68 : Memo.valid (kit.bits 3) 48 (win data3 48 20) = true :=
+  splitFact (i:=48) (n:=9) (m:=11) fact3Join_48_57 fact3Join_57_68 (by rw [fact3Length]; decide)
+theorem fact3Join_32_68 : Memo.valid (kit.bits 3) 32 (win data3 32 36) = true :=
+  splitFact (i:=32) (n:=16) (m:=20) fact3Join_32_48 fact3Join_48_68 (by rw [fact3Length]; decide)
+theorem fact3Join_0_68 : Memo.valid (kit.bits 3) 0 (win data3 0 68) = true :=
+  splitFact (i:=0) (n:=32) (m:=36) fact3Join_0_32 fact3Join_32_68 (by rw [fact3Length]; decide)
+theorem fact3Join_68_74 : Memo.valid (kit.bits 3) 68 (win data3 68 6) = true :=
+  splitFact (i:=68) (n:=3) (m:=3) fact3_68_71 fact3_71_74 (by rw [fact3Length]; decide)
+theorem fact3Join_77_85 : Memo.valid (kit.bits 3) 77 (win data3 77 8) = true :=
+  splitFact (i:=77) (n:=4) (m:=4) fact3_77_81 fact3_81_85 (by rw [fact3Length]; decide)
+theorem fact3Join_74_85 : Memo.valid (kit.bits 3) 74 (win data3 74 11) = true :=
+  splitFact (i:=74) (n:=3) (m:=8) fact3_74_77 fact3Join_77_85 (by rw [fact3Length]; decide)
+theorem fact3Join_68_85 : Memo.valid (kit.bits 3) 68 (win data3 68 17) = true :=
+  splitFact (i:=68) (n:=6) (m:=11) fact3Join_68_74 fact3Join_74_85 (by rw [fact3Length]; decide)
+theorem fact3Join_85_95 : Memo.valid (kit.bits 3) 85 (win data3 85 10) = true :=
+  splitFact (i:=85) (n:=3) (m:=7) fact3_85_88 fact3_88_95 (by rw [fact3Length]; decide)
+theorem fact3Join_99_106 : Memo.valid (kit.bits 3) 99 (win data3 99 7) = true :=
+  splitFact (i:=99) (n:=3) (m:=4) fact3_99_102 fact3_102_106 (by rw [fact3Length]; decide)
+theorem fact3Join_95_106 : Memo.valid (kit.bits 3) 95 (win data3 95 11) = true :=
+  splitFact (i:=95) (n:=4) (m:=7) fact3_95_99 fact3Join_99_106 (by rw [fact3Length]; decide)
+theorem fact3Join_85_106 : Memo.valid (kit.bits 3) 85 (win data3 85 21) = true :=
+  splitFact (i:=85) (n:=10) (m:=11) fact3Join_85_95 fact3Join_95_106 (by rw [fact3Length]; decide)
+theorem fact3Join_68_106 : Memo.valid (kit.bits 3) 68 (win data3 68 38) = true :=
+  splitFact (i:=68) (n:=17) (m:=21) fact3Join_68_85 fact3Join_85_106 (by rw [fact3Length]; decide)
+theorem fact3Join_106_117 : Memo.valid (kit.bits 3) 106 (win data3 106 11) = true :=
+  splitFact (i:=106) (n:=5) (m:=6) fact3_106_111 fact3_111_117 (by rw [fact3Length]; decide)
+theorem fact3Join_124_135 : Memo.valid (kit.bits 3) 124 (win data3 124 11) = true :=
+  splitFact (i:=124) (n:=4) (m:=7) fact3_124_128 fact3_128_135 (by rw [fact3Length]; decide)
+
+end EFL13M33Three.QuadNine.OddFour.Tables.Y2
+
+namespace EFL13M33Three.QuadNine.OddFour.Tables.Y2
+open Finset LL NineRows OddThree.OrbitRows
+set_option maxHeartbeats 9600000
+set_option maxRecDepth 16384
+
+theorem fact3Join_117_135 : Memo.valid (kit.bits 3) 117 (win data3 117 18) = true :=
+  splitFact (i:=117) (n:=7) (m:=11) fact3_117_124 fact3Join_124_135 (by rw [fact3Length]; decide)
+theorem fact3Join_106_135 : Memo.valid (kit.bits 3) 106 (win data3 106 29) = true :=
+  splitFact (i:=106) (n:=11) (m:=18) fact3Join_106_117 fact3Join_117_135 (by rw [fact3Length]; decide)
+theorem fact3Join_138_150 : Memo.valid (kit.bits 3) 138 (win data3 138 12) = true :=
+  splitFact (i:=138) (n:=8) (m:=4) fact3_138_146 fact3_146_150 (by rw [fact3Length]; decide)
+theorem fact3Join_135_150 : Memo.valid (kit.bits 3) 135 (win data3 135 15) = true :=
+  splitFact (i:=135) (n:=3) (m:=12) fact3_135_138 fact3Join_138_150 (by rw [fact3Length]; decide)
+theorem fact3Join_153_159 : Memo.valid (kit.bits 3) 153 (win data3 153 6) = true :=
+  splitFact (i:=153) (n:=3) (m:=3) fact3_153_156 fact3_156_159 (by rw [fact3Length]; decide)
+theorem fact3Join_150_159 : Memo.valid (kit.bits 3) 150 (win data3 150 9) = true :=
+  splitFact (i:=150) (n:=3) (m:=6) fact3_150_153 fact3Join_153_159 (by rw [fact3Length]; decide)
+theorem fact3Join_135_159 : Memo.valid (kit.bits 3) 135 (win data3 135 24) = true :=
+  splitFact (i:=135) (n:=15) (m:=9) fact3Join_135_150 fact3Join_150_159 (by rw [fact3Length]; decide)
+theorem fact3Join_106_159 : Memo.valid (kit.bits 3) 106 (win data3 106 53) = true :=
+  splitFact (i:=106) (n:=29) (m:=24) fact3Join_106_135 fact3Join_135_159 (by rw [fact3Length]; decide)
+theorem fact3Join_68_159 : Memo.valid (kit.bits 3) 68 (win data3 68 91) = true :=
+  splitFact (i:=68) (n:=38) (m:=53) fact3Join_68_106 fact3Join_106_159 (by rw [fact3Length]; decide)
+theorem fact3Join_0_159 : Memo.valid (kit.bits 3) 0 (win data3 0 159) = true :=
+  splitFact (i:=0) (n:=68) (m:=91) fact3Join_0_68 fact3Join_68_159 (by rw [fact3Length]; decide)
+theorem fact3Join_159_167 : Memo.valid (kit.bits 3) 159 (win data3 159 8) = true :=
+  splitFact (i:=159) (n:=3) (m:=5) fact3_159_162 fact3_162_167 (by rw [fact3Length]; decide)
+theorem fact3Join_170_181 : Memo.valid (kit.bits 3) 170 (win data3 170 11) = true :=
+  splitFact (i:=170) (n:=5) (m:=6) fact3_170_175 fact3_175_181 (by rw [fact3Length]; decide)
+theorem fact3Join_167_181 : Memo.valid (kit.bits 3) 167 (win data3 167 14) = true :=
+  splitFact (i:=167) (n:=3) (m:=11) fact3_167_170 fact3Join_170_181 (by rw [fact3Length]; decide)
+theorem fact3Join_159_181 : Memo.valid (kit.bits 3) 159 (win data3 159 22) = true :=
+  splitFact (i:=159) (n:=8) (m:=14) fact3Join_159_167 fact3Join_167_181 (by rw [fact3Length]; decide)
+theorem fact3Join_181_188 : Memo.valid (kit.bits 3) 181 (win data3 181 7) = true :=
+  splitFact (i:=181) (n:=3) (m:=4) fact3_181_184 fact3_184_188 (by rw [fact3Length]; decide)
+theorem fact3Join_192_201 : Memo.valid (kit.bits 3) 192 (win data3 192 9) = true :=
+  splitFact (i:=192) (n:=3) (m:=6) fact3_192_195 fact3_195_201 (by rw [fact3Length]; decide)
+theorem fact3Join_188_201 : Memo.valid (kit.bits 3) 188 (win data3 188 13) = true :=
+  splitFact (i:=188) (n:=4) (m:=9) fact3_188_192 fact3Join_192_201 (by rw [fact3Length]; decide)
+theorem fact3Join_181_201 : Memo.valid (kit.bits 3) 181 (win data3 181 20) = true :=
+  splitFact (i:=181) (n:=7) (m:=13) fact3Join_181_188 fact3Join_188_201 (by rw [fact3Length]; decide)
+theorem fact3Join_159_201 : Memo.valid (kit.bits 3) 159 (win data3 159 42) = true :=
+  splitFact (i:=159) (n:=22) (m:=20) fact3Join_159_181 fact3Join_181_201 (by rw [fact3Length]; decide)
+theorem fact3Join_201_209 : Memo.valid (kit.bits 3) 201 (win data3 201 8) = true :=
+  splitFact (i:=201) (n:=5) (m:=3) fact3_201_206 fact3_206_209 (by rw [fact3Length]; decide)
+theorem fact3Join_216_225 : Memo.valid (kit.bits 3) 216 (win data3 216 9) = true :=
+  splitFact (i:=216) (n:=5) (m:=4) fact3_216_221 fact3_221_225 (by rw [fact3Length]; decide)
+theorem fact3Join_209_225 : Memo.valid (kit.bits 3) 209 (win data3 209 16) = true :=
+  splitFact (i:=209) (n:=7) (m:=9) fact3_209_216 fact3Join_216_225 (by rw [fact3Length]; decide)
+theorem fact3Join_201_225 : Memo.valid (kit.bits 3) 201 (win data3 201 24) = true :=
+  splitFact (i:=201) (n:=8) (m:=16) fact3Join_201_209 fact3Join_209_225 (by rw [fact3Length]; decide)
+theorem fact3Join_234_247 : Memo.valid (kit.bits 3) 234 (win data3 234 13) = true :=
+  splitFact (i:=234) (n:=7) (m:=6) fact3_234_241 fact3_241_247 (by rw [fact3Length]; decide)
+theorem fact3Join_225_247 : Memo.valid (kit.bits 3) 225 (win data3 225 22) = true :=
+  splitFact (i:=225) (n:=9) (m:=13) fact3_225_234 fact3Join_234_247 (by rw [fact3Length]; decide)
+theorem fact3Join_253_263 : Memo.valid (kit.bits 3) 253 (win data3 253 10) = true :=
+  splitFact (i:=253) (n:=5) (m:=5) fact3_253_258 fact3_258_263 (by rw [fact3Length]; decide)
+theorem fact3Join_247_263 : Memo.valid (kit.bits 3) 247 (win data3 247 16) = true :=
+  splitFact (i:=247) (n:=6) (m:=10) fact3_247_253 fact3Join_253_263 (by rw [fact3Length]; decide)
+theorem fact3Join_225_263 : Memo.valid (kit.bits 3) 225 (win data3 225 38) = true :=
+  splitFact (i:=225) (n:=22) (m:=16) fact3Join_225_247 fact3Join_247_263 (by rw [fact3Length]; decide)
+theorem fact3Join_201_263 : Memo.valid (kit.bits 3) 201 (win data3 201 62) = true :=
+  splitFact (i:=201) (n:=24) (m:=38) fact3Join_201_225 fact3Join_225_263 (by rw [fact3Length]; decide)
+theorem fact3Join_159_263 : Memo.valid (kit.bits 3) 159 (win data3 159 104) = true :=
+  splitFact (i:=159) (n:=42) (m:=62) fact3Join_159_201 fact3Join_201_263 (by rw [fact3Length]; decide)
+theorem fact3Join_263_275 : Memo.valid (kit.bits 3) 263 (win data3 263 12) = true :=
+  splitFact (i:=263) (n:=6) (m:=6) fact3_263_269 fact3_269_275 (by rw [fact3Length]; decide)
+theorem fact3Join_281_309 : Memo.valid (kit.bits 3) 281 (win data3 281 28) = true :=
+  splitFact (i:=281) (n:=15) (m:=13) fact3_281_296 fact3_296_309 (by rw [fact3Length]; decide)
+
+end EFL13M33Three.QuadNine.OddFour.Tables.Y2
+
+namespace EFL13M33Three.QuadNine.OddFour.Tables.Y2
+open Finset LL NineRows OddThree.OrbitRows
+set_option maxHeartbeats 9600000
+set_option maxRecDepth 16384
+
+theorem fact3Join_275_309 : Memo.valid (kit.bits 3) 275 (win data3 275 34) = true :=
+  splitFact (i:=275) (n:=6) (m:=28) fact3_275_281 fact3Join_281_309 (by rw [fact3Length]; decide)
+theorem fact3Join_263_309 : Memo.valid (kit.bits 3) 263 (win data3 263 46) = true :=
+  splitFact (i:=263) (n:=12) (m:=34) fact3Join_263_275 fact3Join_275_309 (by rw [fact3Length]; decide)
+theorem fact3Join_309_344 : Memo.valid (kit.bits 3) 309 (win data3 309 35) = true :=
+  splitFact (i:=309) (n:=29) (m:=6) fact3_309_338 fact3_338_344 (by rw [fact3Length]; decide)
+theorem fact3Join_350_364 : Memo.valid (kit.bits 3) 350 (win data3 350 14) = true :=
+  splitFact (i:=350) (n:=4) (m:=10) fact3_350_354 fact3_354_364 (by rw [fact3Length]; decide)
+theorem fact3Join_344_364 : Memo.valid (kit.bits 3) 344 (win data3 344 20) = true :=
+  splitFact (i:=344) (n:=6) (m:=14) fact3_344_350 fact3Join_350_364 (by rw [fact3Length]; decide)
+theorem fact3Join_309_364 : Memo.valid (kit.bits 3) 309 (win data3 309 55) = true :=
+  splitFact (i:=309) (n:=35) (m:=20) fact3Join_309_344 fact3Join_344_364 (by rw [fact3Length]; decide)
+theorem fact3Join_263_364 : Memo.valid (kit.bits 3) 263 (win data3 263 101) = true :=
+  splitFact (i:=263) (n:=46) (m:=55) fact3Join_263_309 fact3Join_309_364 (by rw [fact3Length]; decide)
+theorem fact3Join_364_377 : Memo.valid (kit.bits 3) 364 (win data3 364 13) = true :=
+  splitFact (i:=364) (n:=4) (m:=9) fact3_364_368 fact3_368_377 (by rw [fact3Length]; decide)
+theorem fact3Join_383_431 : Memo.valid (kit.bits 3) 383 (win data3 383 48) = true :=
+  splitFact (i:=383) (n:=23) (m:=25) fact3_383_406 fact3_406_431 (by rw [fact3Length]; decide)
+theorem fact3Join_377_431 : Memo.valid (kit.bits 3) 377 (win data3 377 54) = true :=
+  splitFact (i:=377) (n:=6) (m:=48) fact3_377_383 fact3Join_383_431 (by rw [fact3Length]; decide)
+theorem fact3Join_364_431 : Memo.valid (kit.bits 3) 364 (win data3 364 67) = true :=
+  splitFact (i:=364) (n:=13) (m:=54) fact3Join_364_377 fact3Join_377_431 (by rw [fact3Length]; decide)
+theorem fact3Join_528_605 : Memo.valid (kit.bits 3) 528 (win data3 528 77) = true :=
+  splitFact (i:=528) (n:=26) (m:=51) fact3_528_554 fact3_554_605 (by rw [fact3Length]; decide)
+theorem fact3Join_431_605 : Memo.valid (kit.bits 3) 431 (win data3 431 174) = true :=
+  splitFact (i:=431) (n:=97) (m:=77) fact3_431_528 fact3Join_528_605 (by rw [fact3Length]; decide)
+theorem fact3Join_673_729 : Memo.valid (kit.bits 3) 673 (win data3 673 56) = true :=
+  splitFact (i:=673) (n:=50) (m:=6) fact3_673_723 fact3_723_729 (by rw [fact3Length]; decide)
+theorem fact3Join_605_729 : Memo.valid (kit.bits 3) 605 (win data3 605 124) = true :=
+  splitFact (i:=605) (n:=68) (m:=56) fact3_605_673 fact3Join_673_729 (by rw [fact3Length]; decide)
+theorem fact3Join_431_729 : Memo.valid (kit.bits 3) 431 (win data3 431 298) = true :=
+  splitFact (i:=431) (n:=174) (m:=124) fact3Join_431_605 fact3Join_605_729 (by rw [fact3Length]; decide)
+theorem fact3Join_364_729 : Memo.valid (kit.bits 3) 364 (win data3 364 365) = true :=
+  splitFact (i:=364) (n:=67) (m:=298) fact3Join_364_431 fact3Join_431_729 (by rw [fact3Length]; decide)
+theorem fact3Join_263_729 : Memo.valid (kit.bits 3) 263 (win data3 263 466) = true :=
+  splitFact (i:=263) (n:=101) (m:=365) fact3Join_263_364 fact3Join_364_729 (by rw [fact3Length]; decide)
+theorem fact3Join_159_729 : Memo.valid (kit.bits 3) 159 (win data3 159 570) = true :=
+  splitFact (i:=159) (n:=104) (m:=466) fact3Join_159_263 fact3Join_263_729 (by rw [fact3Length]; decide)
+theorem fact3Join_0_729 : Memo.valid (kit.bits 3) 0 (win data3 0 729) = true :=
+  splitFact (i:=0) (n:=159) (m:=570) fact3Join_0_159 fact3Join_159_729 (by rw [fact3Length]; decide)
+theorem fact3 : Memo.valid (kit.bits 3) 0 data3 = true :=
+  endFact fact3Length fact3Join_0_729
+
+end EFL13M33Three.QuadNine.OddFour.Tables.Y2
+
+namespace EFL13M33Three.QuadNine.OddFour.Tables.Y2
+open Finset LL NineRows OddThree.OrbitRows
+set_option maxHeartbeats 9600000
+set_option maxRecDepth 16384
+
+theorem allFacts : Facts kit data := facts kit fact0 fact1 fact2 fact3
+
+end EFL13M33Three.QuadNine.OddFour.Tables.Y2
+
+namespace EFL13M33Three.QuadNine.OddFour.Tables.Y2
+open Finset LL NineRows OddThree.OrbitRows
+set_option maxHeartbeats 9600000
+set_option maxRecDepth 16384
+
+namespace EflAux0292
+def unroll9 : Nat → Nat → List Nat
+  | 0, _ => []
+  | n+1, z => (z % 65536) :: unroll9 n (z >>> 16)
+
+def unbox9 : Nat → Nat → List (List Nat)
+  | 0, _ => []
+  | n+1, z =>
+    let h := z % 65536
+    unroll9 h (z >>> 16) :: unbox9 n (z >>> (16 * (h+1)))
+
+end EflAux0292
+open EflAux0292 (unroll9 unbox9)
+def p43_0 : List (List ℕ) := unbox9 9 0x1070001006b0001002e000100610001004c0001009b000100aa00010024000100150001
+def p43_1 : List (List ℕ) := unbox9 10 0xa10001000e000100d0000100990001009e000100c2000100230001009d000100170001005f0001
+def p43_2 : List (List ℕ) := unbox9 11 0xa300010015000100520001001200010054000100c2000100380001001d000100340001005d0001003a0001
+def p43_3 : List (List ℕ) := unbox9 11 0xbf0001002a0001000d0001001000010098000101680001002d0001000a000100c300010060000100550001
+def p43_4 : List (List ℕ) := unbox9 12 0x245000100f10001002d000100ed0001027100010105000100240001000e0001009b0001005f000100dc0001003d0001
+def pack43 : List (List (List ℕ)) := [p43_0, p43_1, p43_2, p43_3, p43_4]
+theorem length43 : pack43.length = reps4.length := by decide +kernel
+
+end EFL13M33Three.QuadNine.OddFour.Tables.Y2
+
+namespace EFL13M33Three.QuadNine.OddFour.Tables.Y2
+open EflAux0292 (unbox9)
+open Finset LL NineRows OddThree.OrbitRows
+set_option maxHeartbeats 9600000
+set_option maxRecDepth 16384
+
+def p42_0 : List (List ℕ) := unbox9 10 0x6b001c0002002400150002006f0027001f0003004c00570002005d0046000200b6007200020069006f0002005700270002006b00240002004600160002
+def p42_1 : List (List ℕ) := unbox9 10 0x16300170002015f0018000200110043000200a70097000200230048000200180099000200110003000200aa0042000200f4004300230003001b00030002
+def p42_2 : List (List ℕ) := unbox9 13 0x13a011100020034001d000200120038000200340012000200060038001a00030112004900020054005200020065001d00020044001a000200090012000200490034001a0003001d000600020015005800090003
+def p42_3 : List (List ℕ) := unbox9 11 0xcc002a00020183002d000200bf00dd00020168017800020041002a00020040000a0002008a01550002000f001e00020040001e0002002c00490002000a00100002
+def p42_4 : List (List ℕ) := unbox9 12 0x240271000201530211002b0003009b003d0002007c002d000c0003016e014d00020122010200e7000301250114000201590043000200fc01050122000300a00136005f0003015301160002006b00240002
+def pack42 : List (List (List ℕ)) := [p42_0, p42_1, p42_2, p42_3, p42_4]
+theorem length42 : pack42.length = reps4.length := by decide +kernel
+
+end EFL13M33Three.QuadNine.OddFour.Tables.Y2
+
+namespace EFL13M33Three.QuadNine.OddFour.Tables.Y2
+open EflAux0292 (unbox9)
+open Finset LL NineRows OddThree.OrbitRows
+set_option maxHeartbeats 9600000
+set_option maxRecDepth 16384
+
+def p41_0 : List (List ℕ) := unbox9 7 0x154001f0015000301540046004c001500040154004c001c000300460175001f001c002d00150006007a017f0057006300040015017b005d00030070002d005d0003
+def p41_1 : List (List ℕ) := unbox9 6 0x15f0049001700110004015f00230003003400170005016701710048000300040049017c0099000300040018017100480011000600050099005f001b0003
+def p41_2 : List (List ℕ) := unbox9 6 0x15300150012000301530009003d0038001500050168015f001d00030032015f0006001a001500050038015f00120003001d003800340003
+def p41_3 : List (List ℕ) := unbox9 7 0x1550040002c001000040155004100a60040002c000501560152001e0010000f0005002c01780060001e000f00050152002c0178008800100005004000600178004900040162002d000f0003
+def p41_4 : List (List ℕ) := unbox9 7 0x15301140105009b000e00050024016e0116006b0004016e015900430003000e016e0116002400040153010501a0015900240005002b01a2002d00030116017b006b0122000c0005
+def pack41 : List (List (List ℕ)) := [p41_0, p41_1, p41_2, p41_3, p41_4]
+theorem length41 : pack41.length = reps4.length := by decide +kernel
+
+end EFL13M33Three.QuadNine.OddFour.Tables.Y2
+
+namespace EFL13M33Three.QuadNine.OddFour.Tables.Y2
+open EflAux0292 (unbox9)
+open Finset LL NineRows OddThree.OrbitRows
+set_option maxHeartbeats 9600000
+set_option maxRecDepth 16384
+
+def p33_0 : List (List ℕ) := unbox9 30 0xc600d70002016c00630002009b00b40002004c0000000200f100fd00020125006e0002010c017a0002010700460002015200a2000200e000a80002017000570002002500230002001c002d000200c100970002002c002300020015002400020003003d0002006b001f0002006500470002006900270002004700030002004d003d00020031000900020016005d00020025002e0002004d002f0002008a000a0002004c002f0002000300180002001200080002
+def p33_1 : List (List ℕ) := unbox9 22 0x270056000200d700b50002022a00c000020000008f000200e000a8000200dc009c0002017000b700020111015f0002002300280002009f00390002007a00140002003d00360002000e001500020003000f00020035000b0002000f001e0002001a00010002001c00030002002f001e0002001500240002006900270002000300180002
+def p33_2 : List (List ℕ) := unbox9 31 0x180060000200f10090000201680128000200cc00c20002011900d5000200c300960002000f0135000200fb000700020099003500020023001100020054005f0002000e0017000200170007000200a1004d0002000f007e0002003800070002007a006400280003002b006400020065009e00020034004400020075001800020044005f000200030011000200aa00380002000f00180002007300340002008a007a0002000600280002001100430002002a00180002000300180002
+def p33_3 : List (List ℕ) := unbox9 32 0x113010d000200cd009b000200e700af000200a7006b000201020048000200ce013c000200cd0014000200cf00150002009e006700020023001100020097000b0002007a00140002001d0058000200600036001500030054005f00020093004000020058001200020034000b0002001d00060002001b005000020011000b00020043006000120003000e001500020036002700020044009700020075001800020003001100020035000b00020015000c0002001200090002003d003a0002000300180002
+def p33_4 : List (List ℕ) := unbox9 36 0xfa001a000200a70043000200070016000202a1003800020196021000020111015f0002017000570002000d007c000200fb00860002002300540002000b0022000200fb0007000200e1010b000200230028000201540065000202b500570002002d00280002007d000c00020016000d0002004200290002004402b500020006003900020056005100020056000600020035001b00230003001b0038004400030017000c00020034000b000200170007000200e0004200020038000700020065009e00020090003500020035000b0002002c00230002004d00290002
+def p33_5 : List (List ℕ) := unbox9 35 0x18006000020048002d000200f000100002015f0098000200cc0016000200ce013c0002001a000a000200880007000200c300cc0002011900d5000201d500c4000200a900c30002017000b700020055001e00020049000d0002001b0010000200a000c30002000a001000020057005e00100003001b0098000200a9002d001b000300a6006000020034000a000200c30096000200d500a20002009800880002008201550002002d0019000d0003001900020002002c006300020111015f00020016000d0002000f007e0002000f00180002001a00480002
+def p33_6 : List (List ℕ) := unbox9 31 0x9800a30002016801280002002b00a3000200f000100002012900540002015200a20002002b002c000200800040000e0003009c00ba00020124002b000200d800020002010300880002002a0125000200480080000200e000a8000200a900a6000200cd000c00020011000a0002007c00600002000b0010000200540003000200a20099000200c300cd000200dd0056000200cc00c20002002c004900020102004800020054000200020103008a00020040001e000200dc009c0002
+def p33_7 : List (List ℕ) := unbox9 31 0x16c0063000200e700af0002010f00520002002d003d000200f400490002002e001f00020111003d002e0003015e006f0002002500460002003200430002003a002d0002017f00930002007c004e0002009b005f0002001c007c0002016e00a80002005d00460002005f002e0002001c002300020107004600020017006f00020025006f000200880016000202a1003800020017000c00020027005000020049001400020017002b00020024002b0002001500240002006900270002
+def p33_8 : List (List ℕ) := unbox9 35 0x178005f0002010c017b000200fd01170002002f0024000200090129000200f100fd00020125006e0002017400510002002f00870002010c0057000201580074000200a7006b0002009a00370002010f005200020029002d000200f40079000200020046000200fd005d000200550002000200090045000200510026000200260037000200f400490002002600450002015e006f00020116007e000200e000a80002000e0002000202b500570002000900430002008a007a0002000c00470002000c002f00020024002b0002007400470002
+def p33_9 : List (List ℕ) := unbox9 33 0x2f00900002013300c20002013501700002009700c1000200f10090000200e7009800020000001a00020031001a0002009300bc0002009b00b40002003000080002001f002e00020015009700020152002b0002004c00000002001c00d900020066002b0002001600090002010000150002001a00aa002e000300e700af000200ae0097000200a2004e00020030002300120003001c002300020038003300020014001f0002010c017b00020038002f00020012002f0002000e001f00020039004700150003000900310002
+def p33_10 : List (List ℕ) := unbox9 31 0x2d200fa000202d8022a000202d301b5000202d7025d0002025e025a000200b900ce0002000101010002015001af0002000c00070002009400b80002019500f70002022a00c0000200fb00f600490003000d00de0002016d00b6000200890048000100030161009a00020001003f0002017900d100020178005f0002016c0063000200f7017a00c000030179008900020000000c0002009700c1000200070010000200cd009b0002000600110002003c000c00020007004b0002009a00600002
+def p33_11 : List (List ℕ) := unbox9 36 0x10d015d00020113010d000200be0092000200fa001a0002021c019c0002021f00000002001400c600a8000300b10162000200c9009c00020092002e001a00030020002f000201820005000200c600d70002002700560002015d00d70002015c00ea0002015c0074004a00030018004a000200c9000700270003000701a2005e000300d700b5000200e400ac0002016a000000020035000d00020019005f0002001b00000002003d006a001a00030060001400020007004b00020043000f00020041000d0002003600270002001a00480002000f00140002006900270002005700260002
+def pack33 : List (List (List ℕ)) := [p33_0, p33_1, p33_2, p33_3, p33_4, p33_5, p33_6, p33_7, p33_8, p33_9, p33_10, p33_11]
+theorem length33 : pack33.length = reps3.length := by decide +kernel
+
+end EFL13M33Three.QuadNine.OddFour.Tables.Y2
+
+namespace EFL13M33Three.QuadNine.OddFour.Tables.Y2
+open EflAux0292 (unbox9)
+open Finset LL NineRows OddThree.OrbitRows
+set_option maxHeartbeats 9600000
+set_option maxRecDepth 16384
+
+def p32_0 : List (List ℕ) := unbox9 38 0x1700162006c0012004c00230006015e0016001500ed0027000502d0001c002e003d000402d00016002e001f001c000500120037003b000a00160005002c00ac002900530023000200060055000a0015003a000200050003001c0008000000310012000601700015003a001c00030005017400f700a4003000030005017000250009000200000005017a002d003d006b0012000501a200a6002d003d006b00120006017a00f100a8004c001200250006017e0023003a002700120005017b00630069002e0009000501a100ac00370009003d00180006017001000018004600a200150006000001a1001c00550018000501a2006900020023001600050023007e004d0008002e00180006017e0053000900370012000501a10071005d0047002900230006017b003700270009003d001800060170000000290027001200050031001c00630069000900050037001500460025001f0005017f0015002d003b003a0002000600230015001c002500030005001c0002002c001500180005017e001f0026002d00590015000600230008002c001800020005005f001f002c002f00080005017100310029000a0037001600060053017f0025002f0016000500310023003a002700120005017b009b0015005d001200050171011d001f0018002900030006
+def p32_1 : List (List ℕ) := unbox9 34 0x229005f010001170000000501a00164001c0035000401a5001500270049002300320006001e007d0018000f00070005001400110025000b00030005017900ef002b0059004d0005002500a400350010000700050023000300a80024002a001000060000009100c00059002a001c0006000100360046002a0025000500360007002f0039003a000500140025001e0027000700050035004d0023003a000300250006000000a00014003000030005003500280023004d00300005001400ce0041001a003600070006002a0032000e00350036000500180036000c0003000100000006000000500024003d00180005001c0003000c0018001500050000001e0032002300040001000b000f001c00110005001100490018002f00230005001400100025001e000b000c0006000e0014002f002800040035001c0025001e000b000e0006003c002f000b001e0032000100060003003500150027000e0005003c00910024004100230005000b0028003900150004002500a00032000b001400300006001400a4002a0035001000070006000f000b0025002b002400100006001a004b0047001e00360005
+def p32_2 : List (List ℕ) := unbox9 43 0x1b0050001700440043005f0006000600ab00b600170054005f0006000700b600170054005f0005009d002b0038001b005000280006017a00fb009700600007005f000601a50050002800cf0064000501760042000700a30017004d0006001b017e003800860007004d000601a50007002a000300860011000601790018009d009900590005017700350043005000580017000600c3000700430011005f000501ac0018002800230048000501760169012e000e00e5000501a1000600180096009c0011000601ac0169012500e5004000050177015300350115008a002b000601760006005f00180058000500170101006400490048000700060038002b002a00430042006000060007000600590038002b001100060011015300350115008a000500230063000f0003004d000501a1002800180097005f000f0006017a00340050000300110005017a0043005800170004002300600101006400490007000601a10006009d00280007000500a000110043004d0004001800f40028003800110005015600030090001b003500050177003900170060005400050179000e0028002a0043006000060011000e001a0050004d00050177001b0042000300110005017900ef002b0059004d000500480034000e001a002b004400060050000e00540042005f0005017a000f00420038002800050177007e00640017005f00050038002b001b00480049001100060039000f002b001b002800050007005f0018005800030005
+def p32_3 : List (List ℕ) := unbox9 35 0x2dc00aa00090052001200050164003d0038006f00270005005f00440014003a000b000501640111001d005f0036000501650015016200cd0034000501650035004300030014003a000b0007015f000300120046000900050032016700a300580009001500060165000e0012010c0046004400090007015f0025001b0012001800050167003c000e001200380044000600060043003a0058002500140006015f0036000e0032001400050006011a00140041003c0005000b001b0012004900340005015f003c000c0011003d003200230007016700480025000e000c0005004100750052000c000600120006016400d000500044001d00050043016500a30058000900170006001400110025000b00030005009e00350012000b002500110006018d00650018000c00150005016400320025003800110005004800580018004b0023000b0006018d011a00970041001700050011005800180025000b00050038003c004b00230018000300060009000c00410036001100120006016f013500a100400025001d0006016f000c0042001a001b00170006000b003c00a300580015000501640014001a00360012001100060050000e00540042005f00050003003500150027000e0005
+def p32_4 : List (List ℕ) := unbox9 37 0x9100e4010a015e00540005021001a9005400170007000500a000fb00390225004400450006015401710035002c003800060006015e00390225000b000401960100012c003900440005017b00340029001a00220005017100fa0035000c000d0005017b0234005700540029000c000601ad015f00e400fb009f00340006002d000c010b0038002800050166003500220054005100050154002800570016004d000a0006015e0028004d005000040154004300d500070034000501700055000b004d000a000501700034000d0044004d000501ad015401ac002200290005000b004500430022001a00050155012d0043000b001a0042001b0007017c001600500045000a0028000d0007017b0043000c00070004015400e10055004200060005015f0224009100390045000501710043004d00440029000500290155005600170038000b0006017c00450035000b00290005022502c5005400430028000d0006004c0035000c00280004017d00340050000a00280005015f004c000b001a00420005000b000702c400860006000501a9002d003800220007000502200017009f0045002300060006000a012d0043001a0042001b0006015e00340038001a004400050155004300d5000700340005
+def p32_5 : List (List ℕ) := unbox9 39 0x15500a20107001e004300100006015600ab00ce002d001b000500180211000d0019000a000501550170011900ce009800cb0006001601a200ab01340098002a00960007015f000a01a201340098002a0096000701ac0113015600dd00cb009f00160007015e017000ce001e009800cb0006021800490089002d0019000501550048002a001e00020088000601a4001b009f0010006200350006017c0096000f01620035000d000601660162017f00630035001600060155003500d5000a0004017000c600d100340057002a000d0007002a002c01620010001b000501a00096000f009d01620040000601550016009f002d002a000a000600490098002c002d002a000d00060170001000ab015600070022000601700211000d0019000a0005001600980018006300220005000d0018001e000200040155002d016200a900180010001b000700100007000a015e0060000d000601ab002d0048009000220005017d00180010001e000200050155017c00c501180010001a00430007001b015600c301c80040000501a2001b002a00d500480005017d002a011301cd001b0042000d00070234001e000200880060000501a20034001b001e00cb000501a30098002d0043001000050218003500190048001e00400006015e022f002a004200570005005e01700002001b0016000f000600890040009f002d002a000a0006001e007d0018000f00070005
+def p32_6 : List (List ℕ) := unbox9 40 0x1530011002b00410040000500100003016900c2009c002d0006015200c30138000f004900540006000d01520154010200c20005016900f10041000a000400a901520154010200c200030006017e019200ee001f002a001e00060178000301690099009c00050178000b019200ee002a001e000601530179000c0010001e000200060152017e00f10043000a0005017f002d0049002b001e0005000e017900f50010001e00050152001100ba0043002b0002000300070168017a0049002b004000050162017f00d0000c000d0005005601ab00480011002b00a300060178002a009d00f0000e0056000601820002015f00ef0055000d00060049011400f50003000f000d000600a300f50010001e00020005001001a0015e00d0000c000d0006018200cc00a300430003000501780040000d00dc000b000a000600a7000c015e00610060000d000601a90011002d008b009800020006017a00ef00540080000d00050042000b000e0049001e00050179004800f50003000d0005017e007e002b002a000d00050214000f00ba00410010001f00060152001e013900020056000500f1019200ee001f002a001e0006004101a000ba002c002b000b000600a600d900a20178015200990006017801530138000f00d000dd0006023801a10040010600890005017f00cc008a000c009800020006001000c300400043000d0005000c0040000d00dc000a0005
+def p32_7 : List (List ℕ) := unbox9 43 0x16e001500ce0116004b0005019e001c002d004b002e002700060164000e00500070002e001600060023016c0164010f001f000501070177010d00870032001f00060171010d01050072002d0015000602260164010f001f007200320006016c00aa00d600380032001f000601af0113005f002b002400380006017f001f002d002c000e000c000602220025002300170016000e000c0007015401a500fc00160035000c0006016e01af007200490025000501770035011600270023003a00060105000c0027017b00430057000601a8000c001500ed007c0027000601a00164001c00350004016401710057000e002e0005015e017501160027003a0005004b01050050003d001c0005015e0016001500ed0027000501540024003d0052000e000c0006016e00f4000c004b0078001f003d000702d0001c002e003d0004016e001c0035002c005f002400060175004b0014002b00230005015e002c005000380014000c000601a5001c00dc0050002e00140016000701a5001500270049002300320006001f003a00140043000402d00016002e001f001c0005004300490038002e00160005015400f401050072002d0015000601750057004e000e002e0005016e01a00035005f0016002400060023002d00430049002700050164003d0038006f002700050175002e002400380004001701a00049002b001f00050154002e002d0050002b0005016402220050006500320017000601a5001f002d0035002c000c0006002b00490038002e00160005
+def p32_8 : List (List ℕ) := unbox9 37 0x2dc00aa00090052001200050162002d0043005000460005015300d9004700450004019300aa00260051005300050153000200a8001200510047000601a201590098002f0050000501740159009a00fc006f00450006015a017e01370045010c00260006002f017b00f5000b004700320006015300f400a0010c00550005015a01ae005000370002001200060221015a000c005500020005017400a700550043000b000501ae007c000b00500037000501580177004600290074003d0006015901a000be003d0043002f000601780024003d00370002001200060159000e00260033005100120006017400f1004700290026003d00060026003700460024002b0005015a002600f40043000e0005017500870009010c002d00240006003300f40051000e003d0005015300a0000c0033003200450006001201a000ff00be002f00050002006b002f003200460005019a006f002d00370004017e00370033000e00460005017b0061002f0009000e0055000601620045000e000900260005015a00a2010d00020024004b00060033004500550024004b000501740049002b00020050000501580024004b00370012004500060086002f0043000c00040153017500020106002600090006017a002d003d006b00120005
+def p32_9 : List (List ℕ) := unbox9 40 0x159001f002b00bc0012001c002f00070230002b009a001500160005023000bc00d700090038000501a30158002e010d001f00300006017f000901520017003b00050162001c003300170014000501780097000e0152016f00050231017000b400d9009100050220001a00c2010000af011d00120007017f0113015200bc009000b400cb001a00080170015e016a00dd00590017000602dc002f009a00b400120005028d001a000800cc0000001c0006004e015200bc00b4001a00050152003800000015000e000500a20224003b001c002300050158011300470012001a001500310007019901700093001f001c00050152002b00000031000e001f000601ae00b400d9009100170005015800970038002f0004017800b4004e00f10052001c0006017000c2002f0014000401ae009700aa000e0038000501ae004600b40015001a0005015200520047002b00bc002f00060178002f009100140030000501700162006c0012004c00230006017f0015005200470009002b00bc0007007a000800ea0023004700120006001200460038002e001600050230010001140117009100140006015800120030002e000e001c0006015901a3009300b4001a00050171001500b400230046001c00060178009100390015002f000501700097000e016f00c200050152004c0023002f000402dc00aa000900520012000502d00016002e001f001c0005
+def p32_10 : List (List ℕ) := unbox9 41 0x151003d0197011a001d0001000602d2012201500227010000c10006019401430151000c009a00c00006023a025f00b9022a013b001c00060150016c025400f6010101790006022b000d015100de0011001c000602d7024901780101011b0089004a00070197000c00110226003d0005017b0006014201430194010100fa00070196025e00950101003f0178004a00070180022b00fb00f7004b000600010007016d00fb005e0074000100060006016c00fb0101025301790005015000b600fa0001000700000006015100b60194000d00070005003c01960150011600100000000602d800010000000d000c0005016001c3000c006000b90005015100b9025a0062012d0010001d00070151003d0101025300df000501610177000c00ce012c00fa00490007017b0194003d005f000d000700060160000100c1001000f7004800070007015000f60178001c0007003d0006017900110007004b000600050197023a00fb005e00480074000600070229005f01000117000000050150022b00f7004b00060005016c00c1000d004a003d00050161029c02490178003f004a000601780122011700b500f7000d000602d2013a01510142005f00050177005e00de00010007000500b702d2015000f70007000502d200c00000000700060005016c01770122004b000c001d0006016d000d0178003c004900050227000c00f7016d00b80005017a012200b500f70060000d000601a200000194009a0116004b0006010000cd0177000c00ce012c00fa005f0008
+def p32_11 : List (List ℕ) := unbox9 38 0x16501580018002f000f001b0006015c00200233011e00c700ac000600000180015f00ac00cc000501580176002f000f001b0014000602d4011e00da00c700d70005000f01750158002e0027000d000601720158004a002e0027000d0006016a022d017700d90014001a0006015800be01a0004900000005015c01750026002f004900140006022d0194001a00c9002e000502d4018000a900360018001b0006015c00350014000f0007000000060158001900b1015c00370014000601a2002000180097003f00070006017500e5016200350007000f000d000700cf009702e000480195005f00060177015800f7009c002f00600006016800b10019002e0035003d0026000702340095001a0019002f000502d400a2015c000700360005017200a90027015f000f00000006015f00270162001a00190005016b00b500ed002e000d000502d401090036015c001a000d000601650172015800b60095000501720057003d002e002f0005015d00d70095005d00070005016a000d00b1015c003700140006015c00a90026003e001900140006000f015c009200260027000500b1001b00a90175002e002f0006017600c400950020005d004a0006004a00ea001800350004016500da00cd004800410005000d00ea01970035001b000700060048017f000d002f00ac000f001b0014000801a200e501620007000f000d0006
+def pack32 : List (List (List ℕ)) := [p32_0, p32_1, p32_2, p32_3, p32_4, p32_5, p32_6, p32_7, p32_8, p32_9, p32_10, p32_11]
+theorem length32 : pack32.length = reps3.length := by decide +kernel
+
+end EFL13M33Three.QuadNine.OddFour.Tables.Y2
+
+namespace EFL13M33Three.QuadNine.OddFour.Tables.Y2
+open EflAux0292 (unbox9)
+open Finset LL NineRows OddThree.OrbitRows
+set_option maxHeartbeats 9600000
+set_option maxRecDepth 16384
+
+def p22_0 : List (List ℕ) := unbox9 24 0x2e002dc02d702d0014400fd00f000bf000802b1024902290218021100eb00e200cb00aa000902e002d102220210016f00ec00cc00a3000802d102d002490218011d00e40088000702d702d102ca0221021b015400a200740008025a021001700136011b00f100ca00b400920066000a0218021301a0017c01130079005d000702d0022102130166011c00df0059000702d701ae012500ea00e400c40054004e000802dc01ae014b00f100ef00e100cf004d000802d0021a012b00be00b500a90092004a000801a4017e01770132012100d000b60069004a000902d702d102d002ca00e300aa00550046000801a501740170009a00630052003600070277022202210213017b013b012a00b7002600090218016d012f00fe00e60057000d000702b1019f012500dd00be003600300028000b0007000a02d0022b021201af0194013a00f600890006000902e0022a02180184011a00de004c0003000802d7022b0213015f0062004c0003000702d0022100df00d60031002f0003000702d70213017b00b7006700170003000702290220021801680166015e00ec001a00020009021b02130210017d017a00660018000c00020009
+def p22_1 : List (List ℕ) := unbox9 22 0x23d02280221021602150210019f018200e000090232022f0218021201aa017a015300da000802dc02d702d202d102b602260212011800cf000902e0025f022a011900d600c000ae006c000802e002d302d202d00189017e004d000702d20233021a0217021400cf0056004b000802d102d00218016d00ef00d10046000702d202b701690156012e00e300b9006b0040000902d2029d0277023f017900d900a7009900540040000a02b6025e019b0182016a01690135011a00fc002b000a02dc02d3023201a00194018d01770050002b0009028102210216021001a500dc00580027001b000902dc02d00282022f021c01010069001a000802d102d0027402330228021700eb00270018000902d702d20229019b015600dc00af0012000802d3023f0215016300c700c0002f00120008022e0225021400f000da00ae006b0042000e0009021401ac0162011700f0004e0047003c0035000e000a02d702310225021501af01660113000b000802d3023d022e02210215010e001a0006000802b6028602320175014b012100cd006400600000000a0228017c011e010f00f800890054004f001b0000000a
+def p22_2 : List (List ℕ) := unbox9 23 0x2e002d302d202d002170153011500070254023c0224021401ad01aa016700cb000802d702d1023e022b021c01aa01a1016800cc00c5000a02b1022f0229022601c80142011900ca00c200aa0072000b02d202d10231022f022e022b0163009c0065000902e002540230022b0227013b00f40063000802d702d0023f017f01660128010a00c40058000902dc02340230022a0220021c017901060054000902e002d202d1022101a401300034000702b5023e023d017a012e012800e000a20099002b000a02d0022a02240218016300d40058002a000802e002d7022500d800bc00a800600028000802270216021501ac00fa00ef00d000cb001f0009028d025e0238021c01a90171013000c7008f001e000a02d2022a02290218010f00d500bc0048001b000902d302d00228018b01390060001a0019000802d7021101a1014b013200d500c7009800110009022e0224021501a4012e011200be005f00110009023d022702200210017b016800ca0059000e000902dc02d00227017d00dd004400390019000b000902c5028b023001a201a0011500a20010000e000b000a028c0235010000cf00b6007b007300380007000902d702d2022901ae00ce000c00070007
+def p22_3 : List (List ℕ) := unbox9 22 0x2e00235022602170213017c01590144000802d702d001a1016a0142010600ca000702d1023d02380222022101a1015300f100c6000902e002dc02d702d0028d028302100178010f00bb000a02dc02d702d102d001ab0192017e0090000802d3021302100177016a016401140055000802d002300221010500c10071006f004d000802d70266022801a300de00ae0063003b000802d3022400e100c600ac009d003a0033000802d1021801a3019e016c01660032000702bd0226016700eb00aa009a0097008f004d0031000a02d7022b021301a5016e0165011700ad004c002d000a02b1023f0238015a00d9009b0084002c000802e002d302d00224016401170074005d0029000902e002ae022a022300dd00b2007900670024000902d102b8017500ef00eb00e7006900270014000902e002d70233022200ef00c10012000702e002d102260222021800bb000e000701ae01a801a3018a017800ce00b80009000802ae0233021d0213017000e000ce002900030009027c0228013e011e00f700cb00b30080002c00260002000b02d302350228017000ce0025001600020008
+def p22_4 : List (List ℕ) := unbox9 25 0x2e002d202d1029c021001830119000702d302d102750224021c017801520114000802d2023002240222022001aa016e015500fc000902d102bd0233021c0211015300ee00e3000802d00222017600dd00d800bb00a9000702d702ca025f023202210217017400800074000902dc0229021d02170169015e012800f4004b000902e0023000ff00e300dd00b5004a000702d7021c01ad015a00a300820045000702e002dc02d702d2025400a400840040000802d202d102c30232018301680144003c000802d0023d0238023502210217016e0032000802d702530225021d00a1008800490042002f0009023c01a101a00154010c010300460029000802d3022202150198015400e300e0002c0029000902e002ca028b019a0157015200c70026000802dc02d102380235022000e3001e000702d702d0015600f500ef002a001e000702e002d702d2021000c20057004b002c0012000902d3023302290211019a00b800aa0010000802d00234023202280223021d021c000e0008028b0277023c023001ab01920155000f000c000902dc02d002ca02a3011700a1000b000702e0023f0232021c016e00ec0010000b000802c3022202210210017500e200b400aa002c000a000a
+def p22_5 : List (List ℕ) := unbox9 27 0x2e002d802d702d402d202d1000602dc02d802d302660225019c00fe000702e002d802d402490195013b00fa000702d702d1023c02340150010200fa000702d402d202d0023c023a0225017900f6000802d502d0023f0213017400f1000602d102b101ae01a1019e012200ed00e2000802d702d402810185017900d1000602d202d1029d01800171014a012e00cf000802dc02d502b501ac01950174008b000702d702d0027f022f015100fa0088000702d4023f021f017600ea00b10075000702d4025e023f023402130156006e000702d302d002bd023e0182010b01030063000802d802340229017100f200c100b80060000802d502d2021201a2019600ac0060000702d802d702b902280227006f0060000702dc02d702d2023c022e00ed004a000702d502d202d002660177015100520049000802d302d0019c018101550148004f004b003b000902d8023f01ad015400ea00de0023000702dc023e023a019d0184016100d10023000802d802d3022901a1017001560022000702d402d302d1022700ec00c1001d000702d802d002950235022e022601780007000802a1022f022801af0190016000d6001c0006000902d102d002340225018d017000f800010008
+def p22_6 : List (List ℕ) := unbox9 26 0x2e002d402d2023d023701a00181015f000802e002d702d20295028b023f011a0007025302290225021b01ae01a20189016b014d013f011a000b02dc02d702d202a301ae0176010b00ee000802e002d1023d0225022200ea000602d102b102370225021301a1017200e200d1000902e002d4021a02140183016c00d900cd000802d202a90237017a016400df00da00c7000802d70295024902330229022101a200b9000802d502d202220172016a00df00a8000702d50236022d022b021a016c0163010b00a4000902e002dc02d702d202770172009e000702dc02d7023b0225021c0212016c015d0094000902d102b1019c019501640160010b0060000802d70295021f021b0189016400c70042000802d7022b022001a100e600e200df00360008023c021d011600ff00fa00e500df003e00370035000a02d502d402d202d1021b00370027000702770235022d022b0215017f0172013b0020000902d702d402d102340225016500df0020000802dc02b9023501ae016201330105001c000802d202b9022002130197017f0165010300f700200014000b02c4023d023502230220021501aa01a8019f01750013000b02d20280023602210160015400db00350013000902d102490215017200da00b1005e0005000802e0023f00da00c9009700950027002000000009
+def p22_7 : List (List ℕ) := unbox9 26 0x2e002dc02d502d402d302d2027d027c000802d402810276023b0232022c02290220000802e002d702d402d202d101ab000602d802d702d30228019801970161000702e002d0021e01aa018501760150000702e002d4023202240213011800e7000702d802d7026602200212016000e3000702d002b90286027d0212015900d8000702e002d502ae027d022d021b0138010b00b8000902dc02d802d1021301c301a2005d0007028502740249021f01ad018b0143013800ea004e000a02d802d202d0022d01c301aa003a000702e002dc02d3028c0249012500f0009e002b000902d402d3027f0197018401570130011f00e60026000a02e002d30190017a016800e30021000702dc023a021b018b011000ef00d00021000802d702d00213018b002a0021000602d702d402d302d1022d01c30019000702d302d00182017f01180063001a0019000802dc02210196018c017a00f900eb0018000802d502d402d101ad01600142005500340013000902d702d102ca017a00e2005d002f0011000802d202bd02b1015f015100eb00c90096002a0011000a02d8028501aa0177002a00180011000702d402d302d102ab0224015e005a0008000802d702d10234023202290172002100000008
+def pack22 : List (List (List ℕ)) := [p22_0, p22_1, p22_2, p22_3, p22_4, p22_5, p22_6, p22_7]
+theorem length22 : pack22.length = reps2.length := by decide +kernel
+
+end EFL13M33Three.QuadNine.OddFour.Tables.Y2
+
+namespace EFL13M33Three.QuadNine.OddFour.Tables.Y2
+open Finset LL NineRows OddThree.OrbitRows
+set_option maxHeartbeats 9600000
+set_option maxRecDepth 16384
+
+def bundle : Slim.Kit.Bundle := fun a b =>
+  match a, b with
+  | 4,3 => pack43
+  | 4,2 => pack42
+  | 4,1 => pack41
+  | 3,3 => pack33
+  | 3,2 => pack32
+  | 2,2 => pack22
+  | _,_ => []
+theorem pair32 : bundle 3 2 = pack32 := rfl
+
+end EFL13M33Three.QuadNine.OddFour.Tables.Y2
+
+namespace EFL13M33Three.QuadNine.OddFour.Tables.Y2
+open Finset LL NineRows OddThree.OrbitRows
+set_option maxHeartbeats 9600000
+set_option maxRecDepth 16384
+
+theorem block4300_0_0_9 : part kit data 3 0 0 [5, 10, 80, 160] (win p43_0 0 9) 9619630419041620901435312524449124464130795720328478190417063819395928166869436184427311097384012607618805661695 = true := 
+  quick_part3 qset qplek qlen3 qlen0 qlen0 qtab3 qtab0 qtab0 (by decide +kernel)
+theorem head4300_0 : [[5, 10, 80, 160]].all (rowCheck kit data bundle 4 3 0 0) = true :=
+  finishPart (a:=4) (pack:=bundle) (endPart (gs:=p43_0) (n:=9) (by decide +kernel) block4300_0_0_9) (by decide +kernel) (quick_full qlen3 (by decide +kernel))
+theorem head4300_0Unit : (win reps4 0 1).all (rowCheck kit data bundle 4 3 0 0) = true := by
+  rw [show win reps4 0 1 = [[5, 10, 80, 160]] by decide +kernel]
+  exact head4300_0
+theorem block4300_1_0_10 : part kit data 3 0 0 [5, 18, 72, 160] (win p43_1 0 10) 9619630419041620901435312524449124464130795720328478190417063819395928166869436184427311097384012607618805661695 = true := 
+  quick_part3 qset qplek qlen3 qlen0 qlen0 qtab3 qtab0 qtab0 (by decide +kernel)
+theorem head4300_1 : [[5, 18, 72, 160]].all (rowCheck kit data bundle 4 3 0 0) = true :=
+  finishPart (a:=4) (pack:=bundle) (endPart (gs:=p43_1) (n:=10) (by decide +kernel) block4300_1_0_10) (by decide +kernel) (quick_full qlen3 (by decide +kernel))
+theorem head4300_1Unit : (win reps4 1 1).all (rowCheck kit data bundle 4 3 0 0) = true := by
+  rw [show win reps4 1 1 = [[5, 18, 72, 160]] by decide +kernel]
+  exact head4300_1
+theorem block4300_2_0_11 : part kit data 3 0 0 [5, 18, 160, 264] (win p43_2 0 11) 9619630419041620901435312524449124464130795720328478190417063819395928166869436184427311097384012607618805661695 = true := 
+  quick_part3 qset qplek qlen3 qlen0 qlen0 qtab3 qtab0 qtab0 (by decide +kernel)
+theorem head4300_2 : [[5, 18, 160, 264]].all (rowCheck kit data bundle 4 3 0 0) = true :=
+  finishPart (a:=4) (pack:=bundle) (endPart (gs:=p43_2) (n:=11) (by decide +kernel) block4300_2_0_11) (by decide +kernel) (quick_full qlen3 (by decide +kernel))
+theorem head4300_2Unit : (win reps4 2 1).all (rowCheck kit data bundle 4 3 0 0) = true := by
+  rw [show win reps4 2 1 = [[5, 18, 160, 264]] by decide +kernel]
+  exact head4300_2
+theorem block4300_3_0_11 : part kit data 3 0 0 [5, 72, 144, 258] (win p43_3 0 11) 9619630419041620901435312524449124464130795720328478190417063819395928166869436184427311097384012607618805661695 = true := 
+  quick_part3 qset qplek qlen3 qlen0 qlen0 qtab3 qtab0 qtab0 (by decide +kernel)
+theorem head4300_3 : [[5, 72, 144, 258]].all (rowCheck kit data bundle 4 3 0 0) = true :=
+  finishPart (a:=4) (pack:=bundle) (endPart (gs:=p43_3) (n:=11) (by decide +kernel) block4300_3_0_11) (by decide +kernel) (quick_full qlen3 (by decide +kernel))
+theorem head4300_3Unit : (win reps4 3 1).all (rowCheck kit data bundle 4 3 0 0) = true := by
+  rw [show win reps4 3 1 = [[5, 72, 144, 258]] by decide +kernel]
+  exact head4300_3
+theorem block4300_4_0_12 : part kit data 3 0 0 [5, 80, 160, 258] (win p43_4 0 12) 9619630419041620901435312524449124464130795720328478190417063819395928166869436184427311097384012607618805661695 = true := 
+  quick_part3 qset qplek qlen3 qlen0 qlen0 qtab3 qtab0 qtab0 (by decide +kernel)
+theorem head4300_4 : [[5, 80, 160, 258]].all (rowCheck kit data bundle 4 3 0 0) = true :=
+  finishPart (a:=4) (pack:=bundle) (endPart (gs:=p43_4) (n:=12) (by decide +kernel) block4300_4_0_12) (by decide +kernel) (quick_full qlen3 (by decide +kernel))
+theorem head4300_4Unit : (win reps4 4 1).all (rowCheck kit data bundle 4 3 0 0) = true := by
+  rw [show win reps4 4 1 = [[5, 80, 160, 258]] by decide +kernel]
+  exact head4300_4
+theorem book4300Join_0_2 : (win reps4 0 2).all (rowCheck kit data bundle 4 3 0 0) = true :=
+  splitAll (i:=0) (n:=1) (m:=1) head4300_0Unit head4300_1Unit
+theorem book4300Join_3_5 : (win reps4 3 2).all (rowCheck kit data bundle 4 3 0 0) = true :=
+  splitAll (i:=3) (n:=1) (m:=1) head4300_3Unit head4300_4Unit
+theorem book4300Join_2_5 : (win reps4 2 3).all (rowCheck kit data bundle 4 3 0 0) = true :=
+  splitAll (i:=2) (n:=1) (m:=2) head4300_2Unit book4300Join_3_5
+theorem book4300Join_0_5 : (win reps4 0 5).all (rowCheck kit data bundle 4 3 0 0) = true :=
+  splitAll (i:=0) (n:=2) (m:=3) book4300Join_0_2 book4300Join_2_5
+theorem book4300 : (kit.heads 4).all (rowCheck kit data bundle 4 3 0 0) = true :=
+  endAll (xs:=reps4) (n:=5) (by decide +kernel) book4300Join_0_5
+
+end EFL13M33Three.QuadNine.OddFour.Tables.Y2
+
+namespace EFL13M33Three.QuadNine.OddFour.Tables.Y2
+open Finset LL NineRows OddThree.OrbitRows
+set_option maxHeartbeats 9600000
+set_option maxRecDepth 16384
+
+theorem block4210_0_0_10 : part kit data 2 1 0 [5, 10, 80, 160] (win p42_0 0 10) 374144419156711147060143317175368453031918731001855 = true := 
+  quick_part3 qset qplek qlen2 qlen1 qlen0 qtab2 qtab1 qtab0 (by decide +kernel)
+theorem head4210_0 : [[5, 10, 80, 160]].all (rowCheck kit data bundle 4 2 1 0) = true :=
+  finishPart (a:=4) (pack:=bundle) (endPart (gs:=p42_0) (n:=10) (by decide +kernel) block4210_0_0_10) (by decide +kernel) (quick_full qlen2 (by decide +kernel))
+theorem head4210_0Unit : (win reps4 0 1).all (rowCheck kit data bundle 4 2 1 0) = true := by
+  rw [show win reps4 0 1 = [[5, 10, 80, 160]] by decide +kernel]
+  exact head4210_0
+theorem block4210_1_0_10 : part kit data 2 1 0 [5, 18, 72, 160] (win p42_1 0 10) 374144419156711147060143317175368453031918731001855 = true := 
+  quick_part3 qset qplek qlen2 qlen1 qlen0 qtab2 qtab1 qtab0 (by decide +kernel)
+theorem head4210_1 : [[5, 18, 72, 160]].all (rowCheck kit data bundle 4 2 1 0) = true :=
+  finishPart (a:=4) (pack:=bundle) (endPart (gs:=p42_1) (n:=10) (by decide +kernel) block4210_1_0_10) (by decide +kernel) (quick_full qlen2 (by decide +kernel))
+theorem head4210_1Unit : (win reps4 1 1).all (rowCheck kit data bundle 4 2 1 0) = true := by
+  rw [show win reps4 1 1 = [[5, 18, 72, 160]] by decide +kernel]
+  exact head4210_1
+theorem block4210_2_0_13 : part kit data 2 1 0 [5, 18, 160, 264] (win p42_2 0 13) 374144419156711147060143317175368453031918731001855 = true := 
+  quick_part3 qset qplek qlen2 qlen1 qlen0 qtab2 qtab1 qtab0 (by decide +kernel)
+theorem head4210_2 : [[5, 18, 160, 264]].all (rowCheck kit data bundle 4 2 1 0) = true :=
+  finishPart (a:=4) (pack:=bundle) (endPart (gs:=p42_2) (n:=13) (by decide +kernel) block4210_2_0_13) (by decide +kernel) (quick_full qlen2 (by decide +kernel))
+theorem head4210_2Unit : (win reps4 2 1).all (rowCheck kit data bundle 4 2 1 0) = true := by
+  rw [show win reps4 2 1 = [[5, 18, 160, 264]] by decide +kernel]
+  exact head4210_2
+theorem block4210_3_0_11 : part kit data 2 1 0 [5, 72, 144, 258] (win p42_3 0 11) 374144419156711147060143317175368453031918731001855 = true := 
+  quick_part3 qset qplek qlen2 qlen1 qlen0 qtab2 qtab1 qtab0 (by decide +kernel)
+theorem head4210_3 : [[5, 72, 144, 258]].all (rowCheck kit data bundle 4 2 1 0) = true :=
+  finishPart (a:=4) (pack:=bundle) (endPart (gs:=p42_3) (n:=11) (by decide +kernel) block4210_3_0_11) (by decide +kernel) (quick_full qlen2 (by decide +kernel))
+theorem head4210_3Unit : (win reps4 3 1).all (rowCheck kit data bundle 4 2 1 0) = true := by
+  rw [show win reps4 3 1 = [[5, 72, 144, 258]] by decide +kernel]
+  exact head4210_3
+theorem block4210_4_0_12 : part kit data 2 1 0 [5, 80, 160, 258] (win p42_4 0 12) 374144419156711147060143317175368453031918731001855 = true := 
+  quick_part3 qset qplek qlen2 qlen1 qlen0 qtab2 qtab1 qtab0 (by decide +kernel)
+theorem head4210_4 : [[5, 80, 160, 258]].all (rowCheck kit data bundle 4 2 1 0) = true :=
+  finishPart (a:=4) (pack:=bundle) (endPart (gs:=p42_4) (n:=12) (by decide +kernel) block4210_4_0_12) (by decide +kernel) (quick_full qlen2 (by decide +kernel))
+theorem head4210_4Unit : (win reps4 4 1).all (rowCheck kit data bundle 4 2 1 0) = true := by
+  rw [show win reps4 4 1 = [[5, 80, 160, 258]] by decide +kernel]
+  exact head4210_4
+theorem book4210Join_0_2 : (win reps4 0 2).all (rowCheck kit data bundle 4 2 1 0) = true :=
+  splitAll (i:=0) (n:=1) (m:=1) head4210_0Unit head4210_1Unit
+theorem book4210Join_3_5 : (win reps4 3 2).all (rowCheck kit data bundle 4 2 1 0) = true :=
+  splitAll (i:=3) (n:=1) (m:=1) head4210_3Unit head4210_4Unit
+theorem book4210Join_2_5 : (win reps4 2 3).all (rowCheck kit data bundle 4 2 1 0) = true :=
+  splitAll (i:=2) (n:=1) (m:=2) head4210_2Unit book4210Join_3_5
+theorem book4210Join_0_5 : (win reps4 0 5).all (rowCheck kit data bundle 4 2 1 0) = true :=
+  splitAll (i:=0) (n:=2) (m:=3) book4210Join_0_2 book4210Join_2_5
+theorem book4210 : (kit.heads 4).all (rowCheck kit data bundle 4 2 1 0) = true :=
+  endAll (xs:=reps4) (n:=5) (by decide +kernel) book4210Join_0_5
+
+end EFL13M33Three.QuadNine.OddFour.Tables.Y2
+
+namespace EFL13M33Three.QuadNine.OddFour.Tables.Y2
+open Finset LL NineRows OddThree.OrbitRows
+set_option maxHeartbeats 9600000
+set_option maxRecDepth 16384
+
+theorem block4111_0_0_7 : part kit data 1 1 1 [5, 10, 80, 160] (win p41_0 0 7) 16777215 = true := 
+  quick_part3 qset qplek qlen1 qlen1 qlen1 qtab1 qtab1 qtab1 (by decide +kernel)
+theorem head4111_0 : [[5, 10, 80, 160]].all (rowCheck kit data bundle 4 1 1 1) = true :=
+  finishPart (a:=4) (pack:=bundle) (endPart (gs:=p41_0) (n:=7) (by decide +kernel) block4111_0_0_7) (by decide +kernel) (quick_full qlen1 (by decide +kernel))
+theorem head4111_0Unit : (win reps4 0 1).all (rowCheck kit data bundle 4 1 1 1) = true := by
+  rw [show win reps4 0 1 = [[5, 10, 80, 160]] by decide +kernel]
+  exact head4111_0
+theorem block4111_1_0_6 : part kit data 1 1 1 [5, 18, 72, 160] (win p41_1 0 6) 16777215 = true := 
+  quick_part3 qset qplek qlen1 qlen1 qlen1 qtab1 qtab1 qtab1 (by decide +kernel)
+theorem head4111_1 : [[5, 18, 72, 160]].all (rowCheck kit data bundle 4 1 1 1) = true :=
+  finishPart (a:=4) (pack:=bundle) (endPart (gs:=p41_1) (n:=6) (by decide +kernel) block4111_1_0_6) (by decide +kernel) (quick_full qlen1 (by decide +kernel))
+theorem head4111_1Unit : (win reps4 1 1).all (rowCheck kit data bundle 4 1 1 1) = true := by
+  rw [show win reps4 1 1 = [[5, 18, 72, 160]] by decide +kernel]
+  exact head4111_1
+theorem block4111_2_0_6 : part kit data 1 1 1 [5, 18, 160, 264] (win p41_2 0 6) 16777215 = true := 
+  quick_part3 qset qplek qlen1 qlen1 qlen1 qtab1 qtab1 qtab1 (by decide +kernel)
+theorem head4111_2 : [[5, 18, 160, 264]].all (rowCheck kit data bundle 4 1 1 1) = true :=
+  finishPart (a:=4) (pack:=bundle) (endPart (gs:=p41_2) (n:=6) (by decide +kernel) block4111_2_0_6) (by decide +kernel) (quick_full qlen1 (by decide +kernel))
+theorem head4111_2Unit : (win reps4 2 1).all (rowCheck kit data bundle 4 1 1 1) = true := by
+  rw [show win reps4 2 1 = [[5, 18, 160, 264]] by decide +kernel]
+  exact head4111_2
+theorem block4111_3_0_7 : part kit data 1 1 1 [5, 72, 144, 258] (win p41_3 0 7) 16777215 = true := 
+  quick_part3 qset qplek qlen1 qlen1 qlen1 qtab1 qtab1 qtab1 (by decide +kernel)
+theorem head4111_3 : [[5, 72, 144, 258]].all (rowCheck kit data bundle 4 1 1 1) = true :=
+  finishPart (a:=4) (pack:=bundle) (endPart (gs:=p41_3) (n:=7) (by decide +kernel) block4111_3_0_7) (by decide +kernel) (quick_full qlen1 (by decide +kernel))
+theorem head4111_3Unit : (win reps4 3 1).all (rowCheck kit data bundle 4 1 1 1) = true := by
+  rw [show win reps4 3 1 = [[5, 72, 144, 258]] by decide +kernel]
+  exact head4111_3
+theorem block4111_4_0_7 : part kit data 1 1 1 [5, 80, 160, 258] (win p41_4 0 7) 16777215 = true := 
+  quick_part3 qset qplek qlen1 qlen1 qlen1 qtab1 qtab1 qtab1 (by decide +kernel)
+theorem head4111_4 : [[5, 80, 160, 258]].all (rowCheck kit data bundle 4 1 1 1) = true :=
+  finishPart (a:=4) (pack:=bundle) (endPart (gs:=p41_4) (n:=7) (by decide +kernel) block4111_4_0_7) (by decide +kernel) (quick_full qlen1 (by decide +kernel))
+theorem head4111_4Unit : (win reps4 4 1).all (rowCheck kit data bundle 4 1 1 1) = true := by
+  rw [show win reps4 4 1 = [[5, 80, 160, 258]] by decide +kernel]
+  exact head4111_4
+theorem book4111Join_0_2 : (win reps4 0 2).all (rowCheck kit data bundle 4 1 1 1) = true :=
+  splitAll (i:=0) (n:=1) (m:=1) head4111_0Unit head4111_1Unit
+theorem book4111Join_3_5 : (win reps4 3 2).all (rowCheck kit data bundle 4 1 1 1) = true :=
+  splitAll (i:=3) (n:=1) (m:=1) head4111_3Unit head4111_4Unit
+theorem book4111Join_2_5 : (win reps4 2 3).all (rowCheck kit data bundle 4 1 1 1) = true :=
+  splitAll (i:=2) (n:=1) (m:=2) head4111_2Unit book4111Join_3_5
+theorem book4111Join_0_5 : (win reps4 0 5).all (rowCheck kit data bundle 4 1 1 1) = true :=
+  splitAll (i:=0) (n:=2) (m:=3) book4111Join_0_2 book4111Join_2_5
+theorem book4111 : (kit.heads 4).all (rowCheck kit data bundle 4 1 1 1) = true :=
+  endAll (xs:=reps4) (n:=5) (by decide +kernel) book4111Join_0_5
+
+end EFL13M33Three.QuadNine.OddFour.Tables.Y2
+
+namespace EFL13M33Three.QuadNine.OddFour.Tables.Y2
+open Finset LL NineRows OddThree.OrbitRows
+set_option maxHeartbeats 9600000
+set_option maxRecDepth 16384
+
+theorem block3310_0_0_30 : part kit data 3 1 0 [5, 10, 80] (win p33_0 0 30) 9619630419041620901435312524449124464130795720328478190417063819395928166869436184427311097384012607618805661695 = true := 
+  quick_part3 qset qplek qlen3 qlen1 qlen0 qtab3 qtab1 qtab0 (by decide +kernel)
+theorem head3310_0 : [[5, 10, 80]].all (rowCheck kit data bundle 3 3 1 0) = true :=
+  finishPart (a:=3) (pack:=bundle) (endPart (gs:=p33_0) (n:=30) (by decide +kernel) block3310_0_0_30) (by decide +kernel) (quick_full qlen3 (by decide +kernel))
+theorem head3310_0Unit : (win reps3 0 1).all (rowCheck kit data bundle 3 3 1 0) = true := by
+  rw [show win reps3 0 1 = [[5, 10, 80]] by decide +kernel]
+  exact head3310_0
+theorem block3310_1_0_22 : part kit data 3 1 0 [5, 18, 40] (win p33_1 0 22) 9619630419041620901435312524449124464130795720328478190417063819395928166869436184427311097384012607618805661695 = true := 
+  quick_part3 qset qplek qlen3 qlen1 qlen0 qtab3 qtab1 qtab0 (by decide +kernel)
+theorem head3310_1 : [[5, 18, 40]].all (rowCheck kit data bundle 3 3 1 0) = true :=
+  finishPart (a:=3) (pack:=bundle) (endPart (gs:=p33_1) (n:=22) (by decide +kernel) block3310_1_0_22) (by decide +kernel) (quick_full qlen3 (by decide +kernel))
+theorem head3310_1Unit : (win reps3 1 1).all (rowCheck kit data bundle 3 3 1 0) = true := by
+  rw [show win reps3 1 1 = [[5, 18, 40]] by decide +kernel]
+  exact head3310_1
+theorem block3310_2_0_31 : part kit data 3 1 0 [5, 18, 72] (win p33_2 0 31) 9619630419041620901435312524449124464130795720328478190417063819395928166869436184427311097384012607618805661695 = true := 
+  quick_part3 qset qplek qlen3 qlen1 qlen0 qtab3 qtab1 qtab0 (by decide +kernel)
+theorem head3310_2 : [[5, 18, 72]].all (rowCheck kit data bundle 3 3 1 0) = true :=
+  finishPart (a:=3) (pack:=bundle) (endPart (gs:=p33_2) (n:=31) (by decide +kernel) block3310_2_0_31) (by decide +kernel) (quick_full qlen3 (by decide +kernel))
+theorem head3310_2Unit : (win reps3 2 1).all (rowCheck kit data bundle 3 3 1 0) = true := by
+  rw [show win reps3 2 1 = [[5, 18, 72]] by decide +kernel]
+  exact head3310_2
+theorem block3310_3_0_32 : part kit data 3 1 0 [5, 18, 160] (win p33_3 0 32) 9619630419041620901435312524449124464130795720328478190417063819395928166869436184427311097384012607618805661695 = true := 
+  quick_part3 qset qplek qlen3 qlen1 qlen0 qtab3 qtab1 qtab0 (by decide +kernel)
+theorem head3310_3 : [[5, 18, 160]].all (rowCheck kit data bundle 3 3 1 0) = true :=
+  finishPart (a:=3) (pack:=bundle) (endPart (gs:=p33_3) (n:=32) (by decide +kernel) block3310_3_0_32) (by decide +kernel) (quick_full qlen3 (by decide +kernel))
+theorem head3310_3Unit : (win reps3 3 1).all (rowCheck kit data bundle 3 3 1 0) = true := by
+  rw [show win reps3 3 1 = [[5, 18, 160]] by decide +kernel]
+  exact head3310_3
+theorem block3310_4_0_36 : part kit data 3 1 0 [5, 72, 130] (win p33_4 0 36) 9619630419041620901435312524449124464130795720328478190417063819395928166869436184427311097384012607618805661695 = true := 
+  quick_part3 qset qplek qlen3 qlen1 qlen0 qtab3 qtab1 qtab0 (by decide +kernel)
+theorem head3310_4 : [[5, 72, 130]].all (rowCheck kit data bundle 3 3 1 0) = true :=
+  finishPart (a:=3) (pack:=bundle) (endPart (gs:=p33_4) (n:=36) (by decide +kernel) block3310_4_0_36) (by decide +kernel) (quick_full qlen3 (by decide +kernel))
+theorem head3310_4Unit : (win reps3 4 1).all (rowCheck kit data bundle 3 3 1 0) = true := by
+  rw [show win reps3 4 1 = [[5, 72, 130]] by decide +kernel]
+  exact head3310_4
+theorem block3310_5_0_35 : part kit data 3 1 0 [5, 72, 144] (win p33_5 0 35) 9619630419041620901435312524449124464130795720328478190417063819395928166869436184427311097384012607618805661695 = true := 
+  quick_part3 qset qplek qlen3 qlen1 qlen0 qtab3 qtab1 qtab0 (by decide +kernel)
+theorem head3310_5 : [[5, 72, 144]].all (rowCheck kit data bundle 3 3 1 0) = true :=
+  finishPart (a:=3) (pack:=bundle) (endPart (gs:=p33_5) (n:=35) (by decide +kernel) block3310_5_0_35) (by decide +kernel) (quick_full qlen3 (by decide +kernel))
+theorem head3310_5Unit : (win reps3 5 1).all (rowCheck kit data bundle 3 3 1 0) = true := by
+  rw [show win reps3 5 1 = [[5, 72, 144]] by decide +kernel]
+  exact head3310_5
+theorem block3310_6_0_31 : part kit data 3 1 0 [5, 72, 258] (win p33_6 0 31) 9619630419041620901435312524449124464130795720328478190417063819395928166869436184427311097384012607618805661695 = true := 
+  quick_part3 qset qplek qlen3 qlen1 qlen0 qtab3 qtab1 qtab0 (by decide +kernel)
+theorem head3310_6 : [[5, 72, 258]].all (rowCheck kit data bundle 3 3 1 0) = true :=
+  finishPart (a:=3) (pack:=bundle) (endPart (gs:=p33_6) (n:=31) (by decide +kernel) block3310_6_0_31) (by decide +kernel) (quick_full qlen3 (by decide +kernel))
+theorem head3310_6Unit : (win reps3 6 1).all (rowCheck kit data bundle 3 3 1 0) = true := by
+  rw [show win reps3 6 1 = [[5, 72, 258]] by decide +kernel]
+  exact head3310_6
+theorem block3310_7_0_31 : part kit data 3 1 0 [5, 80, 160] (win p33_7 0 31) 9619630419041620901435312524449124464130795720328478190417063819395928166869436184427311097384012607618805661695 = true := 
+  quick_part3 qset qplek qlen3 qlen1 qlen0 qtab3 qtab1 qtab0 (by decide +kernel)
+theorem head3310_7 : [[5, 80, 160]].all (rowCheck kit data bundle 3 3 1 0) = true :=
+  finishPart (a:=3) (pack:=bundle) (endPart (gs:=p33_7) (n:=31) (by decide +kernel) block3310_7_0_31) (by decide +kernel) (quick_full qlen3 (by decide +kernel))
+theorem head3310_7Unit : (win reps3 7 1).all (rowCheck kit data bundle 3 3 1 0) = true := by
+  rw [show win reps3 7 1 = [[5, 80, 160]] by decide +kernel]
+  exact head3310_7
+
+end EFL13M33Three.QuadNine.OddFour.Tables.Y2
+
+namespace EFL13M33Three.QuadNine.OddFour.Tables.Y2
+open Finset LL NineRows OddThree.OrbitRows
+set_option maxHeartbeats 9600000
+set_option maxRecDepth 16384
+
+theorem block3310_8_0_35 : part kit data 3 1 0 [5, 80, 258] (win p33_8 0 35) 9619630419041620901435312524449124464130795720328478190417063819395928166869436184427311097384012607618805661695 = true := 
+  quick_part3 qset qplek qlen3 qlen1 qlen0 qtab3 qtab1 qtab0 (by decide +kernel)
+theorem head3310_8 : [[5, 80, 258]].all (rowCheck kit data bundle 3 3 1 0) = true :=
+  finishPart (a:=3) (pack:=bundle) (endPart (gs:=p33_8) (n:=35) (by decide +kernel) block3310_8_0_35) (by decide +kernel) (quick_full qlen3 (by decide +kernel))
+theorem head3310_8Unit : (win reps3 8 1).all (rowCheck kit data bundle 3 3 1 0) = true := by
+  rw [show win reps3 8 1 = [[5, 80, 258]] by decide +kernel]
+  exact head3310_8
+theorem block3310_9_0_33 : part kit data 3 1 0 [5, 80, 264] (win p33_9 0 33) 9619630419041620901435312524449124464130795720328478190417063819395928166869436184427311097384012607618805661695 = true := 
+  quick_part3 qset qplek qlen3 qlen1 qlen0 qtab3 qtab1 qtab0 (by decide +kernel)
+theorem head3310_9 : [[5, 80, 264]].all (rowCheck kit data bundle 3 3 1 0) = true :=
+  finishPart (a:=3) (pack:=bundle) (endPart (gs:=p33_9) (n:=33) (by decide +kernel) block3310_9_0_33) (by decide +kernel) (quick_full qlen3 (by decide +kernel))
+theorem head3310_9Unit : (win reps3 9 1).all (rowCheck kit data bundle 3 3 1 0) = true := by
+  rw [show win reps3 9 1 = [[5, 80, 264]] by decide +kernel]
+  exact head3310_9
+theorem block3310_10_0_31 : part kit data 3 1 0 [68, 129, 258] (win p33_10 0 31) 9619630419041620901435312524449124464130795720328478190417063819395928166869436184427311097384012607618805661695 = true := 
+  quick_part3 qset qplek qlen3 qlen1 qlen0 qtab3 qtab1 qtab0 (by decide +kernel)
+theorem head3310_10 : [[68, 129, 258]].all (rowCheck kit data bundle 3 3 1 0) = true :=
+  finishPart (a:=3) (pack:=bundle) (endPart (gs:=p33_10) (n:=31) (by decide +kernel) block3310_10_0_31) (by decide +kernel) (quick_full qlen3 (by decide +kernel))
+theorem head3310_10Unit : (win reps3 10 1).all (rowCheck kit data bundle 3 3 1 0) = true := by
+  rw [show win reps3 10 1 = [[68, 129, 258]] by decide +kernel]
+  exact head3310_10
+theorem block3310_11_0_36 : part kit data 3 1 0 [68, 144, 257] (win p33_11 0 36) 9619630419041620901435312524449124464130795720328478190417063819395928166869436184427311097384012607618805661695 = true := 
+  quick_part3 qset qplek qlen3 qlen1 qlen0 qtab3 qtab1 qtab0 (by decide +kernel)
+theorem head3310_11 : [[68, 144, 257]].all (rowCheck kit data bundle 3 3 1 0) = true :=
+  finishPart (a:=3) (pack:=bundle) (endPart (gs:=p33_11) (n:=36) (by decide +kernel) block3310_11_0_36) (by decide +kernel) (quick_full qlen3 (by decide +kernel))
+theorem head3310_11Unit : (win reps3 11 1).all (rowCheck kit data bundle 3 3 1 0) = true := by
+  rw [show win reps3 11 1 = [[68, 144, 257]] by decide +kernel]
+  exact head3310_11
+
+end EFL13M33Three.QuadNine.OddFour.Tables.Y2
+
+namespace EFL13M33Three.QuadNine.OddFour.Tables.Y2
+open Finset LL NineRows OddThree.OrbitRows
+set_option maxHeartbeats 9600000
+set_option maxRecDepth 16384
+
+theorem book3310Join_1_3 : (win reps3 1 2).all (rowCheck kit data bundle 3 3 1 0) = true :=
+  splitAll (i:=1) (n:=1) (m:=1) head3310_1Unit head3310_2Unit
+theorem book3310Join_0_3 : (win reps3 0 3).all (rowCheck kit data bundle 3 3 1 0) = true :=
+  splitAll (i:=0) (n:=1) (m:=2) head3310_0Unit book3310Join_1_3
+theorem book3310Join_4_6 : (win reps3 4 2).all (rowCheck kit data bundle 3 3 1 0) = true :=
+  splitAll (i:=4) (n:=1) (m:=1) head3310_4Unit head3310_5Unit
+theorem book3310Join_3_6 : (win reps3 3 3).all (rowCheck kit data bundle 3 3 1 0) = true :=
+  splitAll (i:=3) (n:=1) (m:=2) head3310_3Unit book3310Join_4_6
+theorem book3310Join_0_6 : (win reps3 0 6).all (rowCheck kit data bundle 3 3 1 0) = true :=
+  splitAll (i:=0) (n:=3) (m:=3) book3310Join_0_3 book3310Join_3_6
+theorem book3310Join_7_9 : (win reps3 7 2).all (rowCheck kit data bundle 3 3 1 0) = true :=
+  splitAll (i:=7) (n:=1) (m:=1) head3310_7Unit head3310_8Unit
+theorem book3310Join_6_9 : (win reps3 6 3).all (rowCheck kit data bundle 3 3 1 0) = true :=
+  splitAll (i:=6) (n:=1) (m:=2) head3310_6Unit book3310Join_7_9
+theorem book3310Join_10_12 : (win reps3 10 2).all (rowCheck kit data bundle 3 3 1 0) = true :=
+  splitAll (i:=10) (n:=1) (m:=1) head3310_10Unit head3310_11Unit
+theorem book3310Join_9_12 : (win reps3 9 3).all (rowCheck kit data bundle 3 3 1 0) = true :=
+  splitAll (i:=9) (n:=1) (m:=2) head3310_9Unit book3310Join_10_12
+theorem book3310Join_6_12 : (win reps3 6 6).all (rowCheck kit data bundle 3 3 1 0) = true :=
+  splitAll (i:=6) (n:=3) (m:=3) book3310Join_6_9 book3310Join_9_12
+theorem book3310Join_0_12 : (win reps3 0 12).all (rowCheck kit data bundle 3 3 1 0) = true :=
+  splitAll (i:=0) (n:=6) (m:=6) book3310Join_0_6 book3310Join_6_12
+theorem book3310 : (kit.heads 3).all (rowCheck kit data bundle 3 3 1 0) = true :=
+  endAll (xs:=reps3) (n:=12) (by decide +kernel) book3310Join_0_12
+
+end EFL13M33Three.QuadNine.OddFour.Tables.Y2
+
+namespace EFL13M33Three.QuadNine.OddFour.Tables.Y2
+open Finset LL NineRows OddThree.OrbitRows
+set_option maxHeartbeats 9600000
+set_option maxRecDepth 16384
+
+theorem block3220_0_0_37 : part kit data 2 2 0 [5, 10, 80] (win p32_0 0 37) 374098746533646268240830371534501419600981144895487 = true := 
+  quick_part3 qset qplek qlen2 qlen2 qlen0 qtab2 qtab2 qtab0 (by decide +kernel)
+theorem block3220_0_37_38 : part kit data 2 2 0 [5, 10, 80] (win p32_0 37 1) 45763219842257261047128306537642686147672936515 = true := 
+  quick_part3 qset qplek qlen2 qlen2 qlen0 qtab2 qtab2 qtab0 (by decide +kernel)
+theorem block3220_0Join_0_38 : part kit data 2 2 0 [5, 10, 80] (win p32_0 0 38) 374144419156711147060143317175368453031918731001855 = true :=
+  splitPart (i:=0) (n:=37) (m:=1) block3220_0_0_37 block3220_0_37_38 (by decide +kernel)
+theorem head3220_0 : [[5, 10, 80]].all (rowCheck kit data bundle 3 2 2 0) = true :=
+  finishPart (a:=3) (pack:=bundle) (endPart (gs:=p32_0) (n:=38) (by decide +kernel) block3220_0Join_0_38) (by decide +kernel) (quick_full qlen2 (by decide +kernel))
+theorem head3220_0Unit : (win reps3 0 1).all (rowCheck kit data bundle 3 2 2 0) = true := by
+  rw [show win reps3 0 1 = [[5, 10, 80]] by decide +kernel]
+  exact head3220_0
+theorem block3220_1_0_34 : part kit data 2 2 0 [5, 18, 40] (win p32_1 0 34) 374144419156711147060143317175368453031918731001855 = true := 
+  quick_part3 qset qplek qlen2 qlen2 qlen0 qtab2 qtab2 qtab0 (by decide +kernel)
+theorem head3220_1 : [[5, 18, 40]].all (rowCheck kit data bundle 3 2 2 0) = true :=
+  finishPart (a:=3) (pack:=bundle) (endPart (gs:=p32_1) (n:=34) (by decide +kernel) block3220_1_0_34) (by decide +kernel) (quick_full qlen2 (by decide +kernel))
+theorem head3220_1Unit : (win reps3 1 1).all (rowCheck kit data bundle 3 2 2 0) = true := by
+  rw [show win reps3 1 1 = [[5, 18, 40]] by decide +kernel]
+  exact head3220_1
+theorem block3220_2_0_37 : part kit data 2 2 0 [5, 18, 72] (win p32_2 0 37) 255323194240747245515181151323186243426470221316095 = true := 
+  quick_part3 qset qplek qlen2 qlen2 qlen0 qtab2 qtab2 qtab0 (by decide +kernel)
+theorem block3220_2_37_43 : part kit data 2 2 0 [5, 18, 72] (win p32_2 37 6) 118821225874200741156402058719022163283178860684327 = true := 
+  quick_part3 qset qplek qlen2 qlen2 qlen0 qtab2 qtab2 qtab0 (by decide +kernel)
+theorem block3220_2Join_0_43 : part kit data 2 2 0 [5, 18, 72] (win p32_2 0 43) 374144419156711147060143317175368453031918731001855 = true :=
+  splitPart (i:=0) (n:=37) (m:=6) block3220_2_0_37 block3220_2_37_43 (by decide +kernel)
+theorem head3220_2 : [[5, 18, 72]].all (rowCheck kit data bundle 3 2 2 0) = true :=
+  finishPart (a:=3) (pack:=bundle) (endPart (gs:=p32_2) (n:=43) (by decide +kernel) block3220_2Join_0_43) (by decide +kernel) (quick_full qlen2 (by decide +kernel))
+theorem head3220_2Unit : (win reps3 2 1).all (rowCheck kit data bundle 3 2 2 0) = true := by
+  rw [show win reps3 2 1 = [[5, 18, 72]] by decide +kernel]
+  exact head3220_2
+theorem block3220_3_0_35 : part kit data 2 2 0 [5, 18, 160] (win p32_3 0 35) 374144419156711147060143317175368453031918731001855 = true := 
+  quick_part3 qset qplek qlen2 qlen2 qlen0 qtab2 qtab2 qtab0 (by decide +kernel)
+theorem head3220_3 : [[5, 18, 160]].all (rowCheck kit data bundle 3 2 2 0) = true :=
+  finishPart (a:=3) (pack:=bundle) (endPart (gs:=p32_3) (n:=35) (by decide +kernel) block3220_3_0_35) (by decide +kernel) (quick_full qlen2 (by decide +kernel))
+theorem head3220_3Unit : (win reps3 3 1).all (rowCheck kit data bundle 3 2 2 0) = true := by
+  rw [show win reps3 3 1 = [[5, 18, 160]] by decide +kernel]
+  exact head3220_3
+theorem block3220_4_0_37 : part kit data 2 2 0 [5, 72, 130] (win p32_4 0 37) 374144419156711147060143317175368453031918731001855 = true := 
+  quick_part3 qset qplek qlen2 qlen2 qlen0 qtab2 qtab2 qtab0 (by decide +kernel)
+theorem head3220_4 : [[5, 72, 130]].all (rowCheck kit data bundle 3 2 2 0) = true :=
+  finishPart (a:=3) (pack:=bundle) (endPart (gs:=p32_4) (n:=37) (by decide +kernel) block3220_4_0_37) (by decide +kernel) (quick_full qlen2 (by decide +kernel))
+theorem head3220_4Unit : (win reps3 4 1).all (rowCheck kit data bundle 3 2 2 0) = true := by
+  rw [show win reps3 4 1 = [[5, 72, 130]] by decide +kernel]
+  exact head3220_4
+theorem block3220_5_0_35 : part kit data 2 2 0 [5, 72, 144] (win p32_5 0 35) 303581293229328490540621658841063047006286092697599 = true := 
+  quick_part3 qset qplek qlen2 qlen2 qlen0 qtab2 qtab2 qtab0 (by decide +kernel)
+theorem block3220_5_35_39 : part kit data 2 2 0 [5, 72, 144] (win p32_5 35 4) 79332136404716975075986950751038288167057047464753 = true := 
+  quick_part3 qset qplek qlen2 qlen2 qlen0 qtab2 qtab2 qtab0 (by decide +kernel)
+theorem block3220_5Join_0_39 : part kit data 2 2 0 [5, 72, 144] (win p32_5 0 39) 374144419156711147060143317175368453031918731001855 = true :=
+  splitPart (i:=0) (n:=35) (m:=4) block3220_5_0_35 block3220_5_35_39 (by decide +kernel)
+theorem head3220_5 : [[5, 72, 144]].all (rowCheck kit data bundle 3 2 2 0) = true :=
+  finishPart (a:=3) (pack:=bundle) (endPart (gs:=p32_5) (n:=39) (by decide +kernel) block3220_5Join_0_39) (by decide +kernel) (quick_full qlen2 (by decide +kernel))
+theorem head3220_5Unit : (win reps3 5 1).all (rowCheck kit data bundle 3 2 2 0) = true := by
+  rw [show win reps3 5 1 = [[5, 72, 144]] by decide +kernel]
+  exact head3220_5
+theorem block3220_6_0_36 : part kit data 2 2 0 [5, 72, 258] (win p32_6 0 36) 81478716281197837689854172141079802670724241424383 = true := 
+  quick_part3 qset qplek qlen2 qlen2 qlen0 qtab2 qtab2 qtab0 (by decide +kernel)
+theorem block3220_6_36_40 : part kit data 2 2 0 [5, 72, 258] (win p32_6 36 4) 342356758980329509011501336382564150833724109839402 = true := 
+  quick_part3 qset qplek qlen2 qlen2 qlen0 qtab2 qtab2 qtab0 (by decide +kernel)
+theorem block3220_6Join_0_40 : part kit data 2 2 0 [5, 72, 258] (win p32_6 0 40) 374144419156711147060143317175368453031918731001855 = true :=
+  splitPart (i:=0) (n:=36) (m:=4) block3220_6_0_36 block3220_6_36_40 (by decide +kernel)
+theorem head3220_6 : [[5, 72, 258]].all (rowCheck kit data bundle 3 2 2 0) = true :=
+  finishPart (a:=3) (pack:=bundle) (endPart (gs:=p32_6) (n:=40) (by decide +kernel) block3220_6Join_0_40) (by decide +kernel) (quick_full qlen2 (by decide +kernel))
+theorem head3220_6Unit : (win reps3 6 1).all (rowCheck kit data bundle 3 2 2 0) = true := by
+  rw [show win reps3 6 1 = [[5, 72, 258]] by decide +kernel]
+  exact head3220_6
+theorem block3220_7_0_36 : part kit data 2 2 0 [5, 80, 160] (win p32_7 0 36) 364588817448083157411472960323936252747546089226239 = true := 
+  quick_part3 qset qplek qlen2 qlen2 qlen0 qtab2 qtab2 qtab0 (by decide +kernel)
+theorem block3220_7_36_43 : part kit data 2 2 0 [5, 80, 160] (win p32_7 36 7) 9555654672900578097301166405653780775352809549381 = true := 
+  quick_part3 qset qplek qlen2 qlen2 qlen0 qtab2 qtab2 qtab0 (by decide +kernel)
+theorem block3220_7Join_0_43 : part kit data 2 2 0 [5, 80, 160] (win p32_7 0 43) 374144419156711147060143317175368453031918731001855 = true :=
+  splitPart (i:=0) (n:=36) (m:=7) block3220_7_0_36 block3220_7_36_43 (by decide +kernel)
+theorem head3220_7 : [[5, 80, 160]].all (rowCheck kit data bundle 3 2 2 0) = true :=
+  finishPart (a:=3) (pack:=bundle) (endPart (gs:=p32_7) (n:=43) (by decide +kernel) block3220_7Join_0_43) (by decide +kernel) (quick_full qlen2 (by decide +kernel))
+theorem head3220_7Unit : (win reps3 7 1).all (rowCheck kit data bundle 3 2 2 0) = true := by
+  rw [show win reps3 7 1 = [[5, 80, 160]] by decide +kernel]
+  exact head3220_7
+
+end EFL13M33Three.QuadNine.OddFour.Tables.Y2
+
+namespace EFL13M33Three.QuadNine.OddFour.Tables.Y2
+open Finset LL NineRows OddThree.OrbitRows
+set_option maxHeartbeats 9600000
+set_option maxRecDepth 16384
+
+theorem block3220_8_0_37 : part kit data 2 2 0 [5, 80, 258] (win p32_8 0 37) 374144419156711147060143317175368453031918731001855 = true := 
+  quick_part3 qset qplek qlen2 qlen2 qlen0 qtab2 qtab2 qtab0 (by decide +kernel)
+theorem head3220_8 : [[5, 80, 258]].all (rowCheck kit data bundle 3 2 2 0) = true :=
+  finishPart (a:=3) (pack:=bundle) (endPart (gs:=p32_8) (n:=37) (by decide +kernel) block3220_8_0_37) (by decide +kernel) (quick_full qlen2 (by decide +kernel))
+theorem head3220_8Unit : (win reps3 8 1).all (rowCheck kit data bundle 3 2 2 0) = true := by
+  rw [show win reps3 8 1 = [[5, 80, 258]] by decide +kernel]
+  exact head3220_8
+theorem block3220_9_0_36 : part kit data 2 2 0 [5, 80, 264] (win p32_9 0 36) 326825449152737753163536903842008436376627855753215 = true := 
+  quick_part3 qset qplek qlen2 qlen2 qlen0 qtab2 qtab2 qtab0 (by decide +kernel)
+theorem block3220_9_36_40 : part kit data 2 2 0 [5, 80, 264] (win p32_9 36 4) 48049854627152584816056889313811089945468407435357 = true := 
+  quick_part3 qset qplek qlen2 qlen2 qlen0 qtab2 qtab2 qtab0 (by decide +kernel)
+theorem block3220_9Join_0_40 : part kit data 2 2 0 [5, 80, 264] (win p32_9 0 40) 374144419156711147060143317175368453031918731001855 = true :=
+  splitPart (i:=0) (n:=36) (m:=4) block3220_9_0_36 block3220_9_36_40 (by decide +kernel)
+theorem head3220_9 : [[5, 80, 264]].all (rowCheck kit data bundle 3 2 2 0) = true :=
+  finishPart (a:=3) (pack:=bundle) (endPart (gs:=p32_9) (n:=40) (by decide +kernel) block3220_9Join_0_40) (by decide +kernel) (quick_full qlen2 (by decide +kernel))
+theorem head3220_9Unit : (win reps3 9 1).all (rowCheck kit data bundle 3 2 2 0) = true := by
+  rw [show win reps3 9 1 = [[5, 80, 264]] by decide +kernel]
+  exact head3220_9
+theorem block3220_10_0_34 : part kit data 2 2 0 [68, 129, 258] (win p32_10 0 34) 185912614732621432277874637783891662251399288176639 = true := 
+  quick_part3 qset qplek qlen2 qlen2 qlen0 qtab2 qtab2 qtab0 (by decide +kernel)
+theorem block3220_10_34_41 : part kit data 2 2 0 [68, 129, 258] (win p32_10 34 7) 194100669251004414075109092204616603797196443238416 = true := 
+  quick_part3 qset qplek qlen2 qlen2 qlen0 qtab2 qtab2 qtab0 (by decide +kernel)
+theorem block3220_10Join_0_41 : part kit data 2 2 0 [68, 129, 258] (win p32_10 0 41) 374144419156711147060143317175368453031918731001855 = true :=
+  splitPart (i:=0) (n:=34) (m:=7) block3220_10_0_34 block3220_10_34_41 (by decide +kernel)
+theorem head3220_10 : [[68, 129, 258]].all (rowCheck kit data bundle 3 2 2 0) = true :=
+  finishPart (a:=3) (pack:=bundle) (endPart (gs:=p32_10) (n:=41) (by decide +kernel) block3220_10Join_0_41) (by decide +kernel) (quick_full qlen2 (by decide +kernel))
+theorem head3220_10Unit : (win reps3 10 1).all (rowCheck kit data bundle 3 2 2 0) = true := by
+  rw [show win reps3 10 1 = [[68, 129, 258]] by decide +kernel]
+  exact head3220_10
+theorem block3220_11_0_35 : part kit data 2 2 0 [68, 144, 257] (win p32_11 0 35) 361264935977732565093473344587056208921200825462783 = true := 
+  quick_part3 qset qplek qlen2 qlen2 qlen0 qtab2 qtab2 qtab0 (by decide +kernel)
+theorem block3220_11_35_38 : part kit data 2 2 0 [68, 144, 257] (win p32_11 35 3) 20186991367595597847867517240268027275957309084160 = true := 
+  quick_part3 qset qplek qlen2 qlen2 qlen0 qtab2 qtab2 qtab0 (by decide +kernel)
+theorem block3220_11Join_0_38 : part kit data 2 2 0 [68, 144, 257] (win p32_11 0 38) 374144419156711147060143317175368453031918731001855 = true :=
+  splitPart (i:=0) (n:=35) (m:=3) block3220_11_0_35 block3220_11_35_38 (by decide +kernel)
+theorem head3220_11 : [[68, 144, 257]].all (rowCheck kit data bundle 3 2 2 0) = true :=
+  finishPart (a:=3) (pack:=bundle) (endPart (gs:=p32_11) (n:=38) (by decide +kernel) block3220_11Join_0_38) (by decide +kernel) (quick_full qlen2 (by decide +kernel))
+theorem head3220_11Unit : (win reps3 11 1).all (rowCheck kit data bundle 3 2 2 0) = true := by
+  rw [show win reps3 11 1 = [[68, 144, 257]] by decide +kernel]
+  exact head3220_11
+
+end EFL13M33Three.QuadNine.OddFour.Tables.Y2
+
+namespace EFL13M33Three.QuadNine.OddFour.Tables.Y2
+open Finset LL NineRows OddThree.OrbitRows
+set_option maxHeartbeats 9600000
+set_option maxRecDepth 16384
+
+theorem book3220Join_1_3 : (win reps3 1 2).all (rowCheck kit data bundle 3 2 2 0) = true :=
+  splitAll (i:=1) (n:=1) (m:=1) head3220_1Unit head3220_2Unit
+theorem book3220Join_0_3 : (win reps3 0 3).all (rowCheck kit data bundle 3 2 2 0) = true :=
+  splitAll (i:=0) (n:=1) (m:=2) head3220_0Unit book3220Join_1_3
+theorem book3220Join_4_6 : (win reps3 4 2).all (rowCheck kit data bundle 3 2 2 0) = true :=
+  splitAll (i:=4) (n:=1) (m:=1) head3220_4Unit head3220_5Unit
+theorem book3220Join_3_6 : (win reps3 3 3).all (rowCheck kit data bundle 3 2 2 0) = true :=
+  splitAll (i:=3) (n:=1) (m:=2) head3220_3Unit book3220Join_4_6
+theorem book3220Join_0_6 : (win reps3 0 6).all (rowCheck kit data bundle 3 2 2 0) = true :=
+  splitAll (i:=0) (n:=3) (m:=3) book3220Join_0_3 book3220Join_3_6
+theorem book3220Join_7_9 : (win reps3 7 2).all (rowCheck kit data bundle 3 2 2 0) = true :=
+  splitAll (i:=7) (n:=1) (m:=1) head3220_7Unit head3220_8Unit
+theorem book3220Join_6_9 : (win reps3 6 3).all (rowCheck kit data bundle 3 2 2 0) = true :=
+  splitAll (i:=6) (n:=1) (m:=2) head3220_6Unit book3220Join_7_9
+theorem book3220Join_10_12 : (win reps3 10 2).all (rowCheck kit data bundle 3 2 2 0) = true :=
+  splitAll (i:=10) (n:=1) (m:=1) head3220_10Unit head3220_11Unit
+theorem book3220Join_9_12 : (win reps3 9 3).all (rowCheck kit data bundle 3 2 2 0) = true :=
+  splitAll (i:=9) (n:=1) (m:=2) head3220_9Unit book3220Join_10_12
+theorem book3220Join_6_12 : (win reps3 6 6).all (rowCheck kit data bundle 3 2 2 0) = true :=
+  splitAll (i:=6) (n:=3) (m:=3) book3220Join_6_9 book3220Join_9_12
+theorem book3220Join_0_12 : (win reps3 0 12).all (rowCheck kit data bundle 3 2 2 0) = true :=
+  splitAll (i:=0) (n:=6) (m:=6) book3220Join_0_6 book3220Join_6_12
+theorem book3220 : (kit.heads 3).all (rowCheck kit data bundle 3 2 2 0) = true :=
+  endAll (xs:=reps3) (n:=12) (by decide +kernel) book3220Join_0_12
+
+end EFL13M33Three.QuadNine.OddFour.Tables.Y2
+
+namespace EFL13M33Three.QuadNine.OddFour.Tables.Y2
+open Finset LL NineRows OddThree.OrbitRows
+set_option maxHeartbeats 9600000
+set_option maxRecDepth 16384
+
+theorem block3211_0_0_17 : part kit data 2 1 1 [5, 10, 80] (win p32_0 0 17) 283625323755695234172991199712446697582632753692671 = true := 
+  quick_part3 qset qplek qlen2 qlen1 qlen1 qtab2 qtab1 qtab1 (by decide +kernel)
+theorem block3211_0_17_34 : part kit data 2 1 1 [5, 10, 80] (win p32_0 17 17) 53924530766104297483706996080540321862805636513371 = true := 
+  quick_part3 qset qplek qlen2 qlen1 qlen1 qtab2 qtab1 qtab1 (by decide +kernel)
+theorem block3211_0_34_38 : part kit data 2 1 1 [5, 10, 80] (win p32_0 34 4) 83363493728283527996329831125814907238819441955915 = true := 
+  quick_part3 qset qplek qlen2 qlen1 qlen1 qtab2 qtab1 qtab1 (by decide +kernel)
+theorem block3211_0Join_17_38 : part kit data 2 1 1 [5, 10, 80] (win p32_0 17 21) 90519970705997009995615378353218309656797539991131 = true :=
+  splitPart (i:=17) (n:=17) (m:=4) block3211_0_17_34 block3211_0_34_38 (by decide +kernel)
+theorem block3211_0Join_0_38 : part kit data 2 1 1 [5, 10, 80] (win p32_0 0 38) 374144419156711147060143317175368453031918731001855 = true :=
+  splitPart (i:=0) (n:=17) (m:=21) block3211_0_0_17 block3211_0Join_17_38 (by decide +kernel)
+theorem head3211_0 : [[5, 10, 80]].all (rowCheck kit data bundle 3 2 1 1) = true :=
+  finishPart (a:=3) (pack:=bundle) (endPart (gs:=p32_0) (n:=38) (by decide +kernel) block3211_0Join_0_38) (by decide +kernel) (quick_full qlen2 (by decide +kernel))
+theorem head3211_0Unit : (win reps3 0 1).all (rowCheck kit data bundle 3 2 1 1) = true := by
+  rw [show win reps3 0 1 = [[5, 10, 80]] by decide +kernel]
+  exact head3211_0
+theorem block3211_1_0_18 : part kit data 2 1 1 [5, 18, 40] (win p32_1 0 18) 182619778606791271559073703318740766921946644185055 = true := 
+  quick_part3 qset qplek qlen2 qlen1 qlen1 qtab2 qtab1 qtab1 (by decide +kernel)
+theorem block3211_1_18_34 : part kit data 2 1 1 [5, 18, 40] (win p32_1 18 16) 191639000165467922830351870640470205710939685058559 = true := 
+  quick_part3 qset qplek qlen2 qlen1 qlen1 qtab2 qtab1 qtab1 (by decide +kernel)
+theorem block3211_1Join_0_34 : part kit data 2 1 1 [5, 18, 40] (win p32_1 0 34) 374144419156711147060143317175368453031918731001855 = true :=
+  splitPart (i:=0) (n:=18) (m:=16) block3211_1_0_18 block3211_1_18_34 (by decide +kernel)
+theorem head3211_1 : [[5, 18, 40]].all (rowCheck kit data bundle 3 2 1 1) = true :=
+  finishPart (a:=3) (pack:=bundle) (endPart (gs:=p32_1) (n:=34) (by decide +kernel) block3211_1Join_0_34) (by decide +kernel) (quick_full qlen2 (by decide +kernel))
+theorem head3211_1Unit : (win reps3 1 1).all (rowCheck kit data bundle 3 2 1 1) = true := by
+  rw [show win reps3 1 1 = [[5, 18, 40]] by decide +kernel]
+  exact head3211_1
+theorem block3211_2_0_18 : part kit data 2 1 1 [5, 18, 72] (win p32_2 0 18) 193924517251688703514021612228585615116135661829631 = true := 
+  quick_part3 qset qplek qlen2 qlen1 qlen1 qtab2 qtab1 qtab1 (by decide +kernel)
+theorem block3211_2_18_35 : part kit data 2 1 1 [5, 18, 72] (win p32_2 18 17) 248549742699412875245951061244164143384366513829439 = true := 
+  quick_part3 qset qplek qlen2 qlen1 qlen1 qtab2 qtab1 qtab1 (by decide +kernel)
+theorem block3211_2_35_43 : part kit data 2 1 1 [5, 18, 72] (win p32_2 35 8) 118833714313289989788301380461495103917312427799591 = true := 
+  quick_part3 qset qplek qlen2 qlen1 qlen1 qtab2 qtab1 qtab1 (by decide +kernel)
+theorem block3211_2Join_18_43 : part kit data 2 1 1 [5, 18, 72] (win p32_2 18 25) 367383456228690628805200042159446733955693003912767 = true :=
+  splitPart (i:=18) (n:=17) (m:=8) block3211_2_18_35 block3211_2_35_43 (by decide +kernel)
+theorem block3211_2Join_0_43 : part kit data 2 1 1 [5, 18, 72] (win p32_2 0 43) 374144419156711147060143317175368453031918731001855 = true :=
+  splitPart (i:=0) (n:=18) (m:=25) block3211_2_0_18 block3211_2Join_18_43 (by decide +kernel)
+theorem head3211_2 : [[5, 18, 72]].all (rowCheck kit data bundle 3 2 1 1) = true :=
+  finishPart (a:=3) (pack:=bundle) (endPart (gs:=p32_2) (n:=43) (by decide +kernel) block3211_2Join_0_43) (by decide +kernel) (quick_full qlen2 (by decide +kernel))
+theorem head3211_2Unit : (win reps3 2 1).all (rowCheck kit data bundle 3 2 1 1) = true := by
+  rw [show win reps3 2 1 = [[5, 18, 72]] by decide +kernel]
+  exact head3211_2
+theorem block3211_3_0_17 : part kit data 2 1 1 [5, 18, 160] (win p32_3 0 17) 272272701171379424509893559914456350960467163082743 = true := 
+  quick_part3 qset qplek qlen2 qlen1 qlen1 qtab2 qtab1 qtab1 (by decide +kernel)
+theorem block3211_3_17_34 : part kit data 2 1 1 [5, 18, 160] (win p32_3 17 17) 288863979474520185581830576932726160718439426784991 = true := 
+  quick_part3 qset qplek qlen2 qlen1 qlen1 qtab2 qtab1 qtab1 (by decide +kernel)
+theorem block3211_3_34_35 : part kit data 2 1 1 [5, 18, 160] (win p32_3 34 1) 187163664939859268085647477968440830330171761368131 = true := 
+  quick_part3 qset qplek qlen2 qlen1 qlen1 qtab2 qtab1 qtab1 (by decide +kernel)
+theorem block3211_3Join_17_35 : part kit data 2 1 1 [5, 18, 160] (win p32_3 17 18) 288955345633043083418111765386359653581830917684959 = true :=
+  splitPart (i:=17) (n:=17) (m:=1) block3211_3_17_34 block3211_3_34_35 (by decide +kernel)
+theorem block3211_3Join_0_35 : part kit data 2 1 1 [5, 18, 160] (win p32_3 0 35) 374144419156711147060143317175368453031918731001855 = true :=
+  splitPart (i:=0) (n:=17) (m:=18) block3211_3_0_17 block3211_3Join_17_35 (by decide +kernel)
+theorem head3211_3 : [[5, 18, 160]].all (rowCheck kit data bundle 3 2 1 1) = true :=
+  finishPart (a:=3) (pack:=bundle) (endPart (gs:=p32_3) (n:=35) (by decide +kernel) block3211_3Join_0_35) (by decide +kernel) (quick_full qlen2 (by decide +kernel))
+theorem head3211_3Unit : (win reps3 3 1).all (rowCheck kit data bundle 3 2 1 1) = true := by
+  rw [show win reps3 3 1 = [[5, 18, 160]] by decide +kernel]
+  exact head3211_3
+theorem block3211_4_0_18 : part kit data 2 1 1 [5, 72, 130] (win p32_4 0 18) 332353830350909537338930325617417387393629342924798 = true := 
+  quick_part3 qset qplek qlen2 qlen1 qlen1 qtab2 qtab1 qtab1 (by decide +kernel)
+theorem block3211_4_18_36 : part kit data 2 1 1 [5, 72, 130] (win p32_4 18 18) 65722681797603859158682289989427955125929814773759 = true := 
+  quick_part3 qset qplek qlen2 qlen1 qlen1 qtab2 qtab1 qtab1 (by decide +kernel)
+theorem block3211_4_36_37 : part kit data 2 1 1 [5, 72, 130] (win p32_4 36 1) 23384026480409375969482853793975903879914787456289 = true := 
+  quick_part3 qset qplek qlen2 qlen1 qlen1 qtab2 qtab1 qtab1 (by decide +kernel)
+theorem block3211_4Join_18_37 : part kit data 2 1 1 [5, 72, 130] (win p32_4 18 19) 89106708082010591781701493959512383224432374304767 = true :=
+  splitPart (i:=18) (n:=18) (m:=1) block3211_4_18_36 block3211_4_36_37 (by decide +kernel)
+theorem block3211_4Join_0_37 : part kit data 2 1 1 [5, 72, 130] (win p32_4 0 37) 374144419156711147060143317175368453031918731001855 = true :=
+  splitPart (i:=0) (n:=18) (m:=19) block3211_4_0_18 block3211_4Join_18_37 (by decide +kernel)
+theorem head3211_4 : [[5, 72, 130]].all (rowCheck kit data bundle 3 2 1 1) = true :=
+  finishPart (a:=3) (pack:=bundle) (endPart (gs:=p32_4) (n:=37) (by decide +kernel) block3211_4Join_0_37) (by decide +kernel) (quick_full qlen2 (by decide +kernel))
+theorem head3211_4Unit : (win reps3 4 1).all (rowCheck kit data bundle 3 2 1 1) = true := by
+  rw [show win reps3 4 1 = [[5, 72, 130]] by decide +kernel]
+  exact head3211_4
+
+end EFL13M33Three.QuadNine.OddFour.Tables.Y2

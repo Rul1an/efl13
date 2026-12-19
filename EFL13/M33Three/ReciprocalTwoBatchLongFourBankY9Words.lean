@@ -1,0 +1,183 @@
+module
+public import EFL13.M33Three.ReciprocalQuickLong
+public import EFL13.M33Three.ReciprocalTwoBatchLongFourBankY9Base
+public import EFL13.M33Three.ReciprocalTwoBatchLongFourBankY9WordBatch0
+public import EFL13.M33Three.ReciprocalTwoBatchLongFourBankY9WordBatch3
+public import EFL13.M33Three.ReciprocalTwoBatchLongFourBankY9WordBatch6
+@[expose] public section
+namespace EFL13M33Three.QuadNine.OddThree.LongRows.Joint.FourY9.Words
+open Finset LL NineRows
+open OddTwo.Small (colour col)
+open OrbitRows
+open EFLOuter (mask img emb img_mask mask_injective)
+set_option maxHeartbeats 4800000
+set_option maxRecDepth 8192
+set_option Elab.async false
+
+namespace EflAux0228
+def lp4y9p9N (bits : Nat) : Nat → Nat → List Nat
+  | 0, _ => []
+  | n+1, z => (z % (2 ^ bits)) :: lp4y9p9N bits n (z >>> bits)
+
+def lp4y9p9P (a b : Nat) : Nat → Nat → List (Nat × Nat)
+  | 0, _ => []
+  | n+1, z => (z % (2 ^ a), (z >>> a) % (2 ^ b)) :: lp4y9p9P a b n (z >>> (a+b))
+
+def lp4y9p9C : Nat → Nat → List (Fin 13 × Fin 9)
+  | 0, _ => []
+  | n+1, z =>
+    (⟨(z % 16) % 13, Nat.mod_lt _ (by decide)⟩,
+     ⟨((z >>> 4) % 16) % 9, Nat.mod_lt _ (by decide)⟩) :: lp4y9p9C n (z >>> 8)
+
+
+end EflAux0228
+open EflAux0228 (lp4y9p9N lp4y9p9P lp4y9p9C)
+def e216 : Rep := lp4y9p9N 9 23 0x40a02884220902502210882301408842180a048220c050240a03
+def d216 : Masks.Data := ⟨lp4y9p9C 14 0x6858287737563675455473824221,24,11,0x20530008ac000b42002491000d240022190024920012290021450008b8002413000b4400148300203c000b0a0020550014a40023090022430008b8000b420014a4,lp4y9p9P 32 32 7 0x3ffdbf003ffe7f003fafff003f5fff003ddff7003eeffb0037eedf003bddef0035fbdb003af7e7002f6f7f001f9fbf002fb97f001f76bf,lp4y9p9N 32 9 0x30c30c00303300003030cc000cc00c000c0cc00003303000030cc00000c33000000003⟩
+def v216 : Doubles.Fields := lp4y9p9P 9 21 24 0x3fd4080076f0101cf9a20073f28400cff208051de8101f3594003cf24401d1b10807cba4101fc78c003f2e280174708807f362101bf3060077421401eb704803fde110177083007fa80a01ebb82407ff00601bfc01407ffc03
+theorem proof216 : Sound w216 := Quick.quick_sound (D := d216) (V := v216) (E := e216) (m0 := 3) (n0 := 5) lab tri (by decide +kernel)
+
+def e218 : Rep := lp4y9p9N 9 22 0x20501442110481281108441180a0421809044180a048180a03
+def d218 : Masks.Data := ⟨lp4y9p9C 19 0x78584838472736261645352584648373721261,24,9,0xc83002014a0209090412420110b00221420440a20232010109090226400110890426400110a200c4480450c002260802091400a620,lp4y9p9P 32 32 8 0x3fdff0003feff0003dfff0003efff00037fef0003bfdf0003b6bf0003797f0001fff70002fffb00017b7b0002b7b70002ffdf0001ffef0002efff0001dfff,lp4y9p9N 32 9 0x3fc000003c03000033030000303030000f3c30000c3cc00000c03000003cf000000f0⟩
+def v218 : Doubles.Fields := lp4y9p9P 9 21 24 0x2bbf4080ffbd0138773a20b3ff2841cff9208f3f5e812f1cf940d43f2443f1d71087c7e6411fe098c0ff0ca283fe3f088bf8fe213eb83860fff321435ecf048edd3e113ffe0030bffcc0a35ef3824eddf0063ebbc814ff7f803
+theorem proof218 : Sound w218 := Quick.quick_sound (D := d218) (V := v218) (E := e218) (m0 := 3) (n0 := 5) lab tri (by decide +kernel)
+
+def e220 : Rep := lp4y9p9N 9 22 0x205014421104812811082301408842180a048220c050240c03
+def d220 : Masks.Data := ⟨lp4y9p9C 16 0x78681847174626166555747382526120,24,15,0x51210024980020a5009242005150000827003242000195004a5000240b008149000c26005260000c190032120008a90020a500015a000c580091030041490030a4002017008c8800221a008c84008185005068003222004c50,lp4y9p9P 32 32 11 0x3fdbfeff3fe7fdff3f6fffff3f9fffff3df77d573efbbeab3ddfffaf3eefff5f3ddff7bf3eeffb7f35f7b7fe3afb7bfd3bff6dff37ff9eff3b7b6ffb37b79ff71f7ddbaf2fbee75f1f71db4b2fb2e7872f5ff6fb1faff9f7,lp4y9p9N 32 15 0x3cc0330c33f3f303330c3fcc3033cc033003030c3000c0f00fc0f30c0fc000030cccfcf00c0c030c033f0c03030f0c0c00f00cf0003c30f000000033⟩
+def v220 : Doubles.Fields := lp4y9p9P 9 21 24 0xffec0803fed01073f3a2014ee284033e6a081cf748107c6b9400f1864407c7e908170f84106b0f8c01fa5c2807f9a8880fe1c2105fa68601ffa61407fcc8481d7bc1106b718301d7da0a07ff70241fbe00607ff90141adf803
+theorem proof220 : Sound w220 := Quick.quick_sound (D := d220) (V := v220) (E := e220) (m0 := 3) (n0 := 6) lab tri (by decide +kernel)
+
+def e221 : Rep := lp4y9p9N 9 22 0x205014421104812811082301408842180a048220c050240c03
+def d221 : Masks.Data := ⟨lp4y9p9C 19 0x68584828674737665646753584246352328160,24,8,0x110380424820085050108a800850504124802125004242202212404028a04124800a4900220b000c30401180a00c540,lp4y9p9P 32 32 6 0xffdb0000ffe70000d6ef0000e9df0000ebf70000d7fb00007f7f0000bfbf00007dfe0000befd000097ef00006bdf,lp4y9p9N 32 10 0xf0030000c3c00000c33000003c3c00003c030000300f00000f0300000c330000030c000000cc⟩
+def v221 : Doubles.Fields := lp4y9p9P 9 21 24 0x3f7ec080def5013c7d6a20f1fe6842c5faa08f1dfc813f08d940fe1e6443f8fe908fe378413ff0f8c0bf4ce281db36088db8fc213ff4786076f041436ece848bf72c1136ef1830fded20a3bfe7024effa2063fff9014ffff803
+theorem proof221 : Sound w221 := Quick.quick_sound (D := d221) (V := v221) (E := e221) (m0 := 3) (n0 := 6) lab tri (by decide +kernel)
+
+def e224 : Rep := lp4y9p9N 9 22 0x205014421104812811082301408842180a048220c050240c03
+def d224 : Masks.Data := ⟨lp4y9p9C 19 0x68483828774727766656251544145372628130,24,7,0x210340043030122060410c800c0450204320204320412c000881501452000c4820423200423080110d0,lp4y9p9P 32 32 7 0x3ffb00003ff700003fef00003fdf00003f5700003fab00003dbf00003e7f00003eff00003dff00001bff000027ff000027ff00001bff,lp4y9p9N 32 8 0x33cc0000303c00000fc000000c0c00000c0300000330000000cf00000033⟩
+def v224 : Doubles.Fields := lp4y9p9P 9 21 24 0x1bfac080fff9013c7f6a20f1ea6843c6f6a08717f4813b04f940fe3e2443f8fe908ba37c413ff0e8c07f4d6282ef1e888f6cec213dbc3860dff24141fdcc848ffb1c112efd1830dffd80a3b777024edde2063fff9014ffeb803
+theorem proof224 : Sound w224 := Quick.quick_sound (D := d224) (V := v224) (E := e224) (m0 := 3) (n0 := 6) lab tri (by decide +kernel)
+
+def e226 : Rep := lp4y9p9N 9 22 0x20501442110481281108441180a044180a048220c050240a03
+def d226 : Masks.Data := ⟨lp4y9p9C 16 0x68281877376616754515346382428170,24,11,0x92a0002819005098008a03002889000236002892004468001292000c45003098000067008306004891000057004d080080a9002c06004055009222004b080034a0,lp4y9p9P 32 32 13 0x3fde7e003fedbd003f77ef003fbbdf003faebf003f5d7f003d77ff003ebbff003dafbf003e5f7f0037fef7003bfdfb0037f7bf003bfb7f0035ffd7003affeb003bfdfb0037fef7001ffdff002ffeff001fabff002f57ff0016ffff0029ffff001bdb5f0027e7af,lp4y9p9N 32 10 0x333c3000300003000c33c00003c3f00000ccf00000c0030000330c00000c0c000000cc00000033⟩
+def v226 : Doubles.Fields := lp4y9p9P 9 21 24 0x77e40803ffd01062d7a200c7c684053fea081cfe88105cef9401d1e444078ee9081f2f44107f0a8c017c5e2803d168881fc7c21077670601bb261407fee8480f79c1107ff18301fed20a07be70241ffe20605ff90141bb7803
+theorem proof226 : Sound w226 := Quick.quick_sound (D := d226) (V := v226) (E := e226) (m0 := 3) (n0 := 5) lab tri (by decide +kernel)
+
+def e229 : Rep := lp4y9p9N 9 22 0x20501442110481281108441180a044210c050220a048180a03
+def d229 : Masks.Data := ⟨lp4y9p9C 19 0x78481887571756462685451584448373827241,24,10,0x431400244900145400232080232080004b20240c80104130184280430410106220410c1010609003112011112044481014142028488044890023208,lp4y9p9P 32 32 9 0xfff7b000fffb7000ff7df000ffbef000fdf9f000fef6f000fd5bf000fea7f000f5e6f000fad9f000f6bff000f97ff000e7eff000dbdff0007fbf7000bf7fb000b70ff0007b0ff,lp4y9p9N 32 7 0xc033000030f0c00030cc00000cfc00000300c00000ff000000003⟩
+def v229 : Doubles.Fields := lp4y9p9P 9 21 24 0x7dff4080fb570138df3a20a2db08418ffa208e3ffe811f1ca940d86f2443b0d5108fc7fe413fc0f8c0ff8ce283fe3f0887f8ea2136f83860fff32143ffcf048f5f3e113fff0830f5fcc0a2fb63024ffff0063fdfc814dbefc03
+theorem proof229 : Sound w229 := Quick.quick_sound (D := d229) (V := v229) (E := e229) (m0 := 3) (n0 := 5) lab tri (by decide +kernel)
+
+def e235 : Rep := lp4y9p9N 9 23 0x40a028842209025022104602811084301409044180a048180a03
+def d235 : Masks.Data := ⟨lp4y9p9C 17 0x5848381867577626167555258413726241,24,5,0x8298002423005144000a9200414501028a005288008c22010125009450,lp4y9p9P 32 32 7 0x3fb000003f7000003df000003ef000003ef000003df0000037f000003bf000003bf0000037f000001ff000002ff000002ff000001ff,lp4y9p9N 32 6 0x3300000030c000000f0000000cc0000003c00000003⟩
+def v235 : Doubles.Fields := lp4y9p9P 9 21 24 0xff7408036f7010f3f3a2038de2840f1bd20834ffe810dc779403f1d2440fc7f1081e17e410ef038c037e2e280f78e0883fe1e210fdb18602ffd01407bd70483dfda1107bd88303fbac0a0bffb02437ff0060feec8143bdec03
+theorem proof235 : Sound w235 := Quick.quick_sound (D := d235) (V := v235) (E := e235) (m0 := 3) (n0 := 5) lab tri (by decide +kernel)
+theorem batch9 : Certified part9 := by
+  intro i hi
+  simp only [part9,List.mem_cons,List.not_mem_nil,or_false] at hi
+  rcases hi with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact proof216
+  · exact proof218
+  · exact proof220
+  · exact proof221
+  · exact proof224
+  · exact proof226
+  · exact proof229
+  · exact proof235
+end EFL13M33Three.QuadNine.OddThree.LongRows.Joint.FourY9.Words
+namespace EFL13M33Three.QuadNine.OddThree.LongRows.Joint.FourY9.Words
+open Finset LL NineRows
+open OddTwo.Small (colour col)
+open OrbitRows
+open EFLOuter (mask img emb img_mask mask_injective)
+set_option maxHeartbeats 4800000
+set_option maxRecDepth 8192
+set_option Elab.async false
+
+namespace EflAux0228
+def lp4y9p10N (bits : Nat) : Nat → Nat → List Nat
+  | 0, _ => []
+  | n+1, z => (z % (2 ^ bits)) :: lp4y9p10N bits n (z >>> bits)
+
+def lp4y9p10P (a b : Nat) : Nat → Nat → List (Nat × Nat)
+  | 0, _ => []
+  | n+1, z => (z % (2 ^ a), (z >>> a) % (2 ^ b)) :: lp4y9p10P a b n (z >>> (a+b))
+
+def lp4y9p10C : Nat → Nat → List (Fin 13 × Fin 9)
+  | 0, _ => []
+  | n+1, z =>
+    (⟨(z % 16) % 13, Nat.mod_lt _ (by decide)⟩,
+     ⟨((z >>> 4) % 16) % 9, Nat.mod_lt _ (by decide)⟩) :: lp4y9p10C n (z >>> 8)
+
+
+end EflAux0228
+open EflAux0228 (lp4y9p10N lp4y9p10P lp4y9p10C)
+def e236 : Rep := lp4y9p10N 9 23 0x40a02884220902502210882301408842180a048220c048180a03
+def d236 : Masks.Data := ⟨lp4y9p10C 17 0x8848382857271766166525841463134281,24,13,0x88a40052500089a00052110092240108920089a0004246008059005086004a060011490050a4000253011148008a0500481900222600522400844900464100308600240b0049a00089a0011052,lp4y9p10P 32 32 10 0x3ffddff03ffeeff03ff57ef03ffabdf03fdaebf03fe5d7f03fedfff03fdefff03ddbfdb03ee7fe7037ef66b03bdf99701ffeff702ffdffb016fffbf029fff7f02fefcff01fdfcff02fe6b7f01fd97bf,lp4y9p10N 32 12 0x3c00cc0033c000300f0030c00c0000f00300c03000cccfc000c030c0003cc30000330f00003000f0000f33c0000cfc0⟩
+def v236 : Doubles.Fields := lp4y9p10P 9 21 24 0xebb40801fff010d1f9a203c2ea840f1ff2081c7bc810f6679401f9b8440ea5f108379fe410df878c01fe24280f79f0883fe7e210ebc18603ff9a140bfe60483fa8e110f7f88303ffe40a0bff882437ff8060ebde8143f5d403
+theorem proof236 : Sound w236 := Quick.quick_sound (D := d236) (V := v236) (E := e236) (m0 := 3) (n0 := 5) lab tri (by decide +kernel)
+
+def e237 : Rep := lp4y9p10N 9 23 0x40a02884220902502210882301408842180a048220c050240c05
+def d237 : Masks.Data := ⟨lp4y9p10C 17 0x5838186757277656166535153463828120,24,7,0x549001210500624201081c006212001449001429008982008a0c01202300802b004a90012144005490,lp4y9p10P 32 32 8 0x3ff700003ffb00003fee00003fdd00003dfb00003ef700003dbf00003e7f000037ef00003bdf00003bdf000037ef00003a7f000035bf00001fdb00002fe7,lp4y9p10N 32 6 0x300300000f3000000c3c00000c03000000f0000000cc⟩
+def v237 : Doubles.Fields := lp4y9p10P 9 21 24 0x1dfec0803eed010c36ba20387f6840a3d6a0838ffc810fc779402f156440ec3a9083f1f0410fb870c03fe22280768e8883f63c210fdf38603bec6140df668481dbdc11076f98303ffea0a0bfd30243eff0060df6d0143fff803
+theorem proof237 : Sound w237 := Quick.quick_sound (D := d237) (V := v237) (E := e237) (m0 := 5) (n0 := 6) lab tri (by decide +kernel)
+
+def e240 : Rep := lp4y9p10N 9 22 0x205014421104812811084411808842180a048220c050240c05
+def d240 : Masks.Data := ⟨lp4y9p10C 19 0x78683828572717763665552584348353721160,24,8,0x210a80404430200ca0112140118410201340121030200b400c2240204c800c02304264000c244021890011888042510,lp4y9p10P 32 32 7 0xff5f0000ffaf0000f5bb0000fa770000dfbf0000ef7f0000eeef0000dddf00007bff0000b7ff00009ff700006ffb0000afff00005fff,lp4y9p10N 32 9 0xfccc0000c0f000003f0c0000300f00000ccf00000c30000003f00000030300000033⟩
+def v240 : Doubles.Fields := lp4y9p10P 9 21 24 0x1f7ac080fffd012c6f3220d17b6843c7d6a0870ff4813a98f940f65e6442f8fe108fe75c413f60e8c0ff8ce281fa3c888df0bc211fbc1860bfb34143ffce848f7d2c113fff1830df78a0a3afb3024ebef2063f7fc014ffff803
+theorem proof240 : Sound w240 := Quick.quick_sound (D := d240) (V := v240) (E := e240) (m0 := 5) (n0 := 6) lab tri (by decide +kernel)
+
+def e242 : Rep := lp4y9p10N 9 23 0x40a028842209025022108602811084301409044180a048180a03
+def d242 : Masks.Data := ⟨lp4y9p10C 17 0x8848281867573766564675453414838260,24,9,0x250500482a0040c9000a34010829005052004a4200248500288500510a0030520085090048c4011128003094004522002a30008548,lp4y9p10P 32 32 8 0x3ffef0003ffdf0003fbff0003f7ff0003ddbf0003ee7f0003ef7f0003dfbf00037ddb0003bee70001fff70002fffb00019fff00026fff0002e6ff0001d9ff,lp4y9p10N 32 11 0x3cc0300030f300003030c0000fc000000f0300000c03300000fc000000c0c000000cc000000c30000003f⟩
+def v242 : Doubles.Fields := lp4y9p10P 9 21 24 0x6ff40803f7d010d1fda202c6ba840f1dfa081c7f08107e309403f87a440de3f9083f8fc410dfc38c03db342807fcc8883f71c210ffd18603dbc8140bfa38483edcc110eff88303edf60a0bfad0243f7da060dffe0143bfec03
+theorem proof242 : Sound w242 := Quick.quick_sound (D := d242) (V := v242) (E := e242) (m0 := 3) (n0 := 5) lab tri (by decide +kernel)
+
+def e243 : Rep := lp4y9p10N 9 22 0x20501442110481281108441180a044210c050220c050240c03
+def d243 : Masks.Data := ⟨lp4y9p10C 19 0x88683818574766461635158414736332127180,24,8,0x4492020a41044a4002242800d08204092800d2010120920402160209880100530224a001200700c890043220024908,lp4y9p10P 32 32 8 0xffeb0000ffd70000fdfb0000fef70000feff0000fdff0000f7be0000fb7d0000d7ff0000ebff00006f7f00009fbf0000bbff000077ff00009fd700006feb,lp4y9p10N 32 7 0xccc00000c3cc0000300300000f0c00000c3c00000330000000f0⟩
+def v243 : Doubles.Fields := lp4y9p10P 9 21 24 0x1ffec080fffd0138d45a2073ee48434efaa08b1fdc813709b940fc7a2441f1be108f47fc413de1f8c07f89c282f676888ff9b8213ff87860bde46143ff9e848fae7c113dfe1830faf9a0a37ee3024fffe2063fff9014ef57003
+theorem proof243 : Sound w243 := Quick.quick_sound (D := d243) (V := v243) (E := e243) (m0 := 3) (n0 := 6) lab tri (by decide +kernel)
+
+def e246 : Rep := lp4y9p10N 9 23 0x409108441204a04421104602811084301409044180a048180a03
+def d246 : Masks.Data := ⟨lp4y9p10C 14 0x8858382877673616351584836270,24,15,0x116400041b00051500128a00109500056800114500062a000591000a4600109500046a002262001198000561001286001216000949001164000499000495001262000594001069000a4a000585000a1a00216100119400062a,lp4y9p10P 32 32 11 0x3fffd77f3fffebbf3ffdff7f3ffeffbf3fdfefff3fefdfff3df7f7ff3efbfbff3ebbff7f3d77ffbf37ff6dff3bff9eff37d67fef3be9bfdf3bfffebf37fffd7f3bbfdfd7377fefeb1befbff727df7ffb2fdf7b9e1fefb76d,lp4y9p10N 32 10 0x30c0300c0c3030300c00000303000cc000c0c0300030c3000030003c000c03000003000c00030003⟩
+def v246 : Doubles.Fields := lp4y9p10P 9 21 24 0x1ffc08007fd0101a2da20059fa8401c7fa08039e48101d9b94003e624401e9f10805e7c41017e38c0077962800fe188807d982101ef906007fea1401f7a84806eac1101fd483005ff60a01ffd02406eba0601dfe01407f5c03
+theorem proof246 : Sound w246 := Quick.quick_sound (D := d246) (V := v246) (E := e246) (m0 := 3) (n0 := 5) lab tri (by decide +kernel)
+
+def e247 : Rep := lp4y9p10N 9 23 0x40a02884220902502210882301408842180a048220a048180a03
+def d247 : Masks.Data := ⟨lp4y9p10C 17 0x8878581867574756166555441483638252,24,15,0x105050088a80091480044920091090006920090580022a20111600086060085090028a20084460001a90111600088920090580045820032280104540045880082160020660085810030290080560028a2010415005128008690,lp4y9p10P 32 32 6 0x3fff7ddf3fffbeef3d6db9fe3e9e76fd3bbde69f377ed96f1a9aefff2565dfff2c5ddd7f1caeeebf24f35f6318f3af93,lp4y9p10N 32 12 0x3c0ff0fc330c030f303f00c0300f03cc30000c030fccf0030f0033000cf0ff0300c0c0300030c0cc00300c3000000c0c⟩
+def v247 : Doubles.Fields := lp4y9p10P 9 21 24 0xfffc0801ef7010b1f9a20385d884071faa083c7fe8107e629403d8f0440fc6f9082f9fe410ff878c03bc46280bf9f8881fe6a210ffe18602ff98140f7a584836b1c110fff803036b640a0fde98243fff8060fffe0143bdde03
+theorem proof247 : Sound w247 := Quick.quick_sound (D := d247) (V := v247) (E := e247) (m0 := 3) (n0 := 5) lab tri (by decide +kernel)
+theorem batch10 : Certified part10 := by
+  intro i hi
+  simp only [part10,List.mem_cons,List.not_mem_nil,or_false] at hi
+  rcases hi with rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact proof236
+  · exact proof237
+  · exact proof240
+  · exact proof242
+  · exact proof243
+  · exact proof246
+  · exact proof247
+end EFL13M33Three.QuadNine.OddThree.LongRows.Joint.FourY9.Words
+namespace EFL13M33Three.QuadNine.OddThree.LongRows.Joint.FourY9.Words
+open Finset LL NineRows
+open OddTwo.Small (colour col)
+open OrbitRows
+open EFLOuter (mask img emb img_mask mask_injective)
+set_option maxHeartbeats 4800000
+set_option maxRecDepth 8192
+set_option Elab.async false
+theorem allSound : Certified ids :=
+  (join (join (join batch0 batch1) (join batch2 (join batch3 batch4))) (join (join batch5 (join batch6 batch7)) (join batch8 (join batch9 batch10))))
+
+theorem atBit {k : ℕ} (hk : usable k = true) :
+    firstNine.map (back k) = firstNine ∧ send (back k) (base roots) = base roots ∧
+      Works firstNine (base roots) (colour (ink k)) ∧
+      ∃ P, LongBranches (base roots) (colour (ink k)) 0 P :=
+  access allSound hk
+
+theorem atKey {k : ℕ} (hk : k ∈ keys) :
+    firstNine.map (back k) = firstNine ∧ send (back k) (base roots) = base roots ∧
+      Works firstNine (base roots) (colour (ink k)) ∧
+      ∃ P, LongBranches (base roots) (colour (ink k)) 0 P :=
+  atBit (List.all_eq_true.mp hits _ hk)
+
+end EFL13M33Three.QuadNine.OddThree.LongRows.Joint.FourY9.Words

@@ -1,0 +1,28 @@
+module
+public import EFL13.F2Q0.ColorBitCheck
+@[expose] public section
+
+namespace EFLMixedLong
+open EFLTwoFivesTwoQuads EFLPacked
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+
+def core410 : Core := [31, 736, 2369, 4482, 7680]
+def cs410 : List Nat := [31, 736, 2369, 4482, 7680, 33, 1057, 4129, 129, 1153, 513, 1025, 4097, 34, 1058, 2082, 66, 1090, 514, 1026, 2050, 36, 292, 1060, 2084, 4132, 68, 1092, 4164, 132, 1156, 2180, 260, 772, 1284, 516, 1028, 2052, 4100, 40, 296, 1064, 2088, 4136, 72, 1096, 4168, 136, 1160, 2184, 264, 776, 1288, 520, 1032, 2056, 4104, 48, 304, 1072, 2096, 4144, 80, 1104, 4176, 144, 1168, 2192, 272, 784, 1296, 528, 1040, 2064, 4112, 288, 1312, 1056, 2080, 4128, 1088, 4160, 1152, 2176, 768, 1280]
+def W410 : Nat := 86
+def K410 : Nat := 0xffbeffffbfffeffffffffffffdffff7fffdffffffffffffdffff7fffdffffffffffffbfffeffffbffffdfffffffbfffeffffbffffffffffff7fffdffff7fdffffffffff7fffdffff7fffdfffffffeffffbfffeff7fffffbfffdffff7fffdfefefdfd7bff3effcfbff3fbfbfffbfffeffffbfffeffffffffffedfffffffffffffffffffdfbffffffffffffffffffbb77ffffffffffffffffff7ffffffffffffffffdfeecb73effffbffffffffbffcbfefdffff7fffffffffff9ffbffffffffffffffdff7e7bff7fffdffffffffbfeb577feffffbffffdffffffcfffffffffffffffffdfbff1fffbfffeffffffffbfaeadfff7fffdff7ffffffffe7ffffffffffffffffdeffb87ffdffff7fffdfffbdf7d1fffbfffeff7fffff3aed27fff7fffdfefefffe78fc5fffeffffbfffffffffff0ffffffffffffffffffffffffb7fffffffffffffffffff7effffffffffffffffffeeddffffffffffffffffffdffffffffffffdfefbfffb2dcfbffffffffbfff7fff2ffbf7fffffffffffffffe7feffffffffffdfffdffdf9effdffffffffbfffbffad5dffbffffdfffffffffff3ffffffffffffdfffefeffc7ffeffffffffbfffdfebab7ffdff7fffffffffffff9ffffffffffffdffff7bfee1fff7fffdfffbfffef7df47ffeff7fffff3fffdebb49fffdfefefffe7fffbe3f17fffbfffffffffffffffc3fffffffffffffffffffffffedfffffffffffffffffffdfbffffffffffffffffffbb77ffffffffffffffffff7fffffffdfefbfffefffecb73fffffbfff7fffdfffcbfeffffffffffffffffff9ffbfffffdfffdffff7ff7e7bffffffbfffbfffeffeb577ffdfffffffffffffffcffffffffdfffeffffbfbff1fffffffbfffdffff7faeadf7fffffffffffffffffe7fffffffdffff7fffdeffb87ffdfffbfffeffffbdf7d1f7fffff3fffdffff7aed27efefffe7fffbfffef8fc5ffffffffffffffffffff0fffffffffffffffffffffff7ffffffffffffffffffff6ffffffffffffffffffffffffffbfffdffff7fffdfdaffffffffffffffffffffdfffffeffffbfffeffffbbe7ffffcffff7fffdffff755fbffffffffffffffffffcfffffffffffffffffffffff7ffffffffffffffffffff6fffffffffffffffffffffffefffeffffbfffeffffdaffffffffffffffffffffdfffdffff7fffdffff7ffbe7ffcffff7fffdffff7fb55ffffffffffffffffffffcfffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+def C410 : Nat := 0x54a4d231348c4d23292972018d00434010d0044041e1108184206108184420c7a9314a8852a214a88a495a0610038400e100380c427a631454851521454894a5609f0047c011f004783c1e88ba082e820ba082f060f6972512d944b6512daaaac95c134b24d2c934b2aaabec381c0e8703a1c0e8383b8283fedf004840120010992117dfba08108204420056536bb76512214488a4a51401d7ff8a000280010104d52e8b724d231348ca4a5d807c3fe8d004340110107f01f8ffa1c01070040000d1117c7ba06108184420c7e936b17652a214a88a495b301fc7f80e000380000c2c183fe1f0038400e03109f98dae8d94548515225295c307fe3e0070001c03000709effb04011f004783c1ec8bdf7c0820ba082f060f7973aed0144b6512daaaacf0e78fc01c0e8703a0e0ef03ffff00003e000f83838c2840120ffb7c01200109921082045f7ee82044200565314489aedd94488a4a51400280075ffe280010104d529348da2dc9348ca4a5d806340170ffa340110107f0187005e3fe870040000d11081845f1ee8184420c7e9314a89ac5d94a88a495b30003807f1fe0380000c2c18400e0ff87c00e03109f98c51526ba36515225295c30001c1ff8f801c03000709f0047bfec1004783c1ec8ba082f7df02082f060f7972512debb40512daaaacf0e0703be3f00703a0e0ef03e000ffffc0000f83838c284012100483fede010992108204208117dfbc20056531448851226bb76a4a5140028000a001d7ff90104d529348c4d2368b72a4a5d80634010d005c3fe90107f01870041c0178ffa0000d1108184206117c7bc20c7e9314a8852a26b176a495b300038000e01fc7f800c2c18400e100383fe1e3109f98c515214549ae8da5295c30001c000707fe3e3000709f0047c011effb003c1ec8ba082e820bdf7c1060f7972512d944b7aed02aaacf0e0703a1c0ef8fc00e0ef03e000f8003ffff003838c8420810820420810f601d94c512214488512256a965000a00028000a001be41b98c515214548515252a97c30001c00070001c1ce00f22e820ba082e820bbc03fe5c944b6512d944b750abb03e000f8003e000ffc03ac284012100484012000f7d94c51221448851222956d5000a00028000a00041bf7a4c52a214a8852a22952fcc000e00038000e0001cef09f0047c011f004783bc7e5c944b6512d944b6ab51703e000f8003e000f83fc1fff7edb9fb6e7edb9edecefa71fc947f251fc97fce5fb5a79d49e75279d539ffb7fe2bff8affe2bff9f9ff0007ffffffffffffffffec
+theorem hcs410 : rootActive core410 = cs410 := by decide +kernel
+theorem tab410 : EFLBitCheck.tabOK cs410 W410 K410 C410 = true := by decide +kernel
+
+def P410_0 : Nat := 0x8602101c012401600d0c01b025009000a1005c03c007807801204e02900b04006400e04202780500900350e02b015004402605400e809c380ec02e00e00300cc0a205302680c84812c08201a0020400e011808a03a01300dc0880081004000f8130068029014009402403e12031011005801804701000bc0202003003f01681400140150018701e80c006c02301c80083015400200007a
+def T410_0 : Tree := (decode 1 P410_0).1
+theorem ok410_0 : EFLBitCheck.accepted cs410 W410 K410 C410 (2 ^ cs410.length - 1) T410_0 = true := by decide +kernel
+
+theorem colour410 {Q : Finset (Finset (Fin 13))}
+    (size : ∀ L ∈ Q, 2 ≤ L.card)
+    (linear : ∀ L ∈ Q, ∀ M ∈ Q, L ≠ M → (L ∩ M).card ≤ 1)
+    (shape : (Q.filter (4 ≤ ·.card)).image EFLMask.mask = core410.toFinset) :
+    ∃ c : ↥Q → Fin 13, ∀ L M, L ≠ M → (∃ x, x ∈ L.val ∧ x ∈ M.val) → c L ≠ c M :=
+  EFLBitCheck.colours_of_core size linear shape hcs410 tab410 ok410_0
+end EFLMixedLong

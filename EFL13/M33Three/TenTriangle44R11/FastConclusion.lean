@@ -1,0 +1,262 @@
+module
+public import Mathlib.Tactic.FinCases
+public import EFL13.M33Three.TenTriangle44R11.Fast000
+public import EFL13.M33Three.TenTriangle44R11.Fast008
+public import EFL13.M33Three.TenTriangle44R11.Fast016
+public import EFL13.M33Three.TenTriangle44R11.Fast024
+public import EFL13.M33Three.TenTriangle44R11.Fast032
+public import EFL13.M33Three.TenTriangle44R11.Fast040
+public import EFL13.M33Three.TenTriangle44R11.Fast048
+public import EFL13.M33Three.TenTriangle44R11.Fast056
+public import EFL13.M33Three.TenTriangle44R11.Fast064
+public import EFL13.M33Three.TenTriangle44R11.Fast072
+public import EFL13.M33Three.TenTriangle44R11.Fast080
+public import EFL13.M33Three.TenTriangle44R11.Fast088
+public import EFL13.M33Three.TenTriangle44R11.Fast096
+public import EFL13.M33Three.TenTriangle44R11.Fast104
+public import EFL13.M33Three.TenTriangle44R11.Fast112
+
+@[expose] public section
+namespace EFL13M33Three.TenTriangle44R11
+open EFL13Geometry EFL13M33Stars ExtraPalette Triangle Triangle.Packed
+set_option maxHeartbeats 0
+set_option maxRecDepth 8192
+theorem colourFast : ThreeSol core := by
+  apply ordered_solve xs plans matrix coverage (List.all_eq_true.mp valid_plans)
+  · change ∀ i : Fin 115, _
+    intro i
+    fin_cases i
+    · exact fr0
+    · exact fr1
+    · exact fr2
+    · exact fr3
+    · exact fr4
+    · exact fr5
+    · exact fr6
+    · exact fr7
+    · exact fr8
+    · exact fr9
+    · exact fr10
+    · exact fr11
+    · exact fr12
+    · exact fr13
+    · exact fr14
+    · exact fr15
+    · exact fr16
+    · exact fr17
+    · exact fr18
+    · exact fr19
+    · exact fr20
+    · exact fr21
+    · exact fr22
+    · exact fr23
+    · exact fr24
+    · exact fr25
+    · exact fr26
+    · exact fr27
+    · exact fr28
+    · exact fr29
+    · exact fr30
+    · exact fr31
+    · exact fr32
+    · exact fr33
+    · exact fr34
+    · exact fr35
+    · exact fr36
+    · exact fr37
+    · exact fr38
+    · exact fr39
+    · exact fr40
+    · exact fr41
+    · exact fr42
+    · exact fr43
+    · exact fr44
+    · exact fr45
+    · exact fr46
+    · exact fr47
+    · exact fr48
+    · exact fr49
+    · exact fr50
+    · exact fr51
+    · exact fr52
+    · exact fr53
+    · exact fr54
+    · exact fr55
+    · exact fr56
+    · exact fr57
+    · exact fr58
+    · exact fr59
+    · exact fr60
+    · exact fr61
+    · exact fr62
+    · exact fr63
+    · exact fr64
+    · exact fr65
+    · exact fr66
+    · exact fr67
+    · exact fr68
+    · exact fr69
+    · exact fr70
+    · exact fr71
+    · exact fr72
+    · exact fr73
+    · exact fr74
+    · exact fr75
+    · exact fr76
+    · exact fr77
+    · exact fr78
+    · exact fr79
+    · exact fr80
+    · exact fr81
+    · exact fr82
+    · exact fr83
+    · exact fr84
+    · exact fr85
+    · exact fr86
+    · exact fr87
+    · exact fr88
+    · exact fr89
+    · exact fr90
+    · exact fr91
+    · exact fr92
+    · exact fr93
+    · exact fr94
+    · exact fr95
+    · exact fr96
+    · exact fr97
+    · exact fr98
+    · exact fr99
+    · exact fr100
+    · exact fr101
+    · exact fr102
+    · exact fr103
+    · exact fr104
+    · exact fr105
+    · exact fr106
+    · exact fr107
+    · exact fr108
+    · exact fr109
+    · exact fr110
+    · exact fr111
+    · exact fr112
+    · exact fr113
+    · exact fr114
+  · change ∀ i : Fin 115, _
+    intro i
+    fin_cases i
+    · exact ft0
+    · exact ft1
+    · exact ft2
+    · exact ft3
+    · exact ft4
+    · exact ft5
+    · exact ft6
+    · exact ft7
+    · exact ft8
+    · exact ft9
+    · exact ft10
+    · exact ft11
+    · exact ft12
+    · exact ft13
+    · exact ft14
+    · exact ft15
+    · exact ft16
+    · exact ft17
+    · exact ft18
+    · exact ft19
+    · exact ft20
+    · exact ft21
+    · exact ft22
+    · exact ft23
+    · exact ft24
+    · exact ft25
+    · exact ft26
+    · exact ft27
+    · exact ft28
+    · exact ft29
+    · exact ft30
+    · exact ft31
+    · exact ft32
+    · exact ft33
+    · exact ft34
+    · exact ft35
+    · exact ft36
+    · exact ft37
+    · exact ft38
+    · exact ft39
+    · exact ft40
+    · exact ft41
+    · exact ft42
+    · exact ft43
+    · exact ft44
+    · exact ft45
+    · exact ft46
+    · exact ft47
+    · exact ft48
+    · exact ft49
+    · exact ft50
+    · exact ft51
+    · exact ft52
+    · exact ft53
+    · exact ft54
+    · exact ft55
+    · exact ft56
+    · exact ft57
+    · exact ft58
+    · exact ft59
+    · exact ft60
+    · exact ft61
+    · exact ft62
+    · exact ft63
+    · exact ft64
+    · exact ft65
+    · exact ft66
+    · exact ft67
+    · exact ft68
+    · exact ft69
+    · exact ft70
+    · exact ft71
+    · exact ft72
+    · exact ft73
+    · exact ft74
+    · exact ft75
+    · exact ft76
+    · exact ft77
+    · exact ft78
+    · exact ft79
+    · exact ft80
+    · exact ft81
+    · exact ft82
+    · exact ft83
+    · exact ft84
+    · exact ft85
+    · exact ft86
+    · exact ft87
+    · exact ft88
+    · exact ft89
+    · exact ft90
+    · exact ft91
+    · exact ft92
+    · exact ft93
+    · exact ft94
+    · exact ft95
+    · exact ft96
+    · exact ft97
+    · exact ft98
+    · exact ft99
+    · exact ft100
+    · exact ft101
+    · exact ft102
+    · exact ft103
+    · exact ft104
+    · exact ft105
+    · exact ft106
+    · exact ft107
+    · exact ft108
+    · exact ft109
+    · exact ft110
+    · exact ft111
+    · exact ft112
+    · exact ft113
+    · exact ft114
+end EFL13M33Three.TenTriangle44R11

@@ -1,0 +1,8 @@
+module
+public import EFL13.M33Three.ReciprocalTwoBatchJoint3H02Head
+@[expose] public section
+namespace EFL13M33Three.QuadNine.OddTwo.Small.Range.Fast4.HeadThree.H2
+set_option maxHeartbeats 9600000
+set_option maxRecDepth 8192
+theorem test : Traces (voters.length+1) xs ys := concrete (by decide +kernel)
+end EFL13M33Three.QuadNine.OddTwo.Small.Range.Fast4.HeadThree.H2

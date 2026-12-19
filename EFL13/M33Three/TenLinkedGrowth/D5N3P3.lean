@@ -1,0 +1,13 @@
+module
+public import EFL13.M33Three.TenLinkedGrowth.Data
+
+@[expose] public section
+namespace EFL13M33Three.TenLinkedGrowth
+open EFL13M33Three.TenTwo
+set_option maxHeartbeats 0
+set_option maxRecDepth 8192
+def linkss5_3_12 : List Link := [⟨3,4,1,3582863703552528,3582863703552528⟩,⟨3,5,11,1220975898378768,939500922225168⟩,⟨3,12,11,3282623728435728,1068353911603728⟩,⟨4,5,11,1220975898931728,1220975898931728⟩,⟨4,12,11,3282623728988688,1349828888310288⟩,⟨5,12,14,3582863703552528,3582863703552528⟩]
+theorem coverss5_3_12 : Step s5_3_12 layer5_4 := step_of_checked (links := linkss5_3_12) (by decide +kernel)
+def linkss5_3_13 : List Link := [⟨3,4,2,3582863668040208,3582863668040208⟩,⟨3,5,12,3582863669944848,3582863653356048⟩,⟨3,6,12,3582863685673488,3582863654339088⟩,⟨4,5,12,3582863670129168,3582863670129168⟩,⟨4,6,12,3582863685857808,3582863671112208⟩]
+theorem coverss5_3_13 : Step s5_3_13 layer5_4 := step_of_checked (links := linkss5_3_13) (by decide +kernel)
+end EFL13M33Three.TenLinkedGrowth

@@ -1,0 +1,22 @@
+module
+public import EFL13.M29Three.A01
+@[expose] public section
+namespace EFLM29Three.V01_00
+open EFLM29Three.Check EFLM29Three.Geometry
+open EFLM30Two.Transport (Sol)
+set_option maxHeartbeats 0
+set_option maxRecDepth 32000
+open EFLM29Three.A01
+def a0 : List Nat := [15,23,27,29,30,39,43,45,46,51,53,54,57,58,60,71,75,77,78,83,85,86,89,90,92,99,101,102,105,106,108,113,114,116,120,156,172,180,184,204,212,216,228,232,240,519,523,525,526,531,533,534,537,538,540,547,549,550,553,554,556,561,562,564]
+private def rs0 : List Entry := []
+theorem c0 : Covered es (part o f a0 qs) := certify es classes accepted rs0 (by decide +kernel) (by decide +kernel)
+def a1 : List Nat := [568,579,581,582,585,586,588,593,594,596,600,609,610,612,616,624,652,660,664,676,680,688,708,712,720,736,1031,1035,1037,1038,1043,1045,1046,1049,1050,1052,1059,1061,1062,1065,1066,1068,1073,1074,1076,1080,1091,1093,1094,1097,1098,1100,1105,1106,1108,1112,1121,1122,1124,1128,1136,1164,1172,1176]
+private def rs1 : List Entry := []
+theorem c1 : Covered es (part o f a1 qs) := certify es classes accepted rs1 (by decide +kernel) (by decide +kernel)
+def a2 : List Nat := [1188,1192,1200,1220,1224,1232,1248,1539,1541,1542,1545,1546,1548,1553,1554,1556,1560,1569,1570,1572,1576,1584,1601,1602,1604,1608,1616,1632,1668,1672,1680,1696,1728,1920,2055,2059,2061,2062,2067,2069,2070,2073,2074,2076,2083,2085,2086,2089,2090,2092,2097,2098,2100,2104,2115,2117,2118,2121,2122,2124,2129,2130,2132,2136]
+private def rs2 : List Entry := []
+theorem c2 : Covered es (part o f a2 qs) := certify es classes accepted rs2 (by decide +kernel) (by decide +kernel)
+def a3 : List Nat := [2145,2146,2148,2152,2160,2188,2196,2200,2212,2216,2224,2244,2248,2256,2272,2563,2565,2566,2569,2570,2572,2577,2578,2580,2584,2593,2594,2596,2600,2608,2625,2626,2628,2632,2640,2656,2692,2696,2704,2720,2752,2944,3075,3077,3078,3081,3082,3084,3089,3090,3092,3096,3105,3106,3108,3112,3120,3137,3138,3140,3144,3152,3168,3204]
+private def rs3 : List Entry := []
+theorem c3 : Covered es (part o f a3 qs) := certify es classes accepted rs3 (by decide +kernel) (by decide +kernel)
+end EFLM29Three.V01_00

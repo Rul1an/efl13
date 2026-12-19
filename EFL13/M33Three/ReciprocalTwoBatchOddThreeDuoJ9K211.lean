@@ -1,0 +1,29 @@
+module
+public meta import RecBits
+public import EFL13.M33Three.ReciprocalTwoBatchOddThreeDuoCells
+public import EFL13.M33Three.ReciprocalTwoBatchOddThreeDuoSearch
+@[expose] public section
+
+namespace EFL13M33Three.QuadNine.OddThree.OrbitRows.X3.Duo.J9K211
+open Finset LL
+set_option maxHeartbeats 4800000
+set_option maxRecDepth 8192
+def edges : List ℕ := [40, 132, 192, 6, 9, 10, 24, 33, 80, 129, 160, 257, 17, 18, 20, 66, 68, 3, 48, 72, 130, 5, 34]
+def live : ℕ := 0x1fffffffffffffff
+def bits : List ℕ := [(recBits% 12 0x1d63d58c8ac72b58b569f59ed9db9ce9cb9c68138017fa7f27f07e968b68968868067e62e62d62c6176166105ff5f95f85f74c34bb4ba4b94b84b64b44b34b029728d28c27a27927226f16c16b15f15815115014f145143139138136),
+  (recBits% 13 0x30f6879c26a13309884b42520f107683a41ca0e2edf76abb51d90d8e6c4b621afcd626b0b579940c9f64b324191cc7a63cb1e18eac705b12d816a6b525a7a7f93e09e94f1277d3b09c940aa0490227ff3ff1fd4fe87ef3531a88d1467f33e184c96a29c),
+  (recBits% 13 0x334c9a5cd2a6913469a1ccc665f32c995cc9a64331d98e4c6a62f31698a4c466092fe97e4bce5db2e396f4b6e5a71d78ea47263891a78d2c65631b18b8c546222fd17a8bcc5e22ef1748b9c49223f11988c41ea0e6ef57793bc1dbad8f5abad456a09dd),
+  0x0,
+  0x0,
+  (recBits% 11 0xffcff7fe7f5fe2fbfa0f18e2fc5188707e08c052fe564a494127e4cc9792723e43a9d526a4147a8a512a1541a824fa9c534a664ca98cb51682ce598b29632c2580ae15b2b455caa95329051ca31422784ec9d137),
+  (recBits% 12 0x1c85c82c80c7cc66b55b47a01a009ff9fd9f89e49e09de9d49d39ca9c58007f77ed7ea7e16a869b69669468c68268167b67767667262662362261e61d6155fb5f64bd4bc4b24b149e49d49849129929629429229128828627726d26b),
+  (recBits% 12 0x1f00ee8ee7edad8bd7fd7dd77d76d75d74d72d70d6ed6dd5ac9dc99c93c88c87c7dc74c6ec6cc68c64b6fb6eb6bb69b5fb4eb4ab46b44b42b41b3ab389f39d79d29d19c88148088056a16a069c69969868f67867567062962561b600),
+  (recBits% 13 0x312288ec456229112888442a213107882c4121f30f0877c3b61590ab853429614909d849c24a11d089844421e10d08584242020f6f0277f3bf1deeeee7753b85daeecd7663b19b22d876bdb5a1ac0c765b0ad79680b3f59e2cd96689f24f2a00cfd069f),
+  (recBits% 13 0x334599dccda65132398c4c3a61730597d4be25e12ee9754ba65d12e79714b865b52d88ecc75a3a71cc8e5471a3871bb8d6469a34519f8cf466232318e8c3c6123071818bfc5ae2cf11a88743ee1dd0ad853c209de8ed37693b3dd8ed856bc35a96c6b3e)]
+def table : Flags := fun i r x =>
+  ((bits.getD (5*i+r) 0) >>> (61 * (9*x.1.val + x.2.val))) &&& live
+
+theorem solved : Success w9 3 p9 2 1 1 :=
+  byBank (E:=edges) (live:=live) (F:=table)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+end EFL13M33Three.QuadNine.OddThree.OrbitRows.X3.Duo.J9K211

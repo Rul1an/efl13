@@ -1,0 +1,94 @@
+version: v0.4
+project:
+  name: The Erdős–Faber–Lovász conjecture for thirteen cliques of order thirteen
+  description: >-
+    A Lean 4 proof of the case n = 13 of the Erdős–Faber–Lovász conjecture (Erdős problem 19).
+    Take thirteen cliques of order thirteen whose vertex sets cover the vertex type and any two
+    of which share at most one vertex. The theorem states that the union graph has chromatic
+    number exactly thirteen, for every such configuration and every vertex type. The lower bound
+    comes from a single clique. For the upper bound the development represents each shared vertex by the
+    set of cliques containing it. Completing uncovered pairs gives a linear space on thirteen
+    points. Its lines must receive thirteen colours at most, with distinct colours on
+    intersecting lines. The proof splits the linear spaces by the number and sizes of
+    their lines, reduces each family by structural arguments, and settles the remaining cases
+    with finite certificates checked by the Lean kernel. The scope is the fixed order thirteen.
+    Nothing is claimed for other orders.
+  authors: ["Roel Schuurkes"]
+  responsible_maintainers: ["Roel Schuurkes"]
+  license: Apache-2.0
+classification:
+  arxiv: [math.CO]
+  msc2020: ["05C15", "05C65"]
+sources:
+  - title: "Proof of the Erdős–Faber–Lovász conjecture for n = 13 (this repository)"
+    type: original-proof
+    authors: ["Roel Schuurkes"]
+    relationship: other
+    note: "The proof was developed for this formalisation and has no prior written source. To the author's knowledge it is the first proof of the case n = 13. A literature search on 17 and 18 December 2026 (erdosproblems.com/19, arXiv, the Formal Conjectures repository and the Palomar Registry) found complete proofs only for n ≤ 10 and n ≤ 12, partial results for n = 13, and the asymptotic theorem for sufficiently large n without an explicit threshold; these are listed below as background. One 2026 manuscript that claimed the remaining range was withdrawn by its author in November 2026. The search did not cover MathSciNet, zbMATH or Google Scholar, and the full texts of Hindman (1981) and Romero and Alonso-Pecina (2014) were not consulted."
+  - title: "Erdős Problem 19 in Formal Conjectures"
+    type: formalization
+    authors: ["The Formal Conjectures Authors"]
+    relationship: other
+    id: "https://github.com/google-deepmind/formal-conjectures/blob/3bc39c3ca064f803f3c959ece04039846e6b3b33/FormalConjectures/ErdosProblems/19.lean"
+    location: "Erdos19, lines 49–191 and theorem statement at lines 199–200"
+    license: Apache-2.0
+    note: "Source of the statement, not of the proof. Challenge.lean copies the definitions EFLConfig and EFLConfig.graph. EFL13/Configuration.lean also includes IsShared, sharedSet, le_chromaticNumber, eq_of_not_shared, colorable_of_sharedColoring and card_sharedSet_le. Imports differ and four category annotations are omitted. The target specialises erdos_19 to n = 13."
+  - title: "The Erdős–Faber–Lovász conjecture is true for n ≤ 12"
+    type: paper
+    authors: ["David Romero", "Federico Alonso-Pecina"]
+    relationship: background
+    id: "doi:10.1142/S1793830914500396"
+    location: "Discrete Mathematics, Algorithms and Applications 6 (2014), 1450039"
+    note: "The largest order with a complete proof found in the literature search."
+  - title: "A SAT Solver’s Opinion on the Erdős-Faber-Lovász Conjecture"
+    type: paper
+    authors: ["Markus Kirchweger", "Tomáš Peitl", "Stefan Szeider"]
+    relationship: background
+    id: "doi:10.4230/LIPIcs.SAT.2023.13"
+    location: "Proposition 9 and Theorem 14"
+    note: "Re-verifies n ≤ 12 and settles the reduced problem for n = 13 when the number of lines is in 13–32 or 55–78. Background on finite reductions; its computations are not used as hypotheses here."
+  - title: "On a conjecture of Erdős, Faber, and Lovász about n-colorings"
+    type: paper
+    authors: ["Neil Hindman"]
+    relationship: background
+    id: "doi:10.4153/CJM-1981-046-9"
+    location: "Canadian Journal of Mathematics 33 (1981), 563–570"
+    note: "The case n ≤ 10."
+  - title: "A proof of the Erdős–Faber–Lovász conjecture"
+    type: paper
+    authors: ["Dong Yeap Kang", "Tom Kelly", "Daniela Kühn", "Abhishek Methuku", "Deryk Osthus"]
+    relationship: background
+    id: "arXiv:2101.04698"
+    location: "Annals of Mathematics 198 (2023), 537–618"
+    note: "Proves the conjecture for all sufficiently large n, without an explicit threshold."
+related_formalizations:
+  - id: "PALOMAR-2026-11-28-000067"
+    relationship: independent
+    note: "A Lean 4 proof of the conjecture for n ≤ 10. This development does not use it."
+status:
+  scope: "The fixed-order declaration is proved without hypotheses. Nothing is claimed for other orders."
+automation:
+  methods:
+    - method: agent
+      framework: Codex
+      tool_setup: "Lean development, certificate generation, integration and build checks."
+    - method: agent
+      framework: Claude Code Desktop
+      tool_setup: "Combinatorial reductions, computational experiments, Lean proofs and build supervision."
+    - method: agent
+      framework: Antigravity
+      tool_setup: "Analysis of reductions and checks of selected arguments."
+    - method: agent
+      framework: Cursor
+      tool_setup: "Lean development and integration of case reductions."
+  notes: "The reductions, the certificate generators and the Lean code were written by AI coding agents under the author's direction. Most of the 39,718 Lean files are machine-generated certificate files. No AI system is an author. Correctness rests on the Lean kernel."
+review:
+  status: agent-reviewed
+  notes: "AI agents cross-checked each other's reductions and certificates during development. No mathematician has refereed the proof and no independent human review has taken place."
+alignment:
+  namespace: Erdos19
+  statements:
+    - source: "Erdős problem 19 at order thirteen"
+      lean: Erdos19.erdos_19.variants.thirteen
+      module: Solution
+      status: "proved"

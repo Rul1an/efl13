@@ -1,0 +1,29 @@
+module
+public meta import RecBits
+public import EFL13.M33Three.ReciprocalTwoBatchOddThreeSlim0W1
+@[expose] public section
+
+namespace EFL13M33Three.QuadNine.OddThree.OrbitRows.X0.SlimRows.W1.K211
+open Finset LL NineRows
+open OddTwo.Small (colour)
+set_option maxHeartbeats 4800000
+set_option maxRecDepth 8192
+def live : ℕ := 0xfffffffffffffffff
+def bits : List ℕ := [(recBits% 12 0x1f8df87da3da1ce4a59a50a4fa4da45a199d39d09b999c87a8787f37ea7d77d17c27ba7b97b87b46d86c06bf6ba6b86b565765665564f64a64362c3da3d63d03c73c53c23bf3bb3ba37236d36236136035f35c35a33b33933813b13813613113012a129123122),
+  (recBits% 13 0x195dcade56b1b68dac6ce3631ad7d5be9df24f8c7c33dfdefadcd6e63729b90dc16ce3665b30d926c6b6319f2cf867bb39d4a4a30514a88d43ea1a4e5a7193789ac4d5a69934899f4cf266132a99443f21e50bc7e83f39f90fa87be3de9edcdac6d53699adcc886353170f647a4356),
+  (recBits% 13 0x1a9fd4faa7b537a9b54cea59527a935496a3b51ca7ad3c69e14eba7353969c94dfa6f53769b54d7a6b52d29554a9a54529a947498a4bd2465ad2af956ca925472a194dca665311c78e2465a32b1928c74629f06f807bf3de5ef0da86d33695b40d946c9b3a199ecc566228ad4547e5),
+  0x0,
+  0x0,
+  (recBits% 12 0x19c89b186c83e7f17dc7cd6db6ce6ca6c76c46b66a965c65b64964563a63962a6296233fa3f23ed3eb3ea3e63e33dc3cf3cb3c43b836b36936435234f34c34a34134033433333115315114e14c14614113f13c13713512b12812612512411f11b11a119118116),
+  (recBits% 12 0x1dc4dc3db4d91ce1a58a4ea47a469cd9c09ad9a99a299799287b87787687586f86e86786586286085f85c85384f84a8497e17de7d26e66d96c96c66be6b46b36b06ae6aa6a465063b63862d62562462061f61d3fb3f93f63f43e93e43d33c3357348346345344),
+  (recBits% 12 0x1fa8fa0f9ff90f89f85f7af6ff6ddc5dbfdbbdb8cfdcfacf6cf0ceecedcdbcd9cd3ccdcc2a53a4ca49a43a41a3ea3ca3ba3aa2fa26a20a1ea1ca1b9cf9c29ba9b59b09ae99a99987185b85884c84883c7f67f57ce7ca7c97c87c57c37b56e76e26e06cb6af634),
+  (recBits% 13 0x196c4b4e5a52d19674b225732b3958cab25572a6952ca6a3931c08dfc6ee3731b78da46c23591a68d2c66a32f18f8c6be95f38f967cabe09b6edb26d736adb44d966c8363da04cff67933a99d2ce5671b3819aeccc665b325990cc651a28a139c9c54d2a6853229903fb9fc0fb67cc),
+  (recBits% 13 0x1a9a54bea5b52ba9554a2a49520a8dd46aa33514a7fd3e69f14f2a7753b29b74d4a69d33e9974c6a62d3129874c1a5fd2fa9634afa56d2ae94949ea4cd25a92b494a475236915489a44521a909483a3f51e68ed2d79654b165872c1954ca8235cfaa7b63da5b9ecfe67ab3013989b7)]
+def table : X3.Duo.Flags := fun i r x =>
+  ((bits.getD (5*i+r) 0) >>> (68 * (9*x.1.val + x.2.val))) &&& live
+
+theorem solved : SlimCells.Success w1 p edges 2 1 1 :=
+  SlimCells.byBank (live:=live) (F:=table)
+    (by decide +kernel) (by decide +kernel) (by decide +kernel)
+
+end EFL13M33Three.QuadNine.OddThree.OrbitRows.X0.SlimRows.W1.K211

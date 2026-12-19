@@ -1,0 +1,18 @@
+module
+public import EFL13.Outer.Small
+public import EFL13.Outer.O58_51_5_2_0_0.D7_55
+@[expose] public section
+namespace EFLOuter.O58_51_5_2_0_0
+
+theorem k7_55_0 : D7_55_0.all EFLTable.quickFinal = true := by decide +kernel
+
+theorem k7_55_1 : D7_55_1.all EFLTable.quickFinal = true := by decide +kernel
+
+theorem k7_55_2 : D7_55_2.all EFLTable.quickFinal = true := by decide +kernel
+
+theorem k7_55_3 : D7_55_3.all EFLTable.quickFinal = true := by decide +kernel
+
+theorem k7_55 : D7_55.all EFLTable.quickFinal = true := by
+  simp only [D7_55, EFLTable.Tab.all, k7_55_0, k7_55_1, k7_55_2, k7_55_3, Bool.and_self]
+
+end EFLOuter.O58_51_5_2_0_0

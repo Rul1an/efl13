@@ -1,0 +1,23 @@
+module
+public meta import WordPairs
+public import EFL13.M33Three.PairReversedM36Snijdend30.Part0031
+public import EFL13.M33Three.PairReversedM36Snijdend30.Part0055
+public import EFL13.M33Three.PairReversedM36Snijdend30.Part0066
+public import EFL13.M33Three.PairReversedM36Snijdend30.Part0068
+public import EFL13.M33Three.PairReversedM36Snijdend30.Part0075
+public import EFL13.M33Three.PairReversedM36Snijdend30.Part0078
+public import EFL13.M33Three.PairReversedM36Snijdend30.Part0080
+public import EFL13.M33Three.PairReversedM36Snijdend30.Part0081
+public import EFL13.M33Three.PairReversedM36Snijdend30.Part0082
+public import EFL13.M33Three.PairSlotTable
+public import EFL13.M33Three.ReversedWords
+public import EFL13.M33Three.WordsM36Snijdend30.Part0058
+
+@[expose] public section
+namespace EFLPairReversedM36Snijdend30
+open EFLPairDerivation
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+pwBlock EFLWordsM36Snijdend30 1 5312
+0x1e078842230014409104406005004805807002280608380 0x610041 0x640041 0x2600002184aaa2318569a9600106c48000086132300062f9d000cd31da9001 0x62f9d00725000004309d1c0000f0dc6001 0x1580c5f3a00007864007820007c180000861200822a00820800e20600004309008b11008b0000a70dca001 0xb9947cc43c2b013f0a01d6035cca3e6201e18b01e1812e652ff341c0c557328f9880e0628000043090703110703000cd30d98001
+end EFLPairReversedM36Snijdend30

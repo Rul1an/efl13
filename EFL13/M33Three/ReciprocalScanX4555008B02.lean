@@ -1,0 +1,9 @@
+module
+public import EFL13.M33Three.ReciprocalR5X4555008
+public import EFL13.M33Three.ReciprocalScan
+@[expose] public section
+namespace EFL13M33Three.QuadNine.Walk10.X4555008
+set_option maxHeartbeats 12800000
+set_option maxRecDepth 16384
+theorem block2 : Batch.scan 10 8 r5 11 (r5.drop 22) = true := by decide +kernel
+end EFL13M33Three.QuadNine.Walk10.X4555008

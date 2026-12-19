@@ -1,0 +1,62 @@
+name = "EFL13"
+defaultTargets = ["Challenge", "Solution"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.38.0-rc1"
+
+[[lean_lib]]
+name = "EFL13"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "ClaudeM36"
+roots = ["ClaudeM36.Centre", "ClaudeM36.StarIso", "ClaudeM36.QSide", "ClaudeM36.RootDefs", "ClaudeM36.Transport"]
+
+[[lean_lib]]
+name = "ClassSizes"
+
+[[lean_lib]]
+name = "StarSignature"
+
+[[lean_lib]]
+name = "CrossMasks"
+
+[[lean_lib]]
+name = "FastWords"
+
+[[lean_lib]]
+name = "ForwardPairs"
+
+[[lean_lib]]
+name = "OuterDecoder"
+
+[[lean_lib]]
+name = "PairDecoder"
+
+[[lean_lib]]
+name = "Q9Decoder"
+
+[[lean_lib]]
+name = "Q9Delta"
+
+[[lean_lib]]
+name = "Q9Pal"
+
+[[lean_lib]]
+name = "Q9Rup"
+
+[[lean_lib]]
+name = "RecBits"
+
+[[lean_lib]]
+name = "RecSquare"
+
+[[lean_lib]]
+name = "WordPairs"

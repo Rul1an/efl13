@@ -1,0 +1,150 @@
+module
+public import EFL13.M33Three.TenQuartet43R03.Lanes000
+public import EFL13.M33Three.TenQuartet43R03.Lanes008
+public import EFL13.M33Three.TenQuartet43R03.Lanes016
+public import EFL13.M33Three.TenQuartet43R03.Lanes024
+public import EFL13.M33Three.TenQuartet43R03.Lanes032
+public import EFL13.M33Three.TenQuartet43R03.Lanes040
+public import EFL13.M33Three.TenQuartet43R03.Lanes048
+public import EFL13.M33Three.TenQuartet43R03.Lanes056
+public import EFL13.M33Three.TenQuartet43R03.Lanes064
+public import EFL13.M33Three.TenQuartet43R03.Lanes072
+public import EFL13.M33Three.TenQuartet43R03.Lanes080
+public import EFL13.M33Three.TenQuartet43R03.Lanes088
+public import EFL13.M33Three.TenQuartet43R03.Lanes096
+public import EFL13.M33Three.TenQuartet43R03.Lanes104
+public import EFL13.M33Three.TenQuartet43R03.Lanes112
+public import EFL13.M33Three.TenQuartet43R03.Lanes120
+public import EFL13.M33Three.TenQuartet43R03.Verified
+
+@[expose] public section
+namespace EFL13M33Three.TenQuartet43R03
+open EFL13Geometry EFL13M33Stars ExtraPalette Triangle Triangle.Packed Triangle.Packed.Lanes
+set_option maxHeartbeats 0
+set_option maxRecDepth 8192
+theorem laneRows (i : Fin xs.size) : checkedRow xs.size 8 matrix strips i=true := by
+  change Fin 122 at i
+  fin_cases i
+  · exact lane0
+  · exact lane1
+  · exact lane2
+  · exact lane3
+  · exact lane4
+  · exact lane5
+  · exact lane6
+  · exact lane7
+  · exact lane8
+  · exact lane9
+  · exact lane10
+  · exact lane11
+  · exact lane12
+  · exact lane13
+  · exact lane14
+  · exact lane15
+  · exact lane16
+  · exact lane17
+  · exact lane18
+  · exact lane19
+  · exact lane20
+  · exact lane21
+  · exact lane22
+  · exact lane23
+  · exact lane24
+  · exact lane25
+  · exact lane26
+  · exact lane27
+  · exact lane28
+  · exact lane29
+  · exact lane30
+  · exact lane31
+  · exact lane32
+  · exact lane33
+  · exact lane34
+  · exact lane35
+  · exact lane36
+  · exact lane37
+  · exact lane38
+  · exact lane39
+  · exact lane40
+  · exact lane41
+  · exact lane42
+  · exact lane43
+  · exact lane44
+  · exact lane45
+  · exact lane46
+  · exact lane47
+  · exact lane48
+  · exact lane49
+  · exact lane50
+  · exact lane51
+  · exact lane52
+  · exact lane53
+  · exact lane54
+  · exact lane55
+  · exact lane56
+  · exact lane57
+  · exact lane58
+  · exact lane59
+  · exact lane60
+  · exact lane61
+  · exact lane62
+  · exact lane63
+  · exact lane64
+  · exact lane65
+  · exact lane66
+  · exact lane67
+  · exact lane68
+  · exact lane69
+  · exact lane70
+  · exact lane71
+  · exact lane72
+  · exact lane73
+  · exact lane74
+  · exact lane75
+  · exact lane76
+  · exact lane77
+  · exact lane78
+  · exact lane79
+  · exact lane80
+  · exact lane81
+  · exact lane82
+  · exact lane83
+  · exact lane84
+  · exact lane85
+  · exact lane86
+  · exact lane87
+  · exact lane88
+  · exact lane89
+  · exact lane90
+  · exact lane91
+  · exact lane92
+  · exact lane93
+  · exact lane94
+  · exact lane95
+  · exact lane96
+  · exact lane97
+  · exact lane98
+  · exact lane99
+  · exact lane100
+  · exact lane101
+  · exact lane102
+  · exact lane103
+  · exact lane104
+  · exact lane105
+  · exact lane106
+  · exact lane107
+  · exact lane108
+  · exact lane109
+  · exact lane110
+  · exact lane111
+  · exact lane112
+  · exact lane113
+  · exact lane114
+  · exact lane115
+  · exact lane116
+  · exact lane117
+  · exact lane118
+  · exact lane119
+  · exact lane120
+  · exact lane121
+end EFL13M33Three.TenQuartet43R03

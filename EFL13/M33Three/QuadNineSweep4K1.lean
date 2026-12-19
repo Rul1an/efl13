@@ -1,0 +1,17 @@
+module
+public import EFL13.M33Three.QuadNineSquare
+@[expose] public section
+namespace EFL13M33Three.QuadNine.Sweep4K1
+set_option maxHeartbeats 6000000
+set_option maxRecDepth 8192
+def shared : List ℕ := [1, 2, 8, 64, 1024, 32768, 2097152, 268435456, 4, 16, 128, 2048, 65536, 4194304, 536870912, 32, 256, 4096, 131072, 8388608, 1073741824, 512, 8192, 262144, 16777216, 2147483648, 16384, 524288, 33554432, 4294967296, 1048576, 67108864, 8589934592, 134217728, 17179869184, 34359738368]
+def choices : List ℕ := [268748239, 1837248804, 45249292306, 6717342568, 53186416660, 1082859168, 30304962696, 8600387607, 34934655127, 5473579617, 36870471688, 5552751618, 35047604813, 21744914800, 24343807632, 17526174210, 11108780353, 20804063240, 741901336, 19330067092, 38663369770, 13962860332, 60666591297, 9157017684, 51549318022, 843065687]
+def masks := shared ++ choices
+theorem block0 : sweep masks 36 0 36 = true := by decide +kernel
+
+theorem cover {t : PairState} (valid : ∀ m ∈ masks, Square t 1 m) : Cover t 1 := by
+  refine ⟨masks,valid,?_⟩
+  rw [rowsOne]
+  intro i hi
+  exact ⟨0,36,by omega,hi,block0⟩
+end EFL13M33Three.QuadNine.Sweep4K1

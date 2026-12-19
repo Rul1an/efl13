@@ -1,0 +1,21 @@
+module
+public meta import WordPairs
+public import EFL13.M33Three.PairReversed0.Part0278
+public import EFL13.M33Three.PairReversed0.Part0301
+public import EFL13.M33Three.PairReversed0.Part0344
+public import EFL13.M33Three.PairReversed0.Part0360
+public import EFL13.M33Three.PairReversed0.Part0386
+public import EFL13.M33Three.PairReversed0.Part0395
+public import EFL13.M33Three.PairReversed0.Part0420
+public import EFL13.M33Three.PairReversed0.Part0426
+public import EFL13.M33Three.PairReversed0.Part0428
+public import EFL13.M33Three.ReversedWords
+
+@[expose] public section
+namespace EFLPairReversed0
+open EFLPairDerivation
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+pwBlock EFLWords0 0 27456
+0x54002612b9ac7d990032175cccd1ac80190b000010e9400c8540000013a0064280000009d00981d314984703c001010810410210300280200e018205300 0x7bb84401d14ae6b1f3f000c85d7333457800642c0000430800321500320400980d20001 0x2c020a0b07bb844e05458d0000000702a2c657358f9f822402eb999a2bc112016000021920a958a80000007054ac500000000210be2210be000000001c259b1d32001 0x17333454078560f7708800a8b1a0a8b095cd63e7008900bae6668a804480580000861022402a2240080000009c1fde131fde02259b0d10001
+end EFLPairReversed0

@@ -1,0 +1,52 @@
+module
+public import EFL13.M33Three.ReciprocalTwoBatchThreeBits
+@[expose] public section
+namespace EFL13M33Three.QuadNine.Walk10.WideX4224012
+set_option maxHeartbeats 48000000
+set_option maxRecDepth 32768
+def roots : Rep := [7, 25, 98, 896]
+def ink (m : ℕ) : ℕ :=
+  if m == 7 then 0x10000200c268000100004000109200 else
+  if m == 25 then 0x80010840400250200042b0000 else
+  if m == 98 then 0x408a11100100002800040122000000 else
+  if m == 896 then 0x3fff else
+  if m == 10 then 0x20114008080000040001000080090b else
+  if m == 12 then 0x820920500405000180000002080 else
+  if m == 18 then 0x1800020800010400048080009000034 else
+  if m == 20 then 0x1c080400240001200000000b00004002 else
+  if m == 33 then 0x40000000116100180000000008ba else
+  if m == 36 then 0x20100800000008000a3210000040504 else
+  if m == 40 then 0x2c860404008000000000c00000001240 else
+  if m == 48 then 0x1004220421a9400000000002001 else
+  if m == 65 then 0x120002008000090400000a001042005 else
+  if m == 68 then 0x825004000002020400021400080810 else
+  if m == 72 then 0x101100006400202902000000c0000020 else
+  if m == 80 then 0x420800108000000000000100097c8 else
+  if m == 129 then 0xa808085050100000a00100000400000 else
+  if m == 130 then 0x10040400022082240023400000004000 else
+  if m == 132 then 0x20400040080000012058000072020000 else
+  if m == 136 then 0x6000004010008080243301008000 else
+  if m == 144 then 0x30a1210040800000000c480040000 else
+  if m == 160 then 0x81000200a04000104080004390000 else
+  if m == 192 then 0x4000108809041001000810808800000 else
+  if m == 257 then 0x10481200b200000004800c0100000000 else
+  if m == 258 then 0x208c440000120004220800050000 else
+  if m == 260 then 0x10000100018100c0200c02084200000 else
+  if m == 264 then 0x301020380200a004010500000 else
+  if m == 272 then 0x20c040000120014900100022800000 else
+  if m == 288 then 0x10002008008800004000944900c000 else
+  if m == 320 then 0x22000400006404408031000200020000 else
+  if m == 513 then 0x32c40400802002042000440000000 else
+  if m == 514 then 0x400400020100189d0800000000a0000 else
+  if m == 516 then 0x240301002084000800048009400000 else
+  if m == 520 then 0x488090000040120110000822040000 else
+  if m == 528 then 0x2010100408c200000200813000100000 else
+  if m == 544 then 0x1000008850420000000124290800000 else
+  if m == 576 then 0x800000200001804000c680004214000 else
+  0
+def book : Stripe3.Board := ⟨14,ink⟩
+theorem painted : check roots book = true := by decide +kernel
+theorem distinct : Few.screenPairs book roots (fun n => 1 <<< n) = true := by decide +kernel
+theorem together : Few.testBits book roots = true := by decide +kernel
+theorem solved : twinEntry roots := Few.twinBits painted distinct together
+end EFL13M33Three.QuadNine.Walk10.WideX4224012

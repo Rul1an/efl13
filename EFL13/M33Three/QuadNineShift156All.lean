@@ -1,0 +1,137 @@
+module
+public import EFL13.M33Three.QuadNineShift156C000
+public import EFL13.M33Three.QuadNineShift156C012
+public import EFL13.M33Three.QuadNineShift156C024
+public import EFL13.M33Three.QuadNineShift156C036
+public import EFL13.M33Three.QuadNineShift156C048
+public import EFL13.M33Three.QuadNineShift156C060
+public import EFL13.M33Three.QuadNineShift156C072
+public import EFL13.M33Three.QuadNineShift156C084
+public import EFL13.M33Three.QuadNineShift156C096
+public import EFL13.M33Three.QuadNineShift156C108
+@[expose] public section
+namespace EFL13M33Three.QuadNine.Stripe3.Two.Next.X156
+open Cells
+set_option maxHeartbeats 9600000
+set_option maxRecDepth 16384
+def targets : PairList := [([10, 20, 160, 320], [12, 18, 192, 288]), ([10, 20, 160, 320], [12, 48, 192, 258]), ([10, 20, 160, 320], [18, 36, 72, 384]), ([10, 20, 160, 320], [18, 36, 192, 264]), ([10, 20, 160, 320], [18, 40, 192, 260]), ([10, 20, 160, 320], [36, 72, 130, 272]), ([10, 20, 160, 320], [36, 72, 144, 258]), ([10, 20, 160, 320], [36, 80, 130, 264]), ([10, 20, 160, 320], [36, 80, 136, 258]), ([10, 20, 160, 320], [40, 80, 130, 260]), ([10, 20, 160, 320], [40, 80, 132, 258]), ([10, 36, 80, 384], [12, 18, 160, 320]), ([10, 36, 80, 384], [12, 48, 130, 320]), ([10, 36, 80, 384], [18, 40, 132, 320]), ([10, 36, 80, 384], [18, 68, 160, 264]), ([10, 36, 80, 384], [18, 72, 132, 288]), ([10, 36, 80, 384], [20, 40, 130, 320]), ([10, 36, 80, 384], [20, 72, 130, 288]), ([10, 36, 80, 384], [40, 68, 130, 272]), ([10, 36, 80, 384], [48, 68, 130, 264]), ([10, 36, 80, 384], [48, 72, 130, 260]), ([10, 36, 144, 320], [12, 18, 192, 288]), ([10, 36, 144, 320], [12, 48, 192, 258]), ([10, 36, 144, 320], [12, 80, 160, 258]), ([10, 36, 144, 320], [18, 40, 68, 384]), ([10, 36, 144, 320], [18, 40, 192, 260]), ([10, 36, 144, 320], [18, 68, 136, 288]), ([10, 36, 144, 320], [18, 68, 160, 264]), ([10, 36, 144, 320], [18, 72, 132, 288]), ([10, 36, 144, 320], [18, 72, 160, 260]), ([10, 36, 144, 320], [20, 40, 192, 258]), ([10, 36, 144, 320], [20, 72, 130, 288]), ([10, 36, 144, 320], [20, 72, 160, 258]), ([10, 36, 144, 320], [40, 80, 130, 260]), ([10, 36, 144, 320], [40, 80, 132, 258]), ([10, 36, 144, 320], [48, 68, 130, 264]), ([10, 36, 144, 320], [48, 68, 136, 258]), ([10, 36, 144, 320], [48, 72, 130, 260]), ([10, 36, 144, 320], [48, 72, 132, 258]), ([10, 36, 192, 272], [12, 80, 160, 258]), ([10, 36, 192, 272], [40, 68, 144, 258]), ([10, 48, 132, 320], [12, 18, 192, 288]), ([10, 48, 132, 320], [12, 80, 130, 288]), ([10, 48, 132, 320], [18, 36, 72, 384]), ([10, 48, 132, 320], [18, 36, 192, 264]), ([10, 48, 132, 320], [18, 40, 68, 384]), ([10, 48, 132, 320], [18, 40, 192, 260]), ([10, 48, 132, 320], [18, 68, 136, 288]), ([10, 48, 132, 320], [18, 68, 160, 264]), ([10, 48, 132, 320], [20, 72, 130, 288]), ([10, 48, 132, 320], [20, 72, 160, 258]), ([10, 48, 132, 320], [36, 72, 130, 272]), ([10, 48, 132, 320], [36, 72, 144, 258]), ([10, 48, 132, 320], [36, 80, 136, 258]), ([10, 48, 132, 320], [40, 80, 130, 260]), ([10, 48, 192, 260], [20, 40, 130, 320]), ([10, 48, 192, 260], [36, 80, 136, 258]), ([10, 48, 192, 260], [40, 68, 130, 272]), ([10, 48, 192, 260], [40, 68, 144, 258]), ([10, 80, 132, 288], [18, 40, 192, 260]), ([10, 80, 160, 260], [12, 48, 130, 320]), ([12, 48, 130, 320], [10, 20, 192, 288]), ([12, 48, 130, 320], [10, 36, 80, 384]), ([12, 48, 130, 320], [10, 36, 192, 272]), ([12, 48, 130, 320], [10, 68, 144, 288]), ([12, 48, 130, 320], [10, 68, 160, 272]), ([12, 48, 130, 320], [10, 80, 132, 288]), ([12, 48, 130, 320], [10, 80, 160, 260]), ([12, 48, 130, 320], [18, 36, 72, 384]), ([12, 48, 130, 320], [18, 36, 192, 264]), ([12, 48, 130, 320], [18, 40, 68, 384]), ([12, 48, 130, 320], [18, 40, 192, 260]), ([12, 48, 130, 320], [18, 68, 136, 288]), ([12, 48, 130, 320], [18, 68, 160, 264]), ([12, 48, 130, 320], [18, 72, 132, 288]), ([12, 48, 130, 320], [18, 72, 160, 260]), ([12, 48, 130, 320], [20, 40, 192, 258]), ([12, 48, 130, 320], [20, 72, 160, 258]), ([12, 48, 130, 320], [36, 72, 144, 258]), ([12, 48, 130, 320], [36, 80, 136, 258]), ([12, 48, 130, 320], [40, 68, 144, 258]), ([12, 48, 130, 320], [40, 80, 132, 258]), ([36, 72, 130, 272], [10, 20, 160, 320]), ([36, 72, 130, 272], [10, 20, 192, 288]), ([36, 72, 130, 272], [10, 48, 132, 320]), ([36, 72, 130, 272], [10, 48, 192, 260]), ([36, 72, 130, 272], [10, 68, 144, 288]), ([36, 72, 130, 272], [10, 80, 132, 288]), ([36, 72, 130, 272], [10, 80, 160, 260]), ([36, 72, 130, 272], [12, 18, 160, 320]), ([36, 72, 130, 272], [12, 18, 192, 288]), ([36, 72, 130, 272], [12, 48, 192, 258]), ([36, 72, 130, 272], [12, 80, 160, 258]), ([36, 72, 130, 272], [18, 40, 68, 384]), ([36, 72, 130, 272], [18, 40, 132, 320]), ([36, 72, 130, 272], [18, 40, 192, 260]), ([36, 72, 130, 272], [18, 68, 136, 288]), ([36, 72, 130, 272], [18, 68, 160, 264]), ([36, 72, 130, 272], [20, 40, 192, 258]), ([36, 72, 130, 272], [40, 68, 144, 258]), ([36, 72, 130, 272], [40, 80, 132, 258]), ([36, 72, 130, 272], [48, 68, 136, 258]), ([36, 72, 144, 258], [10, 48, 68, 384]), ([40, 80, 130, 260], [10, 20, 160, 320]), ([40, 80, 130, 260], [10, 20, 192, 288]), ([40, 80, 130, 260], [10, 36, 144, 320]), ([40, 80, 130, 260], [10, 36, 192, 272]), ([40, 80, 130, 260], [10, 48, 132, 320]), ([40, 80, 130, 260], [10, 68, 144, 288]), ([40, 80, 130, 260], [10, 68, 160, 272]), ([40, 80, 130, 260], [12, 48, 192, 258]), ([40, 80, 130, 260], [36, 72, 144, 258]), ([40, 80, 130, 260], [48, 72, 132, 258]), ([40, 80, 132, 258], [10, 48, 68, 384])]
+theorem boardOK : ∀ q ∈ targets, square W (tickets base W) (pool base W) 1 q = true := by
+  intro q h
+  rw [longEq,shortEq]
+  simp only [targets,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl|rfl
+  · exact entry0
+  · exact entry1
+  · exact entry2
+  · exact entry3
+  · exact entry4
+  · exact entry5
+  · exact entry6
+  · exact entry7
+  · exact entry8
+  · exact entry9
+  · exact entry10
+  · exact entry11
+  · exact entry12
+  · exact entry13
+  · exact entry14
+  · exact entry15
+  · exact entry16
+  · exact entry17
+  · exact entry18
+  · exact entry19
+  · exact entry20
+  · exact entry21
+  · exact entry22
+  · exact entry23
+  · exact entry24
+  · exact entry25
+  · exact entry26
+  · exact entry27
+  · exact entry28
+  · exact entry29
+  · exact entry30
+  · exact entry31
+  · exact entry32
+  · exact entry33
+  · exact entry34
+  · exact entry35
+  · exact entry36
+  · exact entry37
+  · exact entry38
+  · exact entry39
+  · exact entry40
+  · exact entry41
+  · exact entry42
+  · exact entry43
+  · exact entry44
+  · exact entry45
+  · exact entry46
+  · exact entry47
+  · exact entry48
+  · exact entry49
+  · exact entry50
+  · exact entry51
+  · exact entry52
+  · exact entry53
+  · exact entry54
+  · exact entry55
+  · exact entry56
+  · exact entry57
+  · exact entry58
+  · exact entry59
+  · exact entry60
+  · exact entry61
+  · exact entry62
+  · exact entry63
+  · exact entry64
+  · exact entry65
+  · exact entry66
+  · exact entry67
+  · exact entry68
+  · exact entry69
+  · exact entry70
+  · exact entry71
+  · exact entry72
+  · exact entry73
+  · exact entry74
+  · exact entry75
+  · exact entry76
+  · exact entry77
+  · exact entry78
+  · exact entry79
+  · exact entry80
+  · exact entry81
+  · exact entry82
+  · exact entry83
+  · exact entry84
+  · exact entry85
+  · exact entry86
+  · exact entry87
+  · exact entry88
+  · exact entry89
+  · exact entry90
+  · exact entry91
+  · exact entry92
+  · exact entry93
+  · exact entry94
+  · exact entry95
+  · exact entry96
+  · exact entry97
+  · exact entry98
+  · exact entry99
+  · exact entry100
+  · exact entry101
+  · exact entry102
+  · exact entry103
+  · exact entry104
+  · exact entry105
+  · exact entry106
+  · exact entry107
+  · exact entry108
+  · exact entry109
+  · exact entry110
+  · exact entry111
+  · exact entry112
+  · exact entry113
+end EFL13M33Three.QuadNine.Stripe3.Two.Next.X156

@@ -1,0 +1,137 @@
+module
+public import EFL13.M33Three.ReciprocalQuickPair
+public import EFL13.M33Three.ReciprocalBroadcast
+public import EFL13.M33Three.ReciprocalEarly
+@[expose] public section
+namespace EFL13M33Three.QuadNine.Walk10.TwoX6533072
+set_option maxHeartbeats 12800000
+set_option maxRecDepth 32768
+def roots : Rep := [7, 25, 42, 193, 322, 584]
+def ink (m : ℕ) : ℕ :=
+  if m == 7 then 0x100c2080000000c3000202050100000 else
+  if m == 25 then 0x94018010008280010000800d00 else
+  if m == 42 then 0x104004000011a000000050000a00002a else
+  if m == 193 then 0x14000400004010482a0202210 else
+  if m == 322 then 0xc0902800008000010001000049081 else
+  if m == 584 then 0x402042004520020a0404020000 else
+  if m == 12 then 0x80300204200440084c000040080 else
+  if m == 18 then 0x2010000020a00000446004020020050 else
+  if m == 20 then 0x40060200020610011000206000002 else
+  if m == 33 then 0x200000409c4000420810800004008000 else
+  if m == 36 then 0x80001000200040000420210a0014600 else
+  if m == 48 then 0x12000240044b000108008000100080 else
+  if m == 68 then 0x84050000108288100001000908 else
+  if m == 80 then 0x460c6000010048a0800000000010000 else
+  if m == 96 then 0x803018000000200000212110480040 else
+  if m == 130 then 0x248400618020080100090400 else
+  if m == 132 then 0xa80400004310000000410008808001 else
+  if m == 136 then 0x2400612818000d000100002000000000 else
+  if m == 144 then 0x802080141000821c50000008 else
+  if m == 160 then 0x2000204000800886004000001061004 else
+  if m == 257 then 0x4000202213011000064a0000000000 else
+  if m == 260 then 0x20023000100480000900000c00080014 else
+  if m == 264 then 0x1900000400800880048200250100000 else
+  if m == 272 then 0x8000009084000006000040189400200 else
+  if m == 288 then 0x401408001a010010420000000a02000 else
+  if m == 384 then 0x10000050000022020280004000004960 else
+  if m == 513 then 0x40e04000004a8004020000108000001 else
+  if m == 514 then 0x8000010002014100180000a81800100 else
+  if m == 516 then 0x10510000c88801820004000000000020 else
+  if m == 528 then 0x21001001000000002020002cf004 else
+  if m == 544 then 0x1208821000000008201044040000810 else
+  if m == 640 then 0x1002031000000848100002500082 else
+  if m == 768 then 0x2000204040040201000818020010408 else
+  0
+def book : Stripe3.Board := ⟨14,ink⟩
+theorem painted : check roots book = true := by decide +kernel
+theorem together : Few.Quick.coverQ 14 (record book) roots 3 3 = true := by decide +kernel
+theorem verified : Entry roots 0 3 3 := Pool.via painted (Few.Quick.cover_ok (by decide +kernel) together)
+end EFL13M33Three.QuadNine.Walk10.TwoX6533072
+namespace EFL13M33Three.QuadNine.Walk10.TwoX6533073
+set_option maxHeartbeats 12800000
+set_option maxRecDepth 32768
+def roots : Rep := [7, 25, 42, 193, 322, 648]
+def ink (m : ℕ) : ℕ :=
+  if m == 7 then 0x6000b800000090894000000000002 else
+  if m == 25 then 0x25a0006200a400000000014 else
+  if m == 42 then 0x10e000020180000000008000a3020 else
+  if m == 193 then 0x70000000a8000000048801208080 else
+  if m == 322 then 0x2400401080010015c8100000 else
+  if m == 648 then 0x488000080800000041a440408 else
+  if m == 12 then 0x200062000421143040000080 else
+  if m == 18 then 0x10d02008000040000000000160c008 else
+  if m == 20 then 0x200040850000800020000c101500 else
+  if m == 33 then 0x40044008000000758050400 else
+  if m == 36 then 0x80000001400040098021e00040 else
+  if m == 48 then 0x10300020900300801000000881 else
+  if m == 68 then 0x44184000a02202000012000008 else
+  if m == 72 then 0x280030000000141d4800000000002 else
+  if m == 80 then 0x80f80800007000000100000880000 else
+  if m == 96 then 0x20028a00021c20004000000014 else
+  if m == 130 then 0xa010070082b0000000801 else
+  if m == 132 then 0x90120002004140100004100000024 else
+  if m == 144 then 0x9050010080020000240012240 else
+  if m == 160 then 0x140000005100200091402080004000 else
+  if m == 257 then 0x10210480011800200024000820000 else
+  if m == 260 then 0x104c00020008000000c00000044211 else
+  if m == 264 then 0x1188010184400800200001010000 else
+  if m == 272 then 0x40000002000201404048812000022 else
+  if m == 288 then 0x800078000020c6008000004000008 else
+  if m == 384 then 0x8040108400020042100020081100 else
+  if m == 513 then 0x80800208000600000811004181000 else
+  if m == 514 then 0x80030106040600408020000010 else
+  if m == 516 then 0x1200041800025000000a00018800 else
+  if m == 528 then 0x100400000c80008c1004180020000 else
+  if m == 544 then 0xc108000400010006160000000202 else
+  if m == 576 then 0x40010402010080008280000006120 else
+  if m == 768 then 0x220200002200001300020002000c4 else
+  0
+def book : Stripe3.Board := ⟨13,ink⟩
+theorem painted : check roots book = true := by decide +kernel
+theorem together : Few.Quick.coverQ 13 (record book) roots 3 3 = true := by decide +kernel
+theorem verified : Entry roots 0 3 3 := Pool.via painted (Few.Quick.cover_ok (by decide +kernel) together)
+end EFL13M33Three.QuadNine.Walk10.TwoX6533073
+namespace EFL13M33Three.QuadNine.Walk10.TwoX6533074
+set_option maxHeartbeats 12800000
+set_option maxRecDepth 32768
+def roots : Rep := [7, 25, 42, 193, 322, 656]
+def ink (m : ℕ) : ℕ :=
+  if m == 7 then 0x208c000420001c0000240000250 else
+  if m == 25 then 0x1061000000800000141008300a200000 else
+  if m == 42 then 0x800001000800000818181512080 else
+  if m == 193 then 0x400006400000910000a028400408000 else
+  if m == 322 then 0x20000000000490042224100810060000 else
+  if m == 656 then 0x1000000000000000000000027bf6 else
+  if m == 12 then 0x82202000001000200c424000005004 else
+  if m == 18 then 0x1002201030002624400080001 else
+  if m == 20 then 0x104802000008440200108800500008 else
+  if m == 33 then 0x2000000010f30000200000000020125 else
+  if m == 36 then 0x80011c4000081210802000024000000 else
+  if m == 48 then 0x24040020060040008068000010048000 else
+  if m == 68 then 0x450001200204000000a80000002580 else
+  if m == 72 then 0x1108004040288940000000000230 else
+  if m == 80 then 0x280a480001102000001000164000000 else
+  if m == 96 then 0x20210000002541000000008580a else
+  if m == 130 then 0x101801022240000800100c1000200000 else
+  if m == 132 then 0x410081800804000010183880000 else
+  if m == 136 then 0x400801404a40402a0000010000008 else
+  if m == 160 then 0x1000001c0a000000101502a08000000 else
+  if m == 257 then 0x3880042004010000010080016080 else
+  if m == 260 then 0x1700000003c000008000040408000802 else
+  if m == 264 then 0x810000148080b000000000020800141 else
+  if m == 272 then 0x80054b00020b04000000201000000 else
+  if m == 288 then 0xe24000000000480080201040000610 else
+  if m == 384 then 0x18208000240021c00804004100000 else
+  if m == 513 then 0x1000080a40825900910000000 else
+  if m == 514 then 0x8c04040108808400400002020000400 else
+  if m == 516 then 0x202800000424200a1010001000010001 else
+  if m == 520 then 0x6000206820000014000200044048000 else
+  if m == 544 then 0x11a408284002102000004400000000 else
+  if m == 576 then 0x102001001000000000005028bb00000 else
+  if m == 768 then 0x4010000010000014a4a8000480008 else
+  0
+def book : Stripe3.Board := ⟨14,ink⟩
+theorem painted : check roots book = true := by decide +kernel
+theorem together : Few.Quick.coverQ 14 (record book) roots 3 3 = true := by decide +kernel
+theorem verified : Entry roots 0 3 3 := Pool.via painted (Few.Quick.cover_ok (by decide +kernel) together)
+end EFL13M33Three.QuadNine.Walk10.TwoX6533074

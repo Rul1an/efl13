@@ -1,0 +1,11 @@
+module
+public meta import Q9Pal
+public import EFL13.M33Three.QuadNineFastPal
+public import EFL13.M33Three.QuadNineCheck6
+@[expose] public section
+namespace EFL13M33Three.QuadNine.Pack6.Y12
+open LL Finset Fork7
+set_option maxHeartbeats 8400000
+set_option maxRecDepth 8192
+q9pal 30 0 0x204b016443209c88c4121428900246114052024c0c4051018610e90f302682a860c421c8 0x7460534631056847157402516672645641302768170634732246 0x612913068284c41c 0x444048901222205102050441212031040624
+end EFL13M33Three.QuadNine.Pack6.Y12

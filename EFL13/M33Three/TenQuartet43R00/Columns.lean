@@ -1,0 +1,161 @@
+module
+public import Mathlib.Tactic.FinCases
+public import EFL13.M33Three.TenQuartet43R00.Cols000
+public import EFL13.M33Three.TenQuartet43R00.Cols004
+public import EFL13.M33Three.TenQuartet43R00.Cols008
+public import EFL13.M33Three.TenQuartet43R00.Cols012
+public import EFL13.M33Three.TenQuartet43R00.Cols016
+public import EFL13.M33Three.TenQuartet43R00.Cols020
+public import EFL13.M33Three.TenQuartet43R00.Cols024
+public import EFL13.M33Three.TenQuartet43R00.Cols028
+public import EFL13.M33Three.TenQuartet43R00.Cols032
+public import EFL13.M33Three.TenQuartet43R00.Cols036
+public import EFL13.M33Three.TenQuartet43R00.Cols040
+public import EFL13.M33Three.TenQuartet43R00.Cols044
+public import EFL13.M33Three.TenQuartet43R00.Cols048
+public import EFL13.M33Three.TenQuartet43R00.Cols052
+public import EFL13.M33Three.TenQuartet43R00.Cols056
+public import EFL13.M33Three.TenQuartet43R00.Cols060
+public import EFL13.M33Three.TenQuartet43R00.Cols064
+public import EFL13.M33Three.TenQuartet43R00.Cols068
+public import EFL13.M33Three.TenQuartet43R00.Cols072
+public import EFL13.M33Three.TenQuartet43R00.Cols076
+public import EFL13.M33Three.TenQuartet43R00.Cols080
+public import EFL13.M33Three.TenQuartet43R00.Cols084
+public import EFL13.M33Three.TenQuartet43R00.Cols088
+public import EFL13.M33Three.TenQuartet43R00.Cols092
+public import EFL13.M33Three.TenQuartet43R00.Cols096
+public import EFL13.M33Three.TenQuartet43R00.Cols100
+public import EFL13.M33Three.TenQuartet43R00.Cols104
+public import EFL13.M33Three.TenQuartet43R00.Cols108
+public import EFL13.M33Three.TenQuartet43R00.Cols112
+public import EFL13.M33Three.TenQuartet43R00.Cols116
+
+@[expose] public section
+namespace EFL13M33Three.TenQuartet43R00
+open EFL13Geometry EFL13M33Stars ExtraPalette Triangle Triangle.Packed
+set_option maxHeartbeats 0
+set_option maxRecDepth 8192
+theorem exactCols (i : Fin 120) : cols[i.val]! = planes plans i := by
+  fin_cases i
+  · exact column0
+  · exact column1
+  · exact column2
+  · exact column3
+  · exact column4
+  · exact column5
+  · exact column6
+  · exact column7
+  · exact column8
+  · exact column9
+  · exact column10
+  · exact column11
+  · exact column12
+  · exact column13
+  · exact column14
+  · exact column15
+  · exact column16
+  · exact column17
+  · exact column18
+  · exact column19
+  · exact column20
+  · exact column21
+  · exact column22
+  · exact column23
+  · exact column24
+  · exact column25
+  · exact column26
+  · exact column27
+  · exact column28
+  · exact column29
+  · exact column30
+  · exact column31
+  · exact column32
+  · exact column33
+  · exact column34
+  · exact column35
+  · exact column36
+  · exact column37
+  · exact column38
+  · exact column39
+  · exact column40
+  · exact column41
+  · exact column42
+  · exact column43
+  · exact column44
+  · exact column45
+  · exact column46
+  · exact column47
+  · exact column48
+  · exact column49
+  · exact column50
+  · exact column51
+  · exact column52
+  · exact column53
+  · exact column54
+  · exact column55
+  · exact column56
+  · exact column57
+  · exact column58
+  · exact column59
+  · exact column60
+  · exact column61
+  · exact column62
+  · exact column63
+  · exact column64
+  · exact column65
+  · exact column66
+  · exact column67
+  · exact column68
+  · exact column69
+  · exact column70
+  · exact column71
+  · exact column72
+  · exact column73
+  · exact column74
+  · exact column75
+  · exact column76
+  · exact column77
+  · exact column78
+  · exact column79
+  · exact column80
+  · exact column81
+  · exact column82
+  · exact column83
+  · exact column84
+  · exact column85
+  · exact column86
+  · exact column87
+  · exact column88
+  · exact column89
+  · exact column90
+  · exact column91
+  · exact column92
+  · exact column93
+  · exact column94
+  · exact column95
+  · exact column96
+  · exact column97
+  · exact column98
+  · exact column99
+  · exact column100
+  · exact column101
+  · exact column102
+  · exact column103
+  · exact column104
+  · exact column105
+  · exact column106
+  · exact column107
+  · exact column108
+  · exact column109
+  · exact column110
+  · exact column111
+  · exact column112
+  · exact column113
+  · exact column114
+  · exact column115
+  · exact column116
+  · exact column117
+  · exact column118
+  · exact column119
+end EFL13M33Three.TenQuartet43R00

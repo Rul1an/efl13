@@ -1,0 +1,9 @@
+module
+public import EFL13.M33Three.ReciprocalQuickTri
+public import EFL13.M33Three.ReciprocalTwoBatchMixGridX4009Base
+@[expose] public section
+namespace EFL13M33Three.QuadNine.Walk10.MixGridX4009
+set_option maxHeartbeats 96000000
+set_option maxRecDepth 32768
+theorem rectA : Few.Quick.first332 book roots 586 = true := by decide +kernel
+end EFL13M33Three.QuadNine.Walk10.MixGridX4009

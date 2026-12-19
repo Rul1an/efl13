@@ -1,0 +1,52 @@
+module
+public meta import EFL13.M33Three.FiveBookDecoder
+public import EFL13.M33Three.FiveRes63Book033
+
+@[expose] public section
+namespace EFL13M33Three.Vacancy.R63
+open EFLOuter8 Res
+set_option maxRecDepth 8192
+set_option maxHeartbeats 1800000
+variable {P : Block → Block → Prop} (h : Instance P)
+include h
+fiveBook 2 1950 0x152bb3260d2235b007
+fiveBook 2 1952 0x18ed53560a21c5b007
+fiveBook 2 1953 0x152d53560b2235b007
+fiveBook 2 1954 0x152b53560d2235b007
+fiveBook 2 1955 0x152b53560c22b5b007
+fiveBook 2 1956 0x14ed53460b2255b007
+fiveBook 2 1957 0x14eb53560c22c5b007
+fiveBook 2 1958 0x18ad73560a21c5b007
+fiveBook 2 1959 0x28ed53560941c3b007
+fiveBook 2 1960 0x28ed53460941d3b007
+fiveBook 2 1961 0x232d73560c41a3b007
+fiveBook 2 1962 0x232d73560b4223b007
+fiveBook 2 1963 0x22ebb3460c42a3b007
+fiveBook 2 1964 0x232d73260c41d3b007
+fiveBook 2 1965 0x232d53560b4233b007
+fiveBook 2 1966 0x22ed53460c41d3b007
+fiveBook 2 1968 0x2b0c77280b40d7b007
+fiveBook 2 1969 0x270c77280d40d7b007
+fiveBook 2 1971 0x2b0c57380b40d7b007
+fiveBook 2 1972 0x2b0b57380c40d7b007
+fiveBook 2 1974 0x2acb9728094257b007
+fiveBook 2 1975 0x274c57380942c7b007
+fiveBook 2 1976 0x18eab3460d4195b007
+fiveBook 2 1977 0x172d73540c4117b007
+fiveBook 2 1978 0x172ab3340d4217b007
+fiveBook 2 1979 0x172ab3340c4297b007
+fiveBook 2 1980 0x172a73540d4217b007
+fiveBook 2 1981 0x172a73540c4297b007
+fiveBook 2 1982 0x18eab3440b4297b007
+fiveBook 2 1983 0x172cab380d4117b007
+fiveBook 2 1984 0x172c6b580d4117b007
+fiveBook 2 1985 0x18eb8b580d4117b007
+fiveBook 2 1986 0x166ab3460c42b5b007
+fiveBook 2 1987 0x186d73540b4147b007
+fiveBook 2 1988 0x166ab3340c42c7b007
+fiveBook 2 1989 0x186a73540b42c7b007
+fiveBook 2 1990 0x166a73440d4257b007
+fiveBook 2 1991 0x186b8b380d4157b007
+fiveBook 2 1992 0x186d6b580b4147b007
+fiveBook 2 1993 0x166d6b580c4147b007
+end EFL13M33Three.Vacancy.R63

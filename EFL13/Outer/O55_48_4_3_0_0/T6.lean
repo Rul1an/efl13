@@ -1,0 +1,72 @@
+module
+public import EFL13.Outer.Small
+public import EFL13.Outer.O55_48_4_3_0_0.D6_0
+public import EFL13.Outer.O55_48_4_3_0_0.D6_1
+public import EFL13.Outer.O55_48_4_3_0_0.D6_2
+public import EFL13.Outer.O55_48_4_3_0_0.D6_3
+public import EFL13.Outer.O55_48_4_3_0_0.D6_4
+public import EFL13.Outer.O55_48_4_3_0_0.D6_5
+public import EFL13.Outer.O55_48_4_3_0_0.D6_6
+public import EFL13.Outer.O55_48_4_3_0_0.D6_7
+public import EFL13.Outer.O55_48_4_3_0_0.D6_8
+public import EFL13.Outer.O55_48_4_3_0_0.D6_9
+public import EFL13.Outer.O55_48_4_3_0_0.D6_10
+public import EFL13.Outer.O55_48_4_3_0_0.D6_11
+public import EFL13.Outer.O55_48_4_3_0_0.D6_12
+public import EFL13.Outer.O55_48_4_3_0_0.D6_13
+public import EFL13.Outer.O55_48_4_3_0_0.D6_14
+public import EFL13.Outer.O55_48_4_3_0_0.D6_15
+public import EFL13.Outer.O55_48_4_3_0_0.D6_16
+public import EFL13.Outer.O55_48_4_3_0_0.D6_17
+public import EFL13.Outer.O55_48_4_3_0_0.D6_18
+public import EFL13.Outer.O55_48_4_3_0_0.D6_19
+public import EFL13.Outer.O55_48_4_3_0_0.D6_20
+public import EFL13.Outer.O55_48_4_3_0_0.D6_21
+public import EFL13.Outer.O55_48_4_3_0_0.D6_22
+public import EFL13.Outer.O55_48_4_3_0_0.D6_23
+public import EFL13.Outer.O55_48_4_3_0_0.D6_24
+public import EFL13.Outer.O55_48_4_3_0_0.D6_25
+public import EFL13.Outer.O55_48_4_3_0_0.D6_26
+public import EFL13.Outer.O55_48_4_3_0_0.D6_27
+public import EFL13.Outer.O55_48_4_3_0_0.D6_28
+public import EFL13.Outer.O55_48_4_3_0_0.D6_29
+public import EFL13.Outer.O55_48_4_3_0_0.D6_30
+public import EFL13.Outer.O55_48_4_3_0_0.D6_31
+public import EFL13.Outer.O55_48_4_3_0_0.D6_32
+public import EFL13.Outer.O55_48_4_3_0_0.D6_33
+public import EFL13.Outer.O55_48_4_3_0_0.D6_34
+public import EFL13.Outer.O55_48_4_3_0_0.D6_35
+public import EFL13.Outer.O55_48_4_3_0_0.D6_36
+public import EFL13.Outer.O55_48_4_3_0_0.D6_37
+public import EFL13.Outer.O55_48_4_3_0_0.D6_38
+public import EFL13.Outer.O55_48_4_3_0_0.D6_39
+public import EFL13.Outer.O55_48_4_3_0_0.D6_40
+public import EFL13.Outer.O55_48_4_3_0_0.D6_41
+public import EFL13.Outer.O55_48_4_3_0_0.D6_42
+public import EFL13.Outer.O55_48_4_3_0_0.D6_43
+public import EFL13.Outer.O55_48_4_3_0_0.D6_44
+public import EFL13.Outer.O55_48_4_3_0_0.D6_45
+public import EFL13.Outer.O55_48_4_3_0_0.D6_46
+public import EFL13.Outer.O55_48_4_3_0_0.D6_47
+public import EFL13.Outer.O55_48_4_3_0_0.D6_48
+public import EFL13.Outer.O55_48_4_3_0_0.D6_49
+public import EFL13.Outer.O55_48_4_3_0_0.D6_50
+public import EFL13.Outer.O55_48_4_3_0_0.D6_51
+public import EFL13.Outer.O55_48_4_3_0_0.D6_52
+public import EFL13.Outer.O55_48_4_3_0_0.D6_53
+public import EFL13.Outer.O55_48_4_3_0_0.D6_54
+public import EFL13.Outer.O55_48_4_3_0_0.D6_55
+public import EFL13.Outer.O55_48_4_3_0_0.D6_56
+public import EFL13.Outer.O55_48_4_3_0_0.D6_57
+public import EFL13.Outer.O55_48_4_3_0_0.D6_58
+public import EFL13.Outer.O55_48_4_3_0_0.D6_59
+public import EFL13.Outer.O55_48_4_3_0_0.D6_60
+public import EFL13.Outer.O55_48_4_3_0_0.D6_61
+public import EFL13.Outer.O55_48_4_3_0_0.D6_62
+public import EFL13.Outer.O55_48_4_3_0_0.D6_63
+@[expose] public section
+namespace EFLOuter.O55_48_4_3_0_0
+
+def T6 : EFLTable.Tab := EFLTable.Tab.node (EFLTable.Tab.node (EFLTable.Tab.node (EFLTable.Tab.node (EFLTable.Tab.node (EFLTable.Tab.node (D6_0) (D6_1)) (EFLTable.Tab.node (D6_2) (D6_3))) (EFLTable.Tab.node (EFLTable.Tab.node (D6_4) (D6_5)) (EFLTable.Tab.node (D6_6) (D6_7)))) (EFLTable.Tab.node (EFLTable.Tab.node (EFLTable.Tab.node (D6_8) (D6_9)) (EFLTable.Tab.node (D6_10) (D6_11))) (EFLTable.Tab.node (EFLTable.Tab.node (D6_12) (D6_13)) (EFLTable.Tab.node (D6_14) (D6_15))))) (EFLTable.Tab.node (EFLTable.Tab.node (EFLTable.Tab.node (EFLTable.Tab.node (D6_16) (D6_17)) (EFLTable.Tab.node (D6_18) (D6_19))) (EFLTable.Tab.node (EFLTable.Tab.node (D6_20) (D6_21)) (EFLTable.Tab.node (D6_22) (D6_23)))) (EFLTable.Tab.node (EFLTable.Tab.node (EFLTable.Tab.node (D6_24) (D6_25)) (EFLTable.Tab.node (D6_26) (D6_27))) (EFLTable.Tab.node (EFLTable.Tab.node (D6_28) (D6_29)) (EFLTable.Tab.node (D6_30) (D6_31)))))) (EFLTable.Tab.node (EFLTable.Tab.node (EFLTable.Tab.node (EFLTable.Tab.node (EFLTable.Tab.node (D6_32) (D6_33)) (EFLTable.Tab.node (D6_34) (D6_35))) (EFLTable.Tab.node (EFLTable.Tab.node (D6_36) (D6_37)) (EFLTable.Tab.node (D6_38) (D6_39)))) (EFLTable.Tab.node (EFLTable.Tab.node (EFLTable.Tab.node (D6_40) (D6_41)) (EFLTable.Tab.node (D6_42) (D6_43))) (EFLTable.Tab.node (EFLTable.Tab.node (D6_44) (D6_45)) (EFLTable.Tab.node (D6_46) (D6_47))))) (EFLTable.Tab.node (EFLTable.Tab.node (EFLTable.Tab.node (EFLTable.Tab.node (D6_48) (D6_49)) (EFLTable.Tab.node (D6_50) (D6_51))) (EFLTable.Tab.node (EFLTable.Tab.node (D6_52) (D6_53)) (EFLTable.Tab.node (D6_54) (D6_55)))) (EFLTable.Tab.node (EFLTable.Tab.node (EFLTable.Tab.node (D6_56) (D6_57)) (EFLTable.Tab.node (D6_58) (D6_59))) (EFLTable.Tab.node (EFLTable.Tab.node (D6_60) (D6_61)) (EFLTable.Tab.node (D6_62) (D6_63))))))
+
+end EFLOuter.O55_48_4_3_0_0

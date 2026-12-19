@@ -1,0 +1,28 @@
+module
+public meta import RecBits
+public import EFL13.M33Three.ReciprocalTwoBatchLongBankY1Load
+public import EFL13.M33Three.ReciprocalTwoBatchLongDiagonal
+@[expose] public section
+namespace EFL13M33Three.QuadNine.OddThree.LongRows.Joint.BankY1.Saved
+set_option autoImplicit false
+set_option maxHeartbeats 12000000
+set_option maxRecDepth 8192
+set_option Elab.async false
+set_option exponentiation.threshold 320000
+namespace EflAux0078
+def da := (recBits% 16 0x1f714f618f51cf420f324f228f12cf030ef34ee38ed3cec40eb44ea48e94ce850e754e658e55ce460e364e268e16ce070df74de78dd7cdc80db84da88d98cd890d794d698d59cd4a0d3a4d2a8d1acd0b0cfb4ceb8cdbcccc0cbc4cac8c9ccc8d0c7d4c6d8c5dcc4e0c3e4c2e8c1ecc0f0bff4bef8bdfcbd00bc04bb08ba0cb910b814b718b61cb520b424b328b22cb130b034af38ae3cad40ac44ab48aa4ca950a854a758a65ca560a464a368a26ca170a0749f789e7c9d809c849b889a8c999098949798969c95a094a493a892ac91b090b48fb88ebc8dc08cc48bc88acc89d088d487d886dc85e084e483e882ec81f080f47ff87efc7e007d047c087b0c7a1079147818771c762075247428732c7230713470386f3c6e406d446c486b4c6a5069546858675c666065646468636c6270617460785f7c5e805d845c885b8c5a9059945898579c56a055a454a853ac52b051b450b84fbc4ec04dc44cc84bcc4ad049d448d847dc46e045e444e843ec42f041f440f83ffc3f003e043d083c0c3b103a143918381c372036243528342c333032343138303c2f402e442d482c4c2b502a542958285c276026642568246c237022742178207c1f801e841d881c8c1b901a941998189c17a016a415a814ac13b012b411b810bc0fc00ec40dc80ccc0bd00ad409d808dc07e006e405e804ec03f002f401f800fc0000)
+def db := (recBits% 16 0x1f80ff712f615f518f41bf31ef221f124f027ef2aee2ded30ec33eb36ea39e93ce83fe742e645e548e44be34ee251e154e057df5ade5ddd60dc63db66da69d96cd86fd772d675d578d47bd37ed281d184d087cf8ace8dcd90cc93cb96ca99c99cc89fc7a2c6a5c5a8c4abc3aec2b1c1b4c0b7bfbabebdbdc0bcc3bbc6bac9b9ccb8cfb7d2b6d5b5d8b4dbb3deb2e1b1e4b0e7afeaaeedadf0acf3abf6aaf9a9fca8ffa802a705a608a50ba40ea311a214a117a01a9f1d9e209d239c269b299a2c992f983297359638953b943e934192449147904a8f4d8e508d538c568b598a5c895f886287658668856b846e837182748177807a7f7d7e807d837c867b897a8c798f789277957698759b749e73a172a471a770aa6fad6eb06db36cb66bb96abc69bf68c267c566c865cb64ce63d162d461d760da5fdd5ee05de35ce65be95aec59ef58f257f556f855fb54fe540153045207510a500d4f104e134d164c194b1c4a1f492248254728462b452e443143344237413a403d3f403e433d463c493b4c3a4f395238553758365b355e346133643267316a306d2f702e732d762c792b7c2a7f298228852788268b258e249123942297219a209d1fa01ea31da61ca91bac1aaf19b218b517b816bb15be14c113c412c711ca10cd0fd00ed30dd60cd90bdc0adf09e208e507e806eb05ee04f103f402f701fa00fd0000)
+def dc := (recBits% 16 0x1f90c)
+end EflAux0078
+open EflAux0078 (da db dc)
+private theorem first : Diagonal.ones 252 252 = da := by decide +kernel
+private theorem second : Diagonal.ones 253 252 = db := by decide +kernel
+private theorem third : 2^(253*252) = dc := by decide +kernel
+def store (k : ℕ) := Diagonal.plane (Rain.bits k) 110 131 252 da db dc
+theorem exactPlane (k : ℕ) :
+    store k = tail 110 253 (Rain.b k) (Rain.s k) :=
+  Diagonal.plane_eq (Rain.bits k) 110 131 252 (by decide) first second third
+theorem stored : PairCache.Valid inp store 0 770 := fun k _ _ _ => exactPlane k
+theorem correct (k : ℕ) (_h : Rain.live k = true) :
+    store k = tail 110 253 (Rain.b k) (Rain.s k) := exactPlane k
+end EFL13M33Three.QuadNine.OddThree.LongRows.Joint.BankY1.Saved

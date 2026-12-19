@@ -1,0 +1,74 @@
+module
+public import EFL13.M33Three.ReciprocalTwoBatchTwoShortX5000
+public import EFL13.M33Three.ReciprocalTwoBatchTwoShortX5001
+public import EFL13.M33Three.ReciprocalTwoBatchTwoShortX5002
+public import EFL13.M33Three.ReciprocalTwoBatchTwoShortX5003
+public import EFL13.M33Three.ReciprocalTwoBatchTwoShortX5004
+public import EFL13.M33Three.ReciprocalTwoBatchTwoShortX5005
+public import EFL13.M33Three.ReciprocalTwoBatchTwoShortX5006
+public import EFL13.M33Three.ReciprocalTwoBatchTwoShortX5007
+public import EFL13.M33Three.ReciprocalTwoBatchTwoShortX5008
+public import EFL13.M33Three.ReciprocalTwoBatchTwoShortX5009
+public import EFL13.M33Three.ReciprocalTwoBatchTwoShortX5010
+public import EFL13.M33Three.ReciprocalTwoBatchTwoShortX5011
+public import EFL13.M33Three.ReciprocalTwoBatchTwoShortX5012
+public import EFL13.M33Three.ReciprocalTwoBatchTwoShortX5013
+public import EFL13.M33Three.ReciprocalTwoBatchTwoShortX5014
+public import EFL13.M33Three.ReciprocalTwoBatchTwoShortX5015
+public import EFL13.M33Three.ReciprocalTwoBatchTwoShortX5016
+public import EFL13.M33Three.ReciprocalTwoBatchTwoShortX5017
+public import EFL13.M33Three.ReciprocalTwoBatchTwoShortX5018
+public import EFL13.M33Three.ReciprocalTwoBatchTwoShortX5019
+public import EFL13.M33Three.ReciprocalTwoBatchTwoShortX5020
+public import EFL13.M33Three.ReciprocalTwoBatchTwoShortX5021
+public import EFL13.M33Three.ReciprocalTwoBatchTwoShortX5022
+public import EFL13.M33Three.ReciprocalTwoBatchTwoShortX5023
+public import EFL13.M33Three.ReciprocalTwoBatchTwoShortX5024
+public import EFL13.M33Three.ReciprocalTwoBatchTwoShortX5025
+public import EFL13.M33Three.ReciprocalTwoBatchTwoShortX5026
+public import EFL13.M33Three.ReciprocalTwoBatchTwoShortX5027
+public import EFL13.M33Three.ReciprocalTwoBatchTwoShortX5028
+public import EFL13.M33Three.ReciprocalTwoBatchTwoShortX5029
+public import EFL13.M33Three.ReciprocalTwoBatchTwoShortX5030
+public import EFL13.M33Three.ReciprocalTwoBatchTwoShortX5031
+@[expose] public section
+namespace EFL13M33Three.QuadNine.Walk10
+set_option maxHeartbeats 9600000
+set_option maxRecDepth 12288
+theorem tab322L5 : Panel322 lev5 := by
+  intro r h
+  simp only [lev5,List.mem_cons,List.not_mem_nil,or_false] at h
+  rcases h with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · exact TwoShortX5000.proved
+  · exact TwoShortX5001.proved
+  · exact TwoShortX5002.proved
+  · exact TwoShortX5003.proved
+  · exact TwoShortX5004.proved
+  · exact TwoShortX5005.proved
+  · exact TwoShortX5006.proved
+  · exact TwoShortX5007.proved
+  · exact TwoShortX5008.proved
+  · exact TwoShortX5009.proved
+  · exact TwoShortX5010.proved
+  · exact TwoShortX5011.proved
+  · exact TwoShortX5012.proved
+  · exact TwoShortX5013.proved
+  · exact TwoShortX5014.proved
+  · exact TwoShortX5015.proved
+  · exact TwoShortX5016.proved
+  · exact TwoShortX5017.proved
+  · exact TwoShortX5018.proved
+  · exact TwoShortX5019.proved
+  · exact TwoShortX5020.proved
+  · exact TwoShortX5021.proved
+  · exact TwoShortX5022.proved
+  · exact TwoShortX5023.proved
+  · exact TwoShortX5024.proved
+  · exact TwoShortX5025.proved
+  · exact TwoShortX5026.proved
+  · exact TwoShortX5027.proved
+  · exact TwoShortX5028.proved
+  · exact TwoShortX5029.proved
+  · exact TwoShortX5030.proved
+  · exact TwoShortX5031.proved
+end EFL13M33Three.QuadNine.Walk10
