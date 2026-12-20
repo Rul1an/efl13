@@ -11,6 +11,7 @@ set_option maxHeartbeats 8000000
 
 def first : Selective.Row := (37,18,18,1,0)
 def rest37 := Selective.otherRows.tail
+set_option synthInstance.maxSize 4096 in
 theorem split : Selective.otherRows = first :: rest37 ∧ rest37.length = 14 ∧ rest37.Nodup ∧
     first ∉ rest37 ∧ first ∉ Profile17Pass.pending := by
   unfold rest37 Profile17Pass.pending

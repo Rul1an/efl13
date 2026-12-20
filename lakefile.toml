@@ -4,7 +4,7 @@ defaultTargets = ["Challenge", "Solution"]
 [[require]]
 name = "mathlib"
 scope = "leanprover-community"
-rev = "v4.38.0-rc1"
+rev = "v4.37.1"
 
 [[lean_lib]]
 name = "EFL13"

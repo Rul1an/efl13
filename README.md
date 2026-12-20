@@ -32,7 +32,7 @@ Under Roel Schuurkes's direction, Codex, Claude Code Desktop, Antigravity and Cu
 
 ## Reproduction
 
-Use Lean 4.38.0-rc1 and the dependency revisions in [lake-manifest.json](lake-manifest.json). From the repository root run
+Use Lean 4.37.1 and the dependency revisions in [lake-manifest.json](lake-manifest.json). From the repository root run
 
 ```sh
 lake exe cache get
@@ -40,7 +40,9 @@ lake build Challenge Solution
 lake env lean -DwarningAsError=true Solution.lean
 ```
 
-The challenge intentionally has a placeholder. The final command reports the axioms of the proved theorem. The 39,718 Lean files include the challenge. A clean server build took 2 h 16 min with 24 logical CPUs available to the build. Export and kernel replay are additional steps. The solution export was about 14.26 GB and its exporter peaked at 35.2 GiB RSS. The separate con-ron run with 16 workers accepted 5,427,317 declarations in verified mode. These measurements describe a private reproduction. Palomar runs its own workflow.
+The challenge intentionally has a placeholder. The final command reports the axioms of the proved theorem. The 39,718 Lean files include the challenge. This revision changes only local elaboration limits in six proofs and the build environment. The challenge, theorem and allowed axioms are unchanged.
+
+For orientation, a clean server build of the preceding revision on Lean 4.38.0-rc1 took 2 h 16 min with 24 logical CPUs available to the build. Export and kernel replay are additional steps. The solution export was about 14.26 GB and its exporter peaked at 35.2 GiB RSS. The separate con-ron run with 16 workers accepted 5,427,317 declarations in verified mode. These measurements concern the earlier revision only. The 4.37.1 build completed on a private server and the final theorem reported the three allowed axioms. Palomar runs its own workflow.
 
 ## Licence
 

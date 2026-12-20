@@ -6,6 +6,7 @@ namespace EFL13M33Three.QuadNine.Walk10
 open EFL13Geometry EFL13Completion Finset Outside NineSplit
 set_option maxHeartbeats 6000000
 
+set_option synthInstance.maxSize 4096 in
 private theorem wideSix : ∀ j k : Fin 7, 4 ≤ k.val → k.val ≤ j.val →
     17 * (60 / 6 + 60 / j.val + 60 / k.val) ≤ 780 ∧
     (6,j.val,k.val,19-(6+j.val+k.val)) ∈ large17 := by decide +kernel

@@ -16,6 +16,7 @@ def allowed60 : ℕ → List Shape60
   | 20 => [(5, 5, 4, 8), (6, 5, 4, 7), (6, 6, 4, 6), (5, 5, 5, 7), (6, 5, 5, 6), (6, 6, 5, 5), (6, 6, 6, 4)]
   | _ => []
 
+set_option synthInstance.maxSize 4096 in
 theorem test60 :
     ∀ a b c : Fin 7, 1 ≤ c.val → c.val ≤ b.val → b.val ≤ a.val →
     ∀ n : Fin 7, (14+n.val) * (60/a.val+60/b.val+60/c.val) ≤ 780 →

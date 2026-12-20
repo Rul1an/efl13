@@ -71,13 +71,13 @@ automation:
   methods:
     - method: agent
       framework: Codex
-      tool_setup: "Lean development, certificate generation, integration and build checks."
+      tool_setup: "Lean development, certificate generation, integration and build checks. Reported models include Astra 6.2 and 6.3."
     - method: agent
       framework: Claude Code Desktop
-      tool_setup: "Combinatorial reductions, computational experiments, Lean proofs and build supervision."
+      tool_setup: "Combinatorial reductions, computational experiments, Lean proofs and build supervision. Reported models include Fable 5.2 and Opus 5.5."
     - method: agent
       framework: Antigravity
-      tool_setup: "Analysis of reductions and checks of selected arguments."
+      tool_setup: "Analysis of reductions and checks of selected arguments. The project lead reports Gemini Neon 4."
     - method: agent
       framework: Cursor
       tool_setup: "Lean development and integration of case reductions."
